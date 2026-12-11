@@ -2,41 +2,37 @@
 
 # Dustarr
 
-**Version:** `1.26.2901903` | **Author:** PiratesIRC | **Last Updated:** Oct 17 2026, 21:57 UTC
+**Version:** `1.26.3302105` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:25 UTC
 
 Records which channels are actually watched and reports the ones that are not, so you can turn off the dead weight in your lineup. Read only: it never changes a channel and never contacts your provider.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1542141054080524310) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-Dustarr-Plugin)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 ## Downloads
 
 ### Latest Release
 
-- **Download:** [`dustarr-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/dustarr-1.26.2901903/dustarr-1.26.2901903.zip)
-- **Built:** Oct 17 2026, 21:58 UTC
-- **Source Commit:** [`1b882f2`](https://github.com/Dispatcharr/Plugins/commit/1b882f233078ff663758cc1ecdf82ff16afea84a)
+- **Download:** [`dustarr-latest.zip`](https://github.com/petebutty/Plugins/releases/download/dustarr-1.26.3302105/dustarr-1.26.3302105.zip)
+- **Built:** Dec 11 2026, 16:32 UTC
+- **Source Commit:** [`bf84f62`](https://github.com/petebutty/Plugins/commit/bf84f6245a02b58af5d4c2f458a95c8cad147304)
 
 **Checksums:**
 ```
-MD5:    5d457ca12c31346cda8a080abbb0390a
-SHA256: 21b8d14c01e702ad18ac1d78ceb4c3b65ab19db826fb2e2e5cd4595c69ed90c9
+MD5:    b3346feb88052e249e0db50749366e73
+SHA256: 27f45e27e15cb12f5f8d8413cf94ca398622cc3a2767acaebba875cb0c7c99ac
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `1.26.2901903` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/dustarr-1.26.2901903/dustarr-1.26.2901903.zip) | Oct 17 2026, 21:58 UTC | [`1b882f2`](https://github.com/Dispatcharr/Plugins/commit/1b882f233078ff663758cc1ecdf82ff16afea84a) | 5d457ca12c31346cda8a080abbb0390a | 21b8d14c01e702ad18ac1d78ceb4c3b65ab19db826fb2e2e5cd4595c69ed90c9 |
-| `1.26.2832018` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/dustarr-1.26.2832018/dustarr-1.26.2832018.zip) | Oct 10 2026, 20:24 UTC | [`8b49bab`](https://github.com/Dispatcharr/Plugins/commit/8b49bab36a73fbd7bfd560647175d59e2c68958a) | 1f947cd7fd07a12805b031f4f57649f5 | a03ea8c72e507e8022e3ac7d2f0c44ffdbc2a5c8cbb9be9b238695b7bd80cddc |
-| `1.26.2821314` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/dustarr-1.26.2821314/dustarr-1.26.2821314.zip) | Oct 09 2026, 13:24 UTC | [`c9305c6`](https://github.com/Dispatcharr/Plugins/commit/c9305c63733bfefa972e2dfacbac146f832ed400) | 1e7222a2b3f01a0d56cfb6f5efc24b33 | d2b2861c2fc1981adc2ccf0456f983c0d1dee54130a9784c0f25ce4ebcf88d3b |
-| `1.26.2481620` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/dustarr-1.26.2481620/dustarr-1.26.2481620.zip) | Sep 05 2026, 17:14 UTC | [`8a2dffb`](https://github.com/Dispatcharr/Plugins/commit/8a2dffb328107de46d80063dc81eff7620dab49f) | 10420fa1c73260bb9b0659349ba6b014 | 280bc46c6de5af6ed3cef44f4e84a9a4704bfee4933e9245303c13df8e4a3990 |
-| `1.26.2362242` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/dustarr-1.26.2362242/dustarr-1.26.2362242.zip) | Aug 26 2026, 12:08 UTC | [`cc538fa`](https://github.com/Dispatcharr/Plugins/commit/cc538fa2dca15a194a553bb083b02f7debc5ddec) | 4b4b4e996ee41545b0e683fbee4fdba6 | 450c67ec615c055dfc774a3f151e4b9537884b9f27b9aadf13a6056d5676299f |
+| `1.26.3302105` | [Download](https://github.com/petebutty/Plugins/releases/download/dustarr-1.26.3302105/dustarr-1.26.3302105.zip) | Dec 11 2026, 16:32 UTC | [`bf84f62`](https://github.com/petebutty/Plugins/commit/bf84f6245a02b58af5d4c2f458a95c8cad147304) | b3346feb88052e249e0db50749366e73 | 27f45e27e15cb12f5f8d8413cf94ca398622cc3a2767acaebba875cb0c7c99ac |
 
 ---
 
-**Maintainers:** PiratesIRC | **Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/dustarr)
+**Maintainers:** PiratesIRC | **Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/dustarr)
 
 **Metadata:** [View full manifest](./manifest.json)
 
@@ -52,7 +48,7 @@ A Dispatcharr plugin that records which channels are actually watched, and repor
 > **New to Dispatcharr plugins?** Start with the **[Dispatcharr Plugin Workflow guide](https://piratesirc.github.io/Dispatcharr-Plugin-Workflow/)**.
 > It explains what each plugin and tool does, where they overlap, and what order to use them in.
 
-**It never changes anything in Dispatcharr.** It reads which channels have viewers, writes its own report files, and keeps the state for the anonymous usage count in /data/plugin_stats/dustarr/. Nothing else.
+**It never changes anything in Dispatcharr.** It reads which channels have viewers, writes its own report files, and keeps the state for the anonymous usage count in Dispatcharr's data folder for the plugin. Nothing else.
 
 ## What it does
 
@@ -97,7 +93,7 @@ Click a heading and its tables appear.
 
 ## Requirements
 
-* Dispatcharr v0.20.0+
+* Dispatcharr v0.34.0+ (Dispatcharr 0.33 and earlier: use Dustarr 1.26.2901903)
 * The only internet access is the anonymous usage count: an HTTPS request to plugin-stats.dpas.workers.dev, which you can switch off (see [Anonymous usage counts](#anonymous-usage-counts)). The plugin never contacts your provider, never checks for its own updates, and fetches nothing when rendering a report.
 * The [Newsflasharr](https://github.com/PiratesIRC/Dispatcharr-Newsflasharr-Plugin) plugin, only if you want emailed reports. It is what actually sends the mail. Dustarr does not require it: with Newsflasharr absent or disabled, nothing is sent and nothing fails.
 
@@ -131,7 +127,24 @@ This is the part worth reading before installing anything that watches what your
 
 ## Where things are written
 
-The report and the CSV land in `/config/dustarr/`. `/config` is Dispatcharr's existing bind mount, so that is a real folder on your host: open the report by double clicking it. When `/config` cannot be written, they go to `/data/dustarr/reports/` instead. The full list of paths is in the [user guide](https://github.com/PiratesIRC/Dispatcharr-Dustarr-Plugin/blob/master/docs/USER-GUIDE.md#where-the-files-are-written).
+The report and the CSV land in `/config/dustarr/`. `/config` is Dispatcharr's existing bind mount, so that is a real folder on your host: open the report by double clicking it. When `/config` cannot be written, they go to `/data/plugins/_shared/newsflasharr/dustarr/` instead. The full list of paths is in the [user guide](https://github.com/PiratesIRC/Dispatcharr-Dustarr-Plugin/blob/master/docs/USER-GUIDE.md#where-the-files-are-written).
+
+## Where Dustarr keeps its files
+
+Dustarr's private state lives in Dispatcharr's data folder for the plugin, `/data/plugins/_data/dustarr/`.
+That folder holds `usage.json` (the recorded usage, the one file worth backing up),
+`scheduled_run.json`, `notify_state.json` and `usage/dustarr/`
+(the anonymous usage counter's install id and send timing). The reports Newsflasharr
+emails, when `/config` cannot be written, go to `/data/plugins/_shared/newsflasharr/dustarr/`.
+Nothing beside that folder is needed.
+
+The first start after an upgrade copies the old `/data/dustarr` and
+`/data/plugin_stats/dustarr` files into the data folder once. It never overwrites
+a new file, and it never deletes or edits an old one. The result is recorded in
+`migrated.json` in the data folder. While the old and new releases run side by
+side, a file the old release wrote more recently is taken over, so the usage
+history is not lost when the collector lease changes hands.
+Uninstalling with "delete data" removes the data folder, and the install id with it.
 
 ## Anonymous usage counts
 
@@ -173,7 +186,7 @@ takes effect the next time an action runs or a report is built; the plugin then 
 the server to delete this install's figures. Once the server confirms the delete,
 the plugin forgets its id, and ticking the setting again later starts a new one; if
 the delete could not reach the server, the plugin keeps the id and retries. The
-plugin keeps that id and the timing of its reports in /data/plugin_stats/dustarr/.
+plugin keeps that id and the timing of its reports in /data/plugins/_data/dustarr/usage/dustarr/.
 To start a new id, untick the setting and let an action run so the server deletes
 this install's figures; deleting that folder while the setting is ticked leaves
 the old figures on the server, and the new id then sends the full total again, so

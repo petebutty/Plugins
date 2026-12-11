@@ -2,46 +2,37 @@
 
 # Lineuparr
 
-**Version:** `1.26.3052143` | **Author:** PiratesIRC | **Last Updated:** Nov 01 2026, 21:50 UTC
+**Version:** `1.26.3302148` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:25 UTC
 
 Mirror real-world provider channel lineups by creating channel groups, channels, and fuzzy-matching IPTV streams to them.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-Lineuparr-Plugin)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 ## Downloads
 
 ### Latest Release
 
-- **Download:** [`lineuparr-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.3052143/lineuparr-1.26.3052143.zip)
-- **Built:** Nov 01 2026, 21:51 UTC
-- **Source Commit:** [`19d1bec`](https://github.com/Dispatcharr/Plugins/commit/19d1bece405d1567063fd0f3e69f393609b8bf5d)
+- **Download:** [`lineuparr-latest.zip`](https://github.com/petebutty/Plugins/releases/download/lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip)
+- **Built:** Dec 11 2026, 16:32 UTC
+- **Source Commit:** [`462c5c7`](https://github.com/petebutty/Plugins/commit/462c5c71fffe53b36b5f6260586eaea46d2d3ce6)
 
 **Checksums:**
 ```
-MD5:    6e4435ed9141d5e281e525120ebfd022
-SHA256: 6269fec0df31bb90883974b2f28d701ca7bf4b11354309dda5b8afab0072058e
+MD5:    85d38000e6830ee2a39889919033879f
+SHA256: 6105e47f511551a23645ca57ed8060db57031d829e4e139ae0be409bb162d8e5
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `1.26.3052143` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.3052143/lineuparr-1.26.3052143.zip) | Nov 01 2026, 21:51 UTC | [`19d1bec`](https://github.com/Dispatcharr/Plugins/commit/19d1bece405d1567063fd0f3e69f393609b8bf5d) | 6e4435ed9141d5e281e525120ebfd022 | 6269fec0df31bb90883974b2f28d701ca7bf4b11354309dda5b8afab0072058e |
-| `1.26.2901915` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2901915/lineuparr-1.26.2901915.zip) | Oct 17 2026, 21:58 UTC | [`0d24250`](https://github.com/Dispatcharr/Plugins/commit/0d24250ed3d41c58f7901674909f2b88042e892e) | aefc7a6f74fe96bb8f5ace95a562bc7a | cdf7c4c633184d102a56d00492f56db9baf520eb8a5fd40dd12cfa70a6fbc710 |
-| `1.26.2881058` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2881058/lineuparr-1.26.2881058.zip) | Oct 15 2026, 11:03 UTC | [`b119e7e`](https://github.com/Dispatcharr/Plugins/commit/b119e7ea6cb2726098fa4da7adfd94b9d1fc0543) | 113800ec1a7977440f1afc369c87c6e9 | 39aed56384f4ed9066c25bffee8b817043faeec2c07f29393be6d7e73f54d38c |
-| `1.26.2880000` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2880000/lineuparr-1.26.2880000.zip) | Oct 15 2026, 00:05 UTC | [`c759363`](https://github.com/Dispatcharr/Plugins/commit/c759363f16cff78055ed5b078de27dabb0aad047) | 7b364e8569368a89e8e08ac9f1807c7a | aabf797562a6abaf14108d4fb4cd54a4dc01928f2050bd1d36b0cc441bc58082 |
-| `1.26.2831530` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2831530/lineuparr-1.26.2831530.zip) | Oct 10 2026, 15:35 UTC | [`f27d830`](https://github.com/Dispatcharr/Plugins/commit/f27d830c44766d513a3443abf50f7092762208e8) | a9fe3029612716ab733bad530b0c1d84 | b815f05d269679e95d31c6f9570a91bdc91503a6887d05365e2f33e272df4d04 |
-| `1.26.2821835` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2821835/lineuparr-1.26.2821835.zip) | Oct 09 2026, 18:41 UTC | [`e66282c`](https://github.com/Dispatcharr/Plugins/commit/e66282ca01274495b23c22a60b89b11cda36a767) | dece7f089b66f4cbbb1a64e3c1b2a294 | 83eb0d6cd801a15b8e30cc90f3cf6fe59ac98e800c5a8f5f1c37807135ea227f |
-| `1.26.2561550` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2561550/lineuparr-1.26.2561550.zip) | Sep 13 2026, 16:03 UTC | [`e56e990`](https://github.com/Dispatcharr/Plugins/commit/e56e9906c18e092bb424366e0ed361c4bcd07612) | 48b855f675156903fe8421e7d80ccbf6 | e46ceda0cd9e14154a912dd642dfaa5dc406a5a6bff8882238098785929c0f42 |
-| `1.26.2481702` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2481702/lineuparr-1.26.2481702.zip) | Sep 05 2026, 17:43 UTC | [`73d6175`](https://github.com/Dispatcharr/Plugins/commit/73d61757c1729d0d58cd34fe24f4d422dcaf3642) | 532b59b37f580ced08de2a65933fa649 | ac627e4897183392e56761aa4d26a2598382297e4df8873259a27cc0ffbe2fa8 |
-| `1.26.2421451` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2421451/lineuparr-1.26.2421451.zip) | Aug 30 2026, 14:59 UTC | [`476de89`](https://github.com/Dispatcharr/Plugins/commit/476de89d6d0dcdd560700459c3d16a5369e2ca9f) | 197c71fa2b92b46c7b3998dc47000219 | aa2e8a1a77efb2739802d5428c83a8067beead44ed48f96a546ccc91cf636741 |
-| `1.26.2291211` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.2291211/lineuparr-1.26.2291211.zip) | Aug 17 2026, 12:18 UTC | [`d8d31a9`](https://github.com/Dispatcharr/Plugins/commit/d8d31a97780e2875831a22b78bf52263baa0485a) | c9feb41615487ac7c26d59e56a372828 | c3d73602e91c065a5aac7db7901556909ea08b54a4f515bedd46533aaff1ecf3 |
+| `1.26.3302148` | [Download](https://github.com/petebutty/Plugins/releases/download/lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip) | Dec 11 2026, 16:32 UTC | [`462c5c7`](https://github.com/petebutty/Plugins/commit/462c5c71fffe53b36b5f6260586eaea46d2d3ce6) | 85d38000e6830ee2a39889919033879f | 6105e47f511551a23645ca57ed8060db57031d829e4e139ae0be409bb162d8e5 |
 
 ---
 
-**Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/lineuparr)
+**Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/lineuparr)
 
 **Metadata:** [View full manifest](./manifest.json)
 
@@ -123,7 +114,8 @@ The Verizon FiOS ZIP 11743 lineup is the one to look at if you are writing your 
 
 ## Requirements
 
-- Dispatcharr v0.20.0 or newer
+- Dispatcharr v0.34.0 or newer. The Plugin Hub does not offer this version to
+  Dispatcharr v0.33.0 or older.
 - At least one M3U source configured with streams
 - EPG sources configured, optional, for EPG matching
 
@@ -205,6 +197,29 @@ settings are sent. The figures are self-reported by installs and capped by the
 server, not verified. Untick the setting to stop sending; this install's figures
 are deleted from the server the next time an action or sync finishes after you
 untick.
+
+## Where Lineuparr keeps its files
+
+Lineuparr keeps its private files in its data folder. Dispatcharr creates that folder under `/data/plugins/_data/`, named for the plugin's key (`lineuparr` for a folder install). On the first start after an upgrade the plugin copies the files it used to keep under `/data` into that folder. The copy never deletes, renames or edits an old file, and a file already in the data folder is left as it is. The copy is recorded in `migrated.json` in the data folder.
+
+Inside the data folder:
+
+- `lineuparr_state.json`: the saved plugin state.
+- `lineuparr_progress.json`: the progress of the running or last action, read by Show Status.
+- `lineuparr_channel_counts.jsonl`: the Channels Created tally, one line per finished sync. It is append only. Its offsets file and lock are kept beside it in the same folder.
+- `usage/lineuparr/`: the usage reporter's install id and send record.
+
+Beside the data folder, in `/data/plugins/_data/`:
+
+- `lineuparr.operation.lock`: the lock that stops two operations running at once. Every worker has to see the same file, so it is never copied into the data folder. While the rollout lasts, the plugin also takes the previous version's lock at `/data/lineuparr_operation.lock` first, so an old worker and a new one cannot run an operation together. The plugin removes both locks when an operation ends.
+
+Outside the data folder:
+
+- `/data/plugins/_shared/newsflasharr/lineuparr/`: the emailed reports that Newsflasharr attaches. Newsflasharr reads them from there.
+- `/data/exports/`: the CSV exports. Seven plugins share this folder, and Lineuparr deletes only its own `lineuparr_*.csv` files from it.
+- `/data/lineuparr/report_count.json`: the count of reports built. Newsflasharr reads it at this fixed path, so it stays there.
+
+Delete data on uninstall removes the data folder, with the tally and the install id in it. It does not remove the shared reports folder, `/data/exports` or the lock beside the data folder. Once `migrated.json` shows no failed copy, the old `/data` files can be removed by hand, provided no old file has changed since the time recorded in `migrated.json`, because a process still running the previous version keeps writing them.
 
 ## License
 

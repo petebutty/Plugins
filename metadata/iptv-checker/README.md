@@ -2,46 +2,37 @@
 
 # IPTV Checker
 
-**Version:** `1.26.3121307` | **Author:** PiratesIRC | **Last Updated:** Nov 08 2026, 13:17 UTC
+**Version:** `1.26.3401200` | **Author:** PiratesIRC | **Last Updated:** Dec 06 2026, 12:33 UTC
 
-Check IPTV stream status and quality with ffprobe, then rename, move, restore or delete channels based on the result. Judges a channel by all of its streams, so a working backup never marks it dead.
+A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-IPTV-Checker-Plugin)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 ## Downloads
 
 ### Latest Release
 
-- **Download:** [`iptv-checker-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.3121307/iptv-checker-1.26.3121307.zip)
-- **Built:** Nov 08 2026, 13:18 UTC
-- **Source Commit:** [`d28367c`](https://github.com/Dispatcharr/Plugins/commit/d28367c11c81c1972e20db28f0aa9ec371f00945)
+- **Download:** [`iptv-checker-latest.zip`](https://github.com/petebutty/Plugins/releases/download/iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip)
+- **Built:** Dec 11 2026, 16:32 UTC
+- **Source Commit:** [`dc92307`](https://github.com/petebutty/Plugins/commit/dc9230749c6a699aaf1b78608aa81adfcac8fd08)
 
 **Checksums:**
 ```
-MD5:    4c78b0cb51428d968ca74dd84eaa3e9a
-SHA256: c0e1752e3cc31ad862bbd50be95c2af169f89cd93c1d6bd06fbd1b5b9f4e96ed
+MD5:    dfb01cfe12d96d9e25dd013fe289d4e0
+SHA256: f1cec7e72b4ea782e1fe4bcd39f66504961eab17fa31d3db4dbea524dfdf6620
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `1.26.3121307` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.3121307/iptv-checker-1.26.3121307.zip) | Nov 08 2026, 13:18 UTC | [`d28367c`](https://github.com/Dispatcharr/Plugins/commit/d28367c11c81c1972e20db28f0aa9ec371f00945) | 4c78b0cb51428d968ca74dd84eaa3e9a | c0e1752e3cc31ad862bbd50be95c2af169f89cd93c1d6bd06fbd1b5b9f4e96ed |
-| `1.26.3052213` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.3052213/iptv-checker-1.26.3052213.zip) | Nov 01 2026, 22:25 UTC | [`2d96b87`](https://github.com/Dispatcharr/Plugins/commit/2d96b87590ac06589f5a8dd0968132fa80ce8908) | 13890039175a7fbf13a9930d6dfcb380 | 29d2b7cbbab7986cbb8ca3b8911147ee3612715f4e2dd806cbe564cdddb90f0f |
-| `1.26.2901902` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.2901902/iptv-checker-1.26.2901902.zip) | Oct 17 2026, 21:58 UTC | [`06c0d38`](https://github.com/Dispatcharr/Plugins/commit/06c0d380e674e99b7fa98e5e0cf7b4914dd78eee) | faca88cf2cfb2ace4ed681e9bd75af80 | dfa15b723017d12efcb0855ca15dffebaac6c2aa30bc286556c01fdc87b31c9e |
-| `1.26.2831712` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.2831712/iptv-checker-1.26.2831712.zip) | Oct 10 2026, 17:17 UTC | [`25958e3`](https://github.com/Dispatcharr/Plugins/commit/25958e37e0513376fd3fc7e6a4655c924006c8da) | 005f5b57f1a352323c2aa74a3e4ed33a | 6c1ded69ed4cbb6c536261682a55e0088a19099ec4a83cb799d2ed94bf2ca377 |
-| `1.26.2561754` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.2561754/iptv-checker-1.26.2561754.zip) | Sep 19 2026, 14:41 UTC | [`507db2c`](https://github.com/Dispatcharr/Plugins/commit/507db2c9b9b094551de71ea534566b08864d3c0d) | 6f4528c378c4000896f9453bdb1c790f | c011b8921ff2fa76450889123b068c6e95a2ad68bf5ab3bf381d399a8c768632 |
-| `1.26.2481600` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.2481600/iptv-checker-1.26.2481600.zip) | Sep 05 2026, 16:22 UTC | [`1d17008`](https://github.com/Dispatcharr/Plugins/commit/1d17008721288ae94b2dad5309a91a76a5a20d8a) | 9a11728804bf3bc8081dc631c77d72fb | 7f86975260fdc2c91095294f5ab4c772c3d0f219cb994fc80ccffbdff0a452a3 |
-| `1.26.2402308` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.2402308/iptv-checker-1.26.2402308.zip) | Aug 28 2026, 23:25 UTC | [`f1f0426`](https://github.com/Dispatcharr/Plugins/commit/f1f0426d04b1850308fe98aee0df9321383044d3) | ea84409f0a8024caf7e809c985fda818 | 4ad182d41de3364ea7e9f98749e0a82c6867188b715f6600e49ae0cc2b02af7d |
-| `1.26.2201040` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.2201040/iptv-checker-1.26.2201040.zip) | Aug 08 2026, 10:47 UTC | [`d663a41`](https://github.com/Dispatcharr/Plugins/commit/d663a410b27880e3df043156712d3c79652e89f3) | 2170f8d07b055a17b97bf88e63586915 | 0594cf87701f448c5a92c7b2a6ea60e8dda86a70c17f0752493d832c88d56a92 |
-| `1.26.2191412` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.2191412/iptv-checker-1.26.2191412.zip) | Aug 07 2026, 13:58 UTC | [`3f8ef4c`](https://github.com/Dispatcharr/Plugins/commit/3f8ef4c23be6a4b9129d6ea72f789be4183ba39f) | 0b35e1ffe3d599d145714dcfc1688de2 | fdf7428f026975daae8a0b459df9e4f4f39f63c4dad9c9806dc6eb867abaeba5 |
-| `1.26.2191151` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.2191151/iptv-checker-1.26.2191151.zip) | Aug 07 2026, 12:01 UTC | [`ad108d3`](https://github.com/Dispatcharr/Plugins/commit/ad108d3aa2865e71465b631c6bb1601054777684) | 48df2906e8d84ec23039b2e113d46057 | 840acf8faf4618bec26720c3598f12dfc7c31ce20c3a6f23c03e3dde64e88f46 |
+| `1.26.3401200` | [Download](https://github.com/petebutty/Plugins/releases/download/iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip) | Dec 11 2026, 16:32 UTC | [`dc92307`](https://github.com/petebutty/Plugins/commit/dc9230749c6a699aaf1b78608aa81adfcac8fd08) | dfb01cfe12d96d9e25dd013fe289d4e0 | f1cec7e72b4ea782e1fe4bcd39f66504961eab17fa31d3db4dbea524dfdf6620 |
 
 ---
 
-**Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/iptv-checker)
+**Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/iptv-checker)
 
 **Metadata:** [View full manifest](./manifest.json)
 
@@ -80,7 +71,7 @@ Other things it does:
 
 - Scheduled checks, including overnight windows that pause at a set time and resume where they
   left off on the next window.
-- An HTML report written to `/config/iptv_checker/report.html` (or to `/data/iptv_checker/reports/` when `/config` cannot be written), grouped by what you should do
+- An HTML report written to `/config/iptv_checker/report.html` (or to `/data/plugins/_shared/newsflasharr/iptv-checker/` when `/config` cannot be written), grouped by what you should do
   about each finding, and optionally emailed through the
   [Newsflasharr](https://github.com/PiratesIRC) plugin. It is one self-contained file that fetches
   nothing from the internet, so it reads the same in a mail client and on a television browser, and
@@ -95,7 +86,9 @@ Other things it does:
 
 ## Requirements
 
-- Dispatcharr v0.20.0 or newer, with channels and groups already configured.
+- Dispatcharr v0.34.0 or newer, with channels and groups already configured. The plugin uses the
+  0.34 plugin manifest, so Dispatcharr 0.33 and earlier cannot install this release; stay on
+  v1.26.3121307 there.
 - `ffprobe` in the container, and `ffmpeg` as well if you enable blank-screen, frozen-video or
   silent-audio detection.
 - `pytz` for the scheduler, which is normally already present.
@@ -118,11 +111,12 @@ No API credentials are needed. The plugin runs inside Dispatcharr with direct da
 
 ## Quick start
 
-1. Set **Channel Groups** and **Channel Groups Mode**. Leave the box empty to check every group.
+1. Pick groups in **Channel Groups** and set **Channel Groups Mode**. Leave the list empty to check
+   every group. Entries such as `US:*` pick every group whose name starts with `US:`.
 2. Click **Validate** to confirm the plugin can see your groups. It reports how many groups will be
    checked.
 3. Click **Load Groups**, then **Start Check**.
-4. Watch **View Progress**, then read **View Results** or **Email Report**.
+4. Click **View Status** to follow the check. It shows progress while the check runs and the last results once it finishes. **Email Report** sends the full report.
 
 ## Documentation
 
@@ -151,6 +145,43 @@ Contribution steps, the CI gates, and how updates reach the Dispatcharr plugin m
 This plugin makes bulk changes to your channel database, including permanent deletion when you
 enable it. Test on a small group first, keep a database backup, and read what an action says it will
 do before confirming it.
+
+## Where IPTV Checker keeps its files
+
+The plugin's private state is kept in a data folder that Dispatcharr creates for it under
+`/data/plugins/_data/`. The folder is named after the install: `iptv_checker` for a folder install and
+`iptv-checker` for an install from the Plugin Hub. In this guide `<data folder>` means that folder.
+
+| What | Where |
+|---|---|
+| Last results, loaded channels, windowed resume state, original groups for Restore | `<data folder>` (`results.json`, `loaded_channels.json`, `pending_resume.json`, `channel_state.json`) |
+| Streams-checked tally and the record of how far it was copied | `<data folder>` (`stream_counts.jsonl`, `stream_counts.offsets.json`) |
+| Anonymous usage install id and timing | `<data folder>/usage/iptv_checker/` |
+| Scheduler owner record, reload flag, fired-minute claims | Beside the data folder: `/data/plugins/_data/iptv_checker.scheduler.pid`, `iptv_checker.scheduler_reload.flag` and the folder `iptv_checker.fire_claims/` |
+| Progress file | Beside the data folder: `/data/plugins/_data/iptv_checker.progress.json` |
+| Report fallback, used only when `/config` cannot be written | `/data/plugins/_shared/newsflasharr/iptv-checker/` (the folder Newsflasharr reads) |
+| HTML report, dated copies and report CSV | `/config/iptv_checker/` (unchanged) |
+| CSV exports | `/data/exports/` (unchanged, shared with other plugins) |
+
+The files beside the data folder always use the folder key `iptv_checker`, whatever the install route,
+so every Dispatcharr worker finds the same owner record and claims. "Delete data" on uninstall removes
+the data folder only. The files beside it and the report folder are left in place.
+
+**Moving from the old layout.** The first start of this release copies each old `/data/iptv_checker_*`
+file into its new place. It only copies: a file that already exists in the new place is kept, and no old
+file is deleted or changed. While this release keeps the old layout, a worker on this release also reads
+the old owner record, reload flag and fire claims, so a worker still running the previous release does
+not start a second scheduler or fire a minute twice. The carry-over record is `migrated.json` in the data
+folder. Its `failed` list should be empty.
+
+**Progress mirror.** While the old layout is kept, every progress write also goes to
+`/data/iptv_checker_progress.json`, because Stream-Mapparr reads that exact path to stand aside while a
+scan runs. Point Stream-Mapparr at `/data/plugins/_data/iptv_checker.progress.json` and remove the mirror in
+the release after this one.
+
+**When the old files are safe to delete.** Only when `migrated.json` has an empty `failed` list and no old
+file has changed since the `time` recorded in it. An old file that keeps changing means a worker still runs
+the previous release.
 
 ## Anonymous usage counts
 

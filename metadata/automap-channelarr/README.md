@@ -14,26 +14,25 @@ Deterministic rule-based channel mapper: pools each M3U group's streams by norma
 
 ### Latest Release
 
-- **Download:** [`automap-channelarr-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip)
-- **Built:** Nov 01 2026, 16:21 UTC
-- **Source Commit:** [`6ff3546`](https://github.com/Dispatcharr/Plugins/commit/6ff35461444b88cf3890c91197b15b06ed449b8b)
+- **Download:** [`automap-channelarr-latest.zip`](https://github.com/petebutty/Plugins/releases/download/automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip)
+- **Built:** Dec 11 2026, 16:31 UTC
+- **Source Commit:** [`6ff3546`](https://github.com/petebutty/Plugins/commit/6ff35461444b88cf3890c91197b15b06ed449b8b)
 
 **Checksums:**
 ```
-MD5:    160e538613e7f0e25a4a4e885a618d4a
-SHA256: f6b797f9f780e3225bb190f11d4f55202871d10449260c2548bdf2361091d793
+MD5:    068c694ca937ed12c0f9bc6e855758ff
+SHA256: 3b8bc7f2d1ba24c0ae55459b6187f5f6535b79388109ba202f275f908ab2bec9
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `0.4.2` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip) | Nov 01 2026, 16:21 UTC | [`6ff3546`](https://github.com/Dispatcharr/Plugins/commit/6ff35461444b88cf3890c91197b15b06ed449b8b) | 160e538613e7f0e25a4a4e885a618d4a | f6b797f9f780e3225bb190f11d4f55202871d10449260c2548bdf2361091d793 |
-| `0.2.0` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/automap-channelarr-0.2.0/automap-channelarr-0.2.0.zip) | Oct 28 2026, 00:30 UTC | [`11962f9`](https://github.com/Dispatcharr/Plugins/commit/11962f98d23be75084ab4c565f834e547c2ad0a3) | c599844a14e7afee1478ae38a4cdca08 | 2142383cf74331857055494896fb185310a86301000cb0c50b094adc8e13734e |
+| `0.4.2` | [Download](https://github.com/petebutty/Plugins/releases/download/automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip) | Dec 11 2026, 16:31 UTC | [`6ff3546`](https://github.com/petebutty/Plugins/commit/6ff35461444b88cf3890c91197b15b06ed449b8b) | 068c694ca937ed12c0f9bc6e855758ff | 3b8bc7f2d1ba24c0ae55459b6187f5f6535b79388109ba202f275f908ab2bec9 |
 
 ---
 
-**Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/automap-channelarr)
+**Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/automap-channelarr)
 
 **Metadata:** [View full manifest](./manifest.json)
 

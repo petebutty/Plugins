@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-09T18:56:00Z",
+  "generated_at": "2026-12-11T16:34:47Z",
   "manifest": {
     "slug": "telegram-alerts",
     "name": "Telegram Alerts",
@@ -9,14 +9,23 @@
     "source_type": "external",
     "source_url": "https://github.com/R3XCHRIS/telegram-alerts/releases/download/v{version}/plugin-telegram-alerts-v{version}.zip",
     "repo_url": "https://github.com/R3XCHRIS/telegram-alerts",
-    "registry_url": "https://github.com/Dispatcharr/Plugins",
-    "registry_name": "Dispatcharr/Plugins",
-    "last_updated": "2026-06-01T20:07:46Z",
-    "download_count": 245,
+    "registry_url": "https://github.com/petebutty/Plugins",
+    "registry_name": "petebutty/Plugins",
+    "last_updated": "2026-06-01T16:07:29-04:00",
+    "download_count": 0,
+    "download_stats": {
+      "7d": 0,
+      "30d": 0,
+      "90d": 0,
+      "1y": 0
+    },
     "latest": {
       "version": "0.4.5",
-      "build_timestamp": "2026-06-01T20:07:46Z",
-      "last_updated": "2026-06-01T20:07:46Z",
+      "commit_sha": "04aa4f43926c2ca7cefc5c802166a02fe43b3500",
+      "commit_sha_short": "04aa4f4",
+      "changelog": "103",
+      "build_timestamp": "2026-12-11T16:34:00Z",
+      "last_updated": "2026-06-01T16:07:29-04:00",
       "checksum_md5": "f736e0293e45efc22246727f4faf9e98",
       "checksum_sha256": "19728ce0426f3c98b927ea1e1737a97c8f9de2d8b092e0c1f48bec066f757d11",
       "min_dispatcharr_version": "v0.20.0",
@@ -25,22 +34,24 @@
       "latest_url": "telegram-alerts-0.4.5/telegram-alerts-0.4.5.zip",
       "url": "telegram-alerts-0.4.5/telegram-alerts-0.4.5.zip",
       "size": 510,
-      "download_count": 245
+      "download_count": 0
     },
     "versions": [
       {
         "version": "0.4.5",
-        "build_timestamp": "2026-06-01T20:07:46Z",
-        "last_updated": "2026-06-01T20:07:46Z",
+        "commit_sha": "04aa4f43926c2ca7cefc5c802166a02fe43b3500",
+        "commit_sha_short": "04aa4f4",
+        "changelog": "103",
+        "build_timestamp": "2026-12-11T16:34:00Z",
+        "last_updated": "2026-06-01T16:07:29-04:00",
         "checksum_md5": "f736e0293e45efc22246727f4faf9e98",
         "checksum_sha256": "19728ce0426f3c98b927ea1e1737a97c8f9de2d8b092e0c1f48bec066f757d11",
         "min_dispatcharr_version": "v0.20.0",
         "source_url": "https://github.com/R3XCHRIS/telegram-alerts/releases/download/v0.4.5/plugin-telegram-alerts-v0.4.5.zip",
         "url": "telegram-alerts-0.4.5/telegram-alerts-0.4.5.zip",
         "size": 510,
-        "download_count": 245
+        "download_count": 0
       }
     ]
-  },
-  "signature": "-----BEGIN PGP SIGNATURE-----\n\niHUEABYKAB0WIQRGqTBWjg+5yoNM1/h+wDprTCI0zgUCavIXRgAKCRB+wDprTCI0\nzpoUAQCSLl+EAvf81g6qtNM/EcAIXnbSaaqHksWsatNCEXvOMgEAllWXK+syaI4i\nyWbAo7puLw9tNFVmNfPKi2to+/rlRwQ=\n=4DiV\n-----END PGP SIGNATURE-----"
+  }
 }

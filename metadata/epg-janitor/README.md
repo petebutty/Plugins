@@ -2,7 +2,7 @@
 
 # EPG Janitor
 
-**Version:** `1.26.2971931` | **Author:** PiratesIRC | **Last Updated:** Oct 24 2026, 16:03 UTC
+**Version:** `1.26.3322055` | **Author:** PiratesIRC | **Last Updated:** Nov 28 2026, 21:25 UTC
 
 Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments.
 
@@ -14,34 +14,25 @@ Scans for channels with EPG assignments but no program data. Auto-matches EPG to
 
 ### Latest Release
 
-- **Download:** [`epg-janitor-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2971931/epg-janitor-1.26.2971931.zip)
-- **Built:** Oct 24 2026, 16:03 UTC
-- **Source Commit:** [`a936019`](https://github.com/Dispatcharr/Plugins/commit/a936019d4a6d242aa44ea677a0f9591c776b738f)
+- **Download:** [`epg-janitor-latest.zip`](https://github.com/petebutty/Plugins/releases/download/epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip)
+- **Built:** Dec 11 2026, 16:32 UTC
+- **Source Commit:** [`31dc56e`](https://github.com/petebutty/Plugins/commit/31dc56e4b7ca5ac14c65b068571ea23f6a466811)
 
 **Checksums:**
 ```
-MD5:    93c6b8b0918a24bf2608d44e16ba18c6
-SHA256: f145ee0739b626b3b618eb4c639728cadad3872836b3a0f51b6894a1b8ad94fa
+MD5:    742857fee0b11acabd04c9ed43cb9872
+SHA256: 43ef5af89380af278c2d4057d908d8ace4e4b949f864d2949b02f7106430bdb4
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `1.26.2971931` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2971931/epg-janitor-1.26.2971931.zip) | Oct 24 2026, 16:03 UTC | [`a936019`](https://github.com/Dispatcharr/Plugins/commit/a936019d4a6d242aa44ea677a0f9591c776b738f) | 93c6b8b0918a24bf2608d44e16ba18c6 | f145ee0739b626b3b618eb4c639728cadad3872836b3a0f51b6894a1b8ad94fa |
-| `1.26.2971048` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2971048/epg-janitor-1.26.2971048.zip) | Oct 24 2026, 11:26 UTC | [`e8dac58`](https://github.com/Dispatcharr/Plugins/commit/e8dac58d086dcee24cf06c54932f2a4b23f0e711) | 51c681950acdd4a3d09daad503430e2f | cd3e35029ad669719e6494b6710d8782fc0b52ed42bb73b72a6523d0581ebaf4 |
-| `1.26.2901817` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2901817/epg-janitor-1.26.2901817.zip) | Oct 17 2026, 18:25 UTC | [`b55013e`](https://github.com/Dispatcharr/Plugins/commit/b55013ef45a1ce624f6e27a3eb8bc254db92f285) | ec10772f3d36e04454e068eac38b0473 | cb87b8968f8132722d9387a40c6f49aa72032b917e87fcb5e580ee3e520892e0 |
-| `1.26.2832018` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2832018/epg-janitor-1.26.2832018.zip) | Oct 10 2026, 20:24 UTC | [`81947ce`](https://github.com/Dispatcharr/Plugins/commit/81947cefec13629f9e5579e772b879103ccfeb98) | efd2962982e1cd37032600a84e2702a8 | e120b41abeb582f1cc80b736501cb92f38fbf57eb8223b88f73a21bdfbdfeccc |
-| `1.26.2481223` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2481223/epg-janitor-1.26.2481223.zip) | Sep 05 2026, 19:57 UTC | [`ceb7847`](https://github.com/Dispatcharr/Plugins/commit/ceb784785395a3750996e248f9cd24812d52987f) | de24b7ac4404039dec564a5bd315d4f8 | 2cc9ba6b40733bf40a059376deb72da9639cec40df4dcdcfa0cd77abffb7f60a |
-| `1.26.2281111` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2281111/epg-janitor-1.26.2281111.zip) | Aug 16 2026, 16:17 UTC | [`79842f2`](https://github.com/Dispatcharr/Plugins/commit/79842f28375fb5829e2ba64029deb1d60f7c5fb1) | 8e7ade420998eadd4c60fcb617672989 | 239cf4955b3d079ab76c97983a6989472470af7d7cd847b87ac9cabfd8761e30 |
-| `1.26.2241232` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2241232/epg-janitor-1.26.2241232.zip) | Aug 12 2026, 18:14 UTC | [`990a732`](https://github.com/Dispatcharr/Plugins/commit/990a732418764787445fe9afce6b8d5f31beddf2) | 8421a27d9dd9c7ba8e2f0732f573a16a | 07b8e5bfa73cd1505278eadb9dd20965be45b6f10e75f6b426015e7cb4fbb739 |
-| `1.26.2241113` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2241113/epg-janitor-1.26.2241113.zip) | Aug 12 2026, 16:23 UTC | [`72a2b84`](https://github.com/Dispatcharr/Plugins/commit/72a2b847e6409f41f87f84b29b27df6ba40a2da1) | 5959b74ddfba7eab9cf884abaf750f7c | 2570b9dcbe9e2f30a90a6ce5422061a7a886ca72423fbd35f1d2fcacc1aa4a0b |
-| `1.26.1791309` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.1791309/epg-janitor-1.26.1791309.zip) | Jun 29 2026, 11:27 UTC | [`7ffd2cc`](https://github.com/Dispatcharr/Plugins/commit/7ffd2ccc1e04038873a22979f325ee68773da6e5) | 0b1509586098119da3e920c579893a26 | 9e72f5c744dbcc2f70437a9bb7c45c4e4bfbd4daca6d2d2c802624b141a90d59 |
-| `1.26.1660712` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.1660712/epg-janitor-1.26.1660712.zip) | Jun 15 2026, 14:20 UTC | [`dba280a`](https://github.com/Dispatcharr/Plugins/commit/dba280a1d4493541da20ace73c736ac6ecb7f842) | 1ec4eba71a3d9190da36389713927fd3 | aedcc482a09c0f0e24851658fa2d1a59313ddd330eeb52231e9e24cfb8347b64 |
+| `1.26.3322055` | [Download](https://github.com/petebutty/Plugins/releases/download/epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip) | Dec 11 2026, 16:32 UTC | [`31dc56e`](https://github.com/petebutty/Plugins/commit/31dc56e4b7ca5ac14c65b068571ea23f6a466811) | 742857fee0b11acabd04c9ed43cb9872 | 43ef5af89380af278c2d4057d908d8ace4e4b949f864d2949b02f7106430bdb4 |
 
 ---
 
-**Maintainers:** PiratesIRC | **Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/epg-janitor)
+**Maintainers:** PiratesIRC | **Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/epg-janitor)
 
 **Metadata:** [View full manifest](./manifest.json)
 
@@ -97,6 +88,12 @@ siblings do not cross-match, so `Fox Sports 1` does not take `Fox Sports 2`'s
 guide and `ITV2` does not take `ITV2 +1`'s. Regional variants route to the
 correct regional feed. Number words fold to digits, CamelCase splits, and dotted
 compounds split, while radio frequencies are left alone.
+
+**Keep chosen guides across refreshes.** Pinned EPG rules hold a fixed map of channel name
+to guide, for channels that a refresh keeps resetting, such as a trending list whose
+channels Dispatcharr recreates each time its M3U account refreshes. The map is applied
+again after each refresh of the accounts you name. Names match exactly, with no fuzzy
+scoring. See [Pinned EPG rules](https://github.com/PiratesIRC/Dispatcharr-EPG-Janitor-Plugin/blob/main/docs/USER-GUIDE.md#pinned-epg-rules).
 
 **Clean up in bulk.** Remove EPG assignments by regular expression, from hidden
 channels, or from whole groups. Tag channels with missing programme data with a
@@ -167,9 +164,9 @@ it takes effect when the next action or scheduled run finishes; the plugin then
 asks the server to delete this install's figures. Once the server confirms the
 delete, the plugin forgets its id, and ticking the setting again later starts a
 new one; if the delete could not reach the server, the plugin keeps the id and
-retries. The plugin keeps that id and the timing of its reports in
-/data/plugin_stats/epg-janitor/ (install_id, sent, backoff, disabled,
-delete_backoff, lock). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked, or before the server confirms the delete,
+retries. The plugin keeps that id and the timing of its reports in the
+`usage/epg-janitor/` folder of its data directory (install_id, sent, backoff, disabled,
+delete_backoff, lock; on Dispatcharr 0.33, /data/plugin_stats/epg-janitor/). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked, or before the server confirms the delete,
 leaves the old figures on the server, and the new id then sends the full total
 again, so the badge counts it twice.
 
@@ -192,6 +189,33 @@ again, so the badge counts it twice.
 2. **Restart Dispatcharr**. Log out, then `docker restart dispatcharr` (or equivalent).
 3. **Install the new version**. Log back in, import the new zip, enable.
 4. **Your settings are preserved**. Dispatcharr stores plugin settings in its database separately from plugin code. Updates do not clear your configuration.
+
+## Where EPG Janitor keeps its files
+
+Dispatcharr 0.34 gives each plugin a private data directory. On that version EPG Janitor keeps
+its state there, in `/data/plugins/_data/<plugin id>/`. It holds the last scan's results, the
+match tally behind the EPGs Matched badge, and the usage counts folder. The scan progress
+file sits beside it (see below). On Dispatcharr 0.33 nothing moves.
+
+Other places hold files:
+
+- `/data/exports/` holds the CSV exports, as before. It is shared with other plugins, and this
+  plugin deletes only its own `epg_janitor_*.csv` files.
+- `/data/epg_automatch_preview.csv` holds the Auto-Match preview, as before.
+- `/data/epg_janitor_*` and `/data/plugin_stats/` hold the files from earlier versions. The
+  first run on this version copies them across and leaves them where they are, and records
+  what it copied in `migrated.json` inside the data directory. Delete them by hand only when
+  both of these are true: the `failed` list in `migrated.json` is empty, and none of the old
+  files has changed since the time `migrated.json` records. A Dispatcharr process that still
+  runs the earlier version keeps writing the old files until it reloads the plugin, and a
+  restart of Dispatcharr ends that.
+- `/data/plugins/_data/` holds three small files beside the data directory:
+  `<plugin id>.progress.json` (the scan's progress, read by every worker so one scan runs at a
+  time), `<plugin id>.active` and `<plugin id>.migrated`.
+
+Uninstalling the plugin and choosing "delete data" removes the data directory. That takes the
+match tally behind the EPGs Matched badge and this install's anonymous usage id, so a reinstall
+starts a new id. The three small files beside it are not removed by that choice.
 
 ## Official Plugin Hub
 

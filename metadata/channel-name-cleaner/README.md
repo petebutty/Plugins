@@ -14,9 +14,9 @@ Clean up messy IPTV channel names — strip pipe/bracket quality tags (| HD |, (
 
 ### Latest Release
 
-- **Download:** [`channel-name-cleaner-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/channel-name-cleaner-0.2.0/channel-name-cleaner-0.2.0.zip)
-- **Built:** Oct 25 2026, 23:27 UTC
-- **Source Commit:** [`e59d4dc`](https://github.com/Dispatcharr/Plugins/commit/e59d4dc67585aa93c278f17bb7307f8cdd539dc8)
+- **Download:** [`channel-name-cleaner-latest.zip`](https://github.com/petebutty/Plugins/releases/download/channel-name-cleaner-0.2.0/channel-name-cleaner-0.2.0.zip)
+- **Built:** Dec 11 2026, 16:31 UTC
+- **Source Commit:** [`e59d4dc`](https://github.com/petebutty/Plugins/commit/e59d4dc67585aa93c278f17bb7307f8cdd539dc8)
 
 **Checksums:**
 ```
@@ -28,11 +28,11 @@ SHA256: 779e759cf495b32bd6efd345db4151fd8a2522433d3ea717e6f74d42de16d8e6
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `0.2.0` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-name-cleaner-0.2.0/channel-name-cleaner-0.2.0.zip) | Oct 25 2026, 23:27 UTC | [`e59d4dc`](https://github.com/Dispatcharr/Plugins/commit/e59d4dc67585aa93c278f17bb7307f8cdd539dc8) | e29fe20a3140365f6fbeb00a33c8f502 | 779e759cf495b32bd6efd345db4151fd8a2522433d3ea717e6f74d42de16d8e6 |
+| `0.2.0` | [Download](https://github.com/petebutty/Plugins/releases/download/channel-name-cleaner-0.2.0/channel-name-cleaner-0.2.0.zip) | Dec 11 2026, 16:31 UTC | [`e59d4dc`](https://github.com/petebutty/Plugins/commit/e59d4dc67585aa93c278f17bb7307f8cdd539dc8) | e29fe20a3140365f6fbeb00a33c8f502 | 779e759cf495b32bd6efd345db4151fd8a2522433d3ea717e6f74d42de16d8e6 |
 
 ---
 
-**Maintainers:** noodlemctwoodle | **Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/channel-name-cleaner)
+**Maintainers:** noodlemctwoodle | **Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/channel-name-cleaner)
 
 **Metadata:** [View full manifest](./manifest.json)
 

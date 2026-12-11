@@ -2,46 +2,37 @@
 
 # Channel Mapparr
 
-**Version:** `1.26.2971911` | **Author:** PiratesIRC | **Last Updated:** Oct 24 2026, 15:39 UTC
+**Version:** `1.26.3302105` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:26 UTC
 
 Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1422963882548265110) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 ## Downloads
 
 ### Latest Release
 
-- **Download:** [`channel-mapparr-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2971911/channel-mapparr-1.26.2971911.zip)
-- **Built:** Oct 24 2026, 15:39 UTC
-- **Source Commit:** [`b786c14`](https://github.com/Dispatcharr/Plugins/commit/b786c1415f1c629c25bb5c2356ad9d7c2e7e8377)
+- **Download:** [`channel-mapparr-latest.zip`](https://github.com/petebutty/Plugins/releases/download/channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip)
+- **Built:** Dec 11 2026, 16:31 UTC
+- **Source Commit:** [`9a6f5c1`](https://github.com/petebutty/Plugins/commit/9a6f5c134baffd015391ecbd9efd7306c68150ef)
 
 **Checksums:**
 ```
-MD5:    77211ee6ccd7ab69867fdea305bf4636
-SHA256: 7e8c41a78efe6b87adb9243d6cda864c53adbdd2b934580ea0139b58c73456bc
+MD5:    64bce7402a48155c9584d31a0ce1e4e4
+SHA256: af9ec7e57c68cf5b50b8b927db98715b41ff611f00f60b79f5771b8625f0a679
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `1.26.2971911` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2971911/channel-mapparr-1.26.2971911.zip) | Oct 24 2026, 15:39 UTC | [`b786c14`](https://github.com/Dispatcharr/Plugins/commit/b786c1415f1c629c25bb5c2356ad9d7c2e7e8377) | 77211ee6ccd7ab69867fdea305bf4636 | 7e8c41a78efe6b87adb9243d6cda864c53adbdd2b934580ea0139b58c73456bc |
-| `1.26.2911354` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2911354/channel-mapparr-1.26.2911354.zip) | Oct 18 2026, 14:30 UTC | [`1025b6f`](https://github.com/Dispatcharr/Plugins/commit/1025b6f7adb4475fc509f97f9b4725de9711aec4) | 05e2e51c8519fd4cee0abd3e1191d34a | 9fc5b90b11ee4f1dd77b62796ec19d107aabd63ff57ae1008b5ec691f3f715cb |
-| `1.26.2901846` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2901846/channel-mapparr-1.26.2901846.zip) | Oct 17 2026, 21:57 UTC | [`763fa0a`](https://github.com/Dispatcharr/Plugins/commit/763fa0aeccc097965c0056465fd216d33608064f) | 28d3958a01c9d85a51ac4e0a4ca008f1 | 3a7d8a14c94bc1b0d179651558f4c6fa00909f44d10976aa441b1c417a97f0f2 |
-| `1.26.2901605` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2901605/channel-mapparr-1.26.2901605.zip) | Oct 17 2026, 16:15 UTC | [`5741478`](https://github.com/Dispatcharr/Plugins/commit/5741478bb12bae8832897f6600ab4659077bb2dd) | e8fa75b12edc80ca5e0224e61a5fc7e0 | 612b1790cf29f93902add1878ff4c27cf3ac9887a29baeb6bbc4877c5539661d |
-| `1.26.2881225` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2881225/channel-mapparr-1.26.2881225.zip) | Oct 15 2026, 12:43 UTC | [`2e4d8a9`](https://github.com/Dispatcharr/Plugins/commit/2e4d8a9d05aa01b4f6c4f0cea38f34cbe5ecc8fa) | df503d0bca03c1cf4b3f5aea6f1d4ec2 | 5014961f5d8c6834b00a276e1422be4674eb45916e11fcfcd3397df0e9e0884e |
-| `1.26.2840039` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2840039/channel-mapparr-1.26.2840039.zip) | Oct 11 2026, 00:45 UTC | [`f2c9af3`](https://github.com/Dispatcharr/Plugins/commit/f2c9af3a4ca59c83fbb38b5bd83e532dcdd1ca13) | d48c1dafb1d5460221d7f6631e6e1347 | e2d45292add8312bccf6d95e5e08c66940fc9b5e2797507247c61d879c6d5474 |
-| `1.26.2832116` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2832116/channel-mapparr-1.26.2832116.zip) | Oct 10 2026, 21:22 UTC | [`946dc08`](https://github.com/Dispatcharr/Plugins/commit/946dc0869e372b73492427ea23e726ce40a55d52) | 2a059d2d1e503648e56924fb96905f07 | 02462e8be15eba5bce651b6befcdee17c3c39945618e18d8bb8eefde607d6f1f |
-| `1.26.2481147` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2481147/channel-mapparr-1.26.2481147.zip) | Sep 05 2026, 17:24 UTC | [`ffc025f`](https://github.com/Dispatcharr/Plugins/commit/ffc025f3bfd9396fcd0498d3bc03cec22ef5d7e0) | 2b618f3b86c63621911ebae1eb43924c | 9953f5f0364d96207c5864a1ef12759ca19b9c0c3e4fb07bc9414b76aa478fb4 |
-| `1.26.2291823` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2291823/channel-mapparr-1.26.2291823.zip) | Aug 17 2026, 23:39 UTC | [`f12b615`](https://github.com/Dispatcharr/Plugins/commit/f12b61552da0f0cb899d87fffde316cf2223f351) | e73db45b7c6a29be4a5fb1407fa56312 | e51b802391b0f3f8e2e3f0fbbc9360f265970c3fdc1279cc0af297be86126ac1 |
-| `1.26.2241315` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2241315/channel-mapparr-1.26.2241315.zip) | Aug 12 2026, 18:50 UTC | [`e745323`](https://github.com/Dispatcharr/Plugins/commit/e745323441f3a9aa3c7a5712db5c931c5e488383) | f28e5f90e155131fc07c5dd622b43ece | e992a3b732d4659e1dbff54ca0f8fb3b3d25bcde9b738b958086f2d172a5b222 |
+| `1.26.3302105` | [Download](https://github.com/petebutty/Plugins/releases/download/channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip) | Dec 11 2026, 16:31 UTC | [`9a6f5c1`](https://github.com/petebutty/Plugins/commit/9a6f5c134baffd015391ecbd9efd7306c68150ef) | 64bce7402a48155c9584d31a0ce1e4e4 | af9ec7e57c68cf5b50b8b927db98715b41ff611f00f60b79f5771b8625f0a679 |
 
 ---
 
-**Maintainers:** PiratesIRC | **Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/channel-mapparr)
+**Maintainers:** PiratesIRC | **Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/channel-mapparr)
 
 **Metadata:** [View full manifest](./manifest.json)
 
@@ -74,7 +65,7 @@ A Dispatcharr plugin that standardizes broadcast (OTA) and premium/cable channel
 **Organizing**
 * **Category-based grouping**: move channels into groups by content category.
 * **M3U stream import**: create channels from streams, organized by category, in the background.
-* **Scoping**: process only named groups, or exclude groups with wildcard patterns. A pattern matching nothing refuses the run rather than silently processing everything.
+* **Scoping**: pick the channel groups to process, or the groups to exclude, from lists of the groups that exist; each list also offers one prefix pattern per group-name prefix, such as `US|*`. An entry matching nothing refuses the run rather than silently processing everything.
 * **Logos**: one default logo in bulk, or per-channel artwork fuzzy-matched against the [tv-logo/tv-logos](https://github.com/tv-logo/tv-logos) repository.
 
 **Seeing what happened**
@@ -101,7 +92,7 @@ rather than after 102. The plugin settings that name your M3U sources are delibe
 this page.*
 
 ## Requirements
-* Dispatcharr v0.20.0+
+* Dispatcharr v0.34.0+
 * Internet access, only for **Apply Per-Channel Logos (tv-logos)**, which fetches the logo file list from GitHub. The anonymous usage counts report (see below) also needs it, and it never blocks a run. Every other action works without it. The plugin no longer checks for its own updates.
 * The [Newsflasharr](https://github.com/PiratesIRC/Dispatcharr-Newsflasharr-Plugin) plugin, only if you want **emailed reports**. It is what actually sends the mail. Channel Mapparr does not require it: with Newsflasharr absent or disabled, nothing is sent and nothing fails.
 
@@ -124,7 +115,28 @@ The server stores that id with the total and the date of the last report, and ke
 
 What counts as an active install: an install that sent at least one report in the last 30 UTC days. A badge changes after the server's hourly recount, which runs at the start of each UTC hour, and Shields may cache the badge for up to an hour more, so a new report can take up to about two hours to show.
 
-The setting is the last one in the settings form, in its own section. Unticking it takes effect when the next action finishes; the plugin then asks the server to delete this install's figures. Once the server confirms the delete, the plugin forgets its id, and ticking the setting again later starts a new one; if the delete could not reach the server, the plugin keeps the id and retries. The plugin keeps that id and the timing of its reports in /data/plugin_stats/channel-mapparr/ (install_id, sent, backoff, disabled, delete_backoff, lock). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked, or before the server confirms the delete, leaves the old figures on the server, and the new id then sends the full total again, so the badge counts it twice.
+The setting is the last one in the settings form, in its own section. Unticking it takes effect when the next action finishes; the plugin then asks the server to delete this install's figures. Once the server confirms the delete, the plugin forgets its id, and ticking the setting again later starts a new one; if the delete could not reach the server, the plugin keeps the id and retries. The plugin keeps that id and the timing of its reports in the usage folder of its data folder (usage/channel-mapparr/ under /data/plugins/_data/, see Where Channel Mapparr keeps its files) (install_id, sent, backoff, disabled, delete_backoff, lock). To start a new id, untick the setting and let an action run so the server deletes this install's figures; deleting that folder while the setting is ticked, or before the server confirms the delete, leaves the old figures on the server, and the new id then sends the full total again, so the badge counts it twice.
+
+## Where Channel Mapparr keeps its files
+
+The plugin keeps its private files in its data folder. Dispatcharr creates that folder under /data/plugins/_data/, named for the plugin's slug, or its key when it has no slug. The key comes from the plugin's folder name, and the folder can carry different names on different installs (`channel-mapparr`, `channel_maparr` and `channel_mapparr` have all been seen). The folder name follows Dispatcharr's own rule (its `stable_plugin_data_path` function); this repository does not verify that rule. When the directory Dispatcharr passes differs from the one the plugin resolved, the plugin names the resolved directory in a warning. On the first start after an upgrade the plugin copies the files it used to keep under /data into that folder. The copy never deletes, renames or edits an old file, and a file already in the data folder is left as it is. The copy is recorded in migrated.json in the data folder.
+
+Inside the data folder:
+
+- channel_mapparr_loaded_channels.json: the last channel list the plugin loaded.
+- channel_mapparr_progress.json: the progress of the running or last action, read by Show Status.
+- channel_mapparr_m3u_import_results.json: the results of the last M3U import.
+- channel_maparr_rename_counts.jsonl: the Channels Renamed tally, one line per run that renamed a channel. It is append only.
+- logo_backups/: the logos that Replace Logos (tv-logos) replaced, saved before each real run changes anything.
+- usage/channel-mapparr/: the usage reporter's install id and send record.
+
+Outside the data folder:
+
+- /data/plugins/_shared/newsflasharr/channel-mapparr/: the emailed reports that Newsflasharr attaches. Newsflasharr reads them from there.
+- /data/exports/: the CSV exports. Seven plugins share this folder, and the plugin deletes only its own exports from it.
+- /data/channel-mapparr/report_count.json: the count of reports built, which Newsflasharr's Show Status reads at that path, so it stays there.
+
+Delete data on uninstall removes the data folder, with the tally and the install id in it. It does not remove the shared reports folder or /data/exports. Once migrated.json shows no failed copy, the old /data files can be removed by hand, provided no old file has changed since the time recorded in migrated.json, because a process still running the previous version keeps writing them.
 
 ## Documentation
 

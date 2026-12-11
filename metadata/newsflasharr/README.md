@@ -14,9 +14,9 @@ Central notification service: other plugins drop events, Newsflasharr routes the
 
 ### Latest Release
 
-- **Download:** [`newsflasharr-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip)
-- **Built:** Oct 10 2026, 21:19 UTC
-- **Source Commit:** [`1382282`](https://github.com/Dispatcharr/Plugins/commit/13822829cdf4fed14bf51148eceb56804a0c57b8)
+- **Download:** [`newsflasharr-latest.zip`](https://github.com/petebutty/Plugins/releases/download/newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip)
+- **Built:** Dec 11 2026, 16:33 UTC
+- **Source Commit:** [`1382282`](https://github.com/petebutty/Plugins/commit/13822829cdf4fed14bf51148eceb56804a0c57b8)
 
 **Checksums:**
 ```
@@ -28,17 +28,11 @@ SHA256: e96cf9c084f9f8c1c8d09dcbaaa59e9b46ff11253a118673acbc345317d1aa57
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `1.26.2832058` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip) | Oct 10 2026, 21:19 UTC | [`1382282`](https://github.com/Dispatcharr/Plugins/commit/13822829cdf4fed14bf51148eceb56804a0c57b8) | a1c76e77e51c92b684114d2fb6049be9 | e96cf9c084f9f8c1c8d09dcbaaa59e9b46ff11253a118673acbc345317d1aa57 |
-| `1.26.2821932` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2821932/newsflasharr-1.26.2821932.zip) | Oct 09 2026, 19:58 UTC | [`a495c83`](https://github.com/Dispatcharr/Plugins/commit/a495c83cccc3b7157f91c882097d8066ccd636f7) | 1079635341f319eeb4fa61bea2a5a3a1 | 057f7b59bdb5e429ee7e74446f2ba18fd3bd255246aa2b7e4a195ae46828778d |
-| `1.26.2481646` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2481646/newsflasharr-1.26.2481646.zip) | Sep 05 2026, 17:22 UTC | [`c6b7006`](https://github.com/Dispatcharr/Plugins/commit/c6b7006471cbd1d5f99533347a07b6f05342a084) | a71e154142d18e3b1612521562af1066 | 1dec53fd867101fef01e44cc4dfe1bfdd2e822987712f2d34c5911b1d55757c4 |
-| `1.26.2241159` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2241159/newsflasharr-1.26.2241159.zip) | Aug 12 2026, 12:06 UTC | [`5c239be`](https://github.com/Dispatcharr/Plugins/commit/5c239be35a9e5d5db0cfbf45f36c9217d097631e) | 35077cbb21fe71e46e3e0c7bc8a5ac1c | aedcc20dc974739bd7cdc92586f565cd847fb2da03edcda448cf6c94996dc2f6 |
-| `1.26.2191208` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2191208/newsflasharr-1.26.2191208.zip) | Aug 07 2026, 13:49 UTC | [`1df507c`](https://github.com/Dispatcharr/Plugins/commit/1df507c31074da7de450b53082a325fe8e604644) | 5e9a3272ce95845282e4e2f85302db2d | ee926fe8a4bd90518ac00bce29edfdbe8eba84471b802a3a870b8c90d087b6ae |
-| `1.26.2171427` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2171427/newsflasharr-1.26.2171427.zip) | Aug 06 2026, 11:42 UTC | [`b8b1f11`](https://github.com/Dispatcharr/Plugins/commit/b8b1f116536b65e2a4394e55491240254d1075a3) | ecf6724f53f31440ff94a76eeef820bf | fac709e3810574cb727d92218fb7308519c2ba65c989bd0144cf535c9d9c11da |
-| `1.26.2142011` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2142011/newsflasharr-1.26.2142011.zip) | Aug 02 2026, 20:37 UTC | [`b8a8998`](https://github.com/Dispatcharr/Plugins/commit/b8a8998fd68c1f4ca9491576c11658ead84ed633) | 8d0e25158ba305752e053e7f76922034 | a056087da39ca2dc2fcdd89c2debf2218e20233438a6894254f9f3fc471f97f4 |
+| `1.26.2832058` | [Download](https://github.com/petebutty/Plugins/releases/download/newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip) | Dec 11 2026, 16:33 UTC | [`1382282`](https://github.com/petebutty/Plugins/commit/13822829cdf4fed14bf51148eceb56804a0c57b8) | a1c76e77e51c92b684114d2fb6049be9 | e96cf9c084f9f8c1c8d09dcbaaa59e9b46ff11253a118673acbc345317d1aa57 |
 
 ---
 
-**Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/newsflasharr)
+**Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/newsflasharr)
 
 **Metadata:** [View full manifest](./manifest.json)
 

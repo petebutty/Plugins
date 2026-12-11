@@ -1,0 +1,2385 @@
+{
+  "observed_at": "2026-12-11T16:34:46.690777+00:00",
+  "plugins": {
+    "aeriotv-presets": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 12
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 12
+        }
+      },
+      "historical": {
+        "aeriotv-presets-0.0.2": {
+          "download_count": 2,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "aeriotv-presets-0.0.3": {
+          "download_count": 1,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "aeriotv-presets-0.0.4": {
+          "download_count": 3,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "aeriotv-presets-0.0.5": {
+          "download_count": 3,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "aeriotv-presets-0.0.6": {
+          "download_count": 3,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478498423": {
+          "assets": {
+            "866227459": 0
+          },
+          "tag": "aeriotv-presets-0.0.8"
+        }
+      }
+    },
+    "audio-buffer-tuner": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 136
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 136
+        }
+      },
+      "historical": {
+        "audio-buffer-tuner-0.3.5": {
+          "download_count": 136,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        }
+      },
+      "releases": {
+        "478498499": {
+          "assets": {
+            "866227792": 0
+          },
+          "tag": "audio-buffer-tuner-0.4.2"
+        }
+      }
+    },
+    "automap-channelarr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 107
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 107
+        }
+      },
+      "historical": {
+        "automap-channelarr-0.2.0": {
+          "download_count": 107,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478498565": {
+          "assets": {
+            "866228016": 0
+          },
+          "tag": "automap-channelarr-0.4.2"
+        }
+      }
+    },
+    "channel-mapparr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 4234
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 4234
+        }
+      },
+      "historical": {
+        "channel-mapparr-1.26.2241232": {
+          "download_count": 3,
+          "observed_at": "2026-10-24T13:57:12Z",
+          "source_commit": "56984e026d1de68dfc793287afab6825570d1b81"
+        },
+        "channel-mapparr-1.26.2241315": {
+          "download_count": 315,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2291823": {
+          "download_count": 825,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2481147": {
+          "download_count": 1368,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2832116": {
+          "download_count": 23,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2840039": {
+          "download_count": 435,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2881225": {
+          "download_count": 177,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2901605": {
+          "download_count": 44,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2901846": {
+          "download_count": 70,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2911354": {
+          "download_count": 437,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "channel-mapparr-1.26.2971911": {
+          "download_count": 537,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478498627": {
+          "assets": {
+            "866228297": 0
+          },
+          "tag": "channel-mapparr-1.26.3302105"
+        }
+      }
+    },
+    "channel-name-cleaner": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478498742": {
+          "assets": {
+            "866228671": 0
+          },
+          "tag": "channel-name-cleaner-0.2.0"
+        }
+      }
+    },
+    "clapparr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478498820": {
+          "assets": {
+            "866228959": 0
+          },
+          "tag": "clapparr-1.3.0"
+        }
+      }
+    },
+    "could-not-dispatch": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 1811
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 1811
+        }
+      },
+      "historical": {
+        "could-not-dispatch-0.1.0": {
+          "download_count": 532,
+          "observed_at": "2026-10-30T17:33:59Z",
+          "source_commit": "1ed06d293862790bbe49ce459dd1d635e1997ef0"
+        },
+        "could-not-dispatch-0.2.1": {
+          "download_count": 28,
+          "observed_at": "2026-11-04T19:48:13Z",
+          "source_commit": "e4aa82e191c4cc3360cd46974ec1e3de8da9c913"
+        },
+        "could-not-dispatch-0.3.1": {
+          "download_count": 14,
+          "observed_at": "2026-11-09T02:43:45Z",
+          "source_commit": "8c4fc60c102c93bc30dde861295a31d0cf2e9af6"
+        },
+        "could-not-dispatch-0.3.3": {
+          "download_count": 19,
+          "observed_at": "2026-11-09T13:06:54Z",
+          "source_commit": "ad70ab1c6323bb2b53889dbec35b4734fcbd667f"
+        },
+        "could-not-dispatch-0.4.0": {
+          "download_count": 363,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.5.0": {
+          "download_count": 322,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.5.1": {
+          "download_count": 17,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.6.0": {
+          "download_count": 153,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.7.0": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.7.1": {
+          "download_count": 66,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.7.2": {
+          "download_count": 143,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.7.3": {
+          "download_count": 122,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.7.4": {
+          "download_count": 4,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "could-not-dispatch-0.7.5": {
+          "download_count": 22,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478498903": {
+          "assets": {
+            "866229217": 0
+          },
+          "tag": "could-not-dispatch-0.8.0"
+        }
+      }
+    },
+    "decypharr-vod": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 163
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 163
+        }
+      },
+      "historical": {
+        "decypharr-vod-0.4.7": {
+          "download_count": 30,
+          "observed_at": "2026-11-09T12:09:21Z",
+          "source_commit": "e5ca599df7428b1958c4b08f897158da24b7c447"
+        },
+        "decypharr-vod-0.4.8": {
+          "download_count": 67,
+          "observed_at": "2026-11-09T12:09:21Z",
+          "source_commit": "e5ca599df7428b1958c4b08f897158da24b7c447"
+        },
+        "decypharr-vod-0.4.9": {
+          "download_count": 18,
+          "observed_at": "2026-11-09T12:09:21Z",
+          "source_commit": "e5ca599df7428b1958c4b08f897158da24b7c447"
+        },
+        "decypharr-vod-0.5.0": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T12:09:21Z",
+          "source_commit": "e5ca599df7428b1958c4b08f897158da24b7c447"
+        },
+        "decypharr-vod-0.5.1": {
+          "download_count": 12,
+          "observed_at": "2026-11-09T12:09:21Z",
+          "source_commit": "e5ca599df7428b1958c4b08f897158da24b7c447"
+        },
+        "decypharr-vod-0.5.2": {
+          "download_count": 7,
+          "observed_at": "2026-11-09T12:09:21Z",
+          "source_commit": "e5ca599df7428b1958c4b08f897158da24b7c447"
+        },
+        "decypharr-vod-1.0.0": {
+          "download_count": 7,
+          "observed_at": "2026-11-09T12:09:21Z",
+          "source_commit": "e5ca599df7428b1958c4b08f897158da24b7c447"
+        },
+        "decypharr-vod-1.0.1": {
+          "download_count": 16,
+          "observed_at": "2026-11-09T12:09:21Z",
+          "source_commit": "e5ca599df7428b1958c4b08f897158da24b7c447"
+        }
+      },
+      "releases": {
+        "478498991": {
+          "assets": {
+            "866229503": 0
+          },
+          "tag": "decypharr-vod-1.0.7"
+        }
+      }
+    },
+    "dispatcharr-exporter": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 519
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 519
+        }
+      },
+      "historical": {
+        "dispatcharr-exporter-2.4.2": {
+          "download_count": 5,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-exporter-3.0.0": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-exporter-3.0.1": {
+          "download_count": 102,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-exporter-3.1.0": {
+          "download_count": 355,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-exporter-3.2.0": {
+          "download_count": 51,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499056": {
+          "assets": {
+            "866229735": 0
+          },
+          "tag": "dispatcharr-exporter-3.4.0"
+        }
+      }
+    },
+    "dispatcharr-ranked-matchups": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 915
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 915
+        }
+      },
+      "historical": {
+        "dispatcharr-ranked-matchups-1.29.0": {
+          "download_count": 11,
+          "observed_at": "2026-11-08T13:18:27Z",
+          "source_commit": "769315d9dc3ecc2a8085a526102c8ac8b661b191"
+        },
+        "dispatcharr-ranked-matchups-1.30.1": {
+          "download_count": 2,
+          "observed_at": "2026-11-08T22:07:06Z",
+          "source_commit": "1a4e5796e4e39772d6bba35e1116190ca5cd849d"
+        },
+        "dispatcharr-ranked-matchups-1.31.0": {
+          "download_count": 243,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.32.0": {
+          "download_count": 7,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.33.0": {
+          "download_count": 15,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.33.1": {
+          "download_count": 12,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.33.2": {
+          "download_count": 79,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.34.0": {
+          "download_count": 142,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.35.0": {
+          "download_count": 38,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.36.0": {
+          "download_count": 341,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.36.1": {
+          "download_count": 5,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatcharr-ranked-matchups-1.36.2": {
+          "download_count": 20,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499143": {
+          "assets": {
+            "866229987": 0
+          },
+          "tag": "dispatcharr-ranked-matchups-2.0.2"
+        }
+      }
+    },
+    "dispatcharr2otel": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478499237": {
+          "assets": {
+            "866230268": 0
+          },
+          "tag": "dispatcharr2otel-0.1.0"
+        }
+      }
+    },
+    "dispatchwrapparr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 995
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 995
+        }
+      },
+      "historical": {
+        "dispatchwrapparr-1.6.2": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatchwrapparr-1.7.0": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatchwrapparr-1.7.1": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatchwrapparr-1.7.2": {
+          "download_count": 28,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatchwrapparr-1.7.3": {
+          "download_count": 127,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatchwrapparr-1.7.4": {
+          "download_count": 182,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatchwrapparr-1.7.5": {
+          "download_count": 136,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatchwrapparr-1.7.6": {
+          "download_count": 330,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "dispatchwrapparr-1.7.7": {
+          "download_count": 174,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499304": {
+          "assets": {
+            "866230540": 0
+          },
+          "tag": "dispatchwrapparr-1.7.8"
+        }
+      }
+    },
+    "dustarr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 825
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 825
+        }
+      },
+      "historical": {
+        "dustarr-1.26.2362242": {
+          "download_count": 112,
+          "observed_at": "2026-11-09T18:41:01Z",
+          "source_commit": "4e52f9685847d9f21a14ef18c854098ff4912c24"
+        },
+        "dustarr-1.26.2481620": {
+          "download_count": 283,
+          "observed_at": "2026-11-09T18:41:01Z",
+          "source_commit": "4e52f9685847d9f21a14ef18c854098ff4912c24"
+        },
+        "dustarr-1.26.2821314": {
+          "download_count": 25,
+          "observed_at": "2026-11-09T18:41:01Z",
+          "source_commit": "4e52f9685847d9f21a14ef18c854098ff4912c24"
+        },
+        "dustarr-1.26.2832018": {
+          "download_count": 139,
+          "observed_at": "2026-11-09T18:41:01Z",
+          "source_commit": "4e52f9685847d9f21a14ef18c854098ff4912c24"
+        },
+        "dustarr-1.26.2901903": {
+          "download_count": 266,
+          "observed_at": "2026-11-09T18:41:01Z",
+          "source_commit": "4e52f9685847d9f21a14ef18c854098ff4912c24"
+        }
+      },
+      "releases": {
+        "478499382": {
+          "assets": {
+            "866230799": 0
+          },
+          "tag": "dustarr-1.26.3302105"
+        }
+      }
+    },
+    "embyfin-stream-cleanup": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 458
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 458
+        }
+      },
+      "historical": {
+        "embyfin-stream-cleanup-1.0.0": {
+          "download_count": 3,
+          "observed_at": "2026-10-29T13:40:52Z",
+          "source_commit": "fc786d1513fef89db8df22ae5b60be2778e94312"
+        },
+        "embyfin-stream-cleanup-1.0.1": {
+          "download_count": 3,
+          "observed_at": "2026-10-29T13:40:52Z",
+          "source_commit": "fc786d1513fef89db8df22ae5b60be2778e94312"
+        },
+        "embyfin-stream-cleanup-1.1.0": {
+          "download_count": 3,
+          "observed_at": "2026-10-29T13:40:52Z",
+          "source_commit": "fc786d1513fef89db8df22ae5b60be2778e94312"
+        },
+        "embyfin-stream-cleanup-1.1.1": {
+          "download_count": 4,
+          "observed_at": "2026-10-29T13:40:52Z",
+          "source_commit": "fc786d1513fef89db8df22ae5b60be2778e94312"
+        },
+        "embyfin-stream-cleanup-1.1.2": {
+          "download_count": 6,
+          "observed_at": "2026-10-29T13:40:52Z",
+          "source_commit": "fc786d1513fef89db8df22ae5b60be2778e94312"
+        },
+        "embyfin-stream-cleanup-1.2.0": {
+          "download_count": 439,
+          "observed_at": "2026-10-29T13:40:52Z",
+          "source_commit": "fc786d1513fef89db8df22ae5b60be2778e94312"
+        }
+      },
+      "releases": {
+        "478499458": {
+          "assets": {
+            "866231051": 0
+          },
+          "tag": "embyfin-stream-cleanup-1.3.0"
+        }
+      }
+    },
+    "epg-and-sports-editor": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 1400
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 1400
+        }
+      },
+      "historical": {
+        "epg-and-sports-editor-0.4.08": {
+          "download_count": 50,
+          "observed_at": "2026-10-21T13:28:42Z",
+          "source_commit": "f444125636ce096ccacb5578259878b049999567"
+        },
+        "epg-and-sports-editor-0.5.00": {
+          "download_count": 34,
+          "observed_at": "2026-10-22T23:54:38Z",
+          "source_commit": "3344220170f0f697d6479bfbd0ac47d50cc4a9c8"
+        },
+        "epg-and-sports-editor-0.5.01": {
+          "download_count": 14,
+          "observed_at": "2026-10-24T11:27:01Z",
+          "source_commit": "4b2f0b5059a0c38a01270c9f16ac663623d77662"
+        },
+        "epg-and-sports-editor-0.5.02": {
+          "download_count": 11,
+          "observed_at": "2026-10-24T13:17:59Z",
+          "source_commit": "c0595d65e604be56e063d9dfe9d1f1d2ca40e42b"
+        },
+        "epg-and-sports-editor-0.5.03": {
+          "download_count": 11,
+          "observed_at": "2026-10-24T19:52:07Z",
+          "source_commit": "b69f87428bfdea55a3be93594d7a4f0db0db3855"
+        },
+        "epg-and-sports-editor-0.5.04": {
+          "download_count": 49,
+          "observed_at": "2026-10-26T14:14:44Z",
+          "source_commit": "35039ffbade25aec29825623c50d193ae3a7525a"
+        },
+        "epg-and-sports-editor-0.5.05": {
+          "download_count": 4,
+          "observed_at": "2026-10-29T13:40:52Z",
+          "source_commit": "fc786d1513fef89db8df22ae5b60be2778e94312"
+        },
+        "epg-and-sports-editor-0.5.06": {
+          "download_count": 53,
+          "observed_at": "2026-11-01T22:25:28Z",
+          "source_commit": "7dc77f8573505a6785a2c0117b01c22a275d6f38"
+        },
+        "epg-and-sports-editor-0.5.07": {
+          "download_count": 133,
+          "observed_at": "2026-11-04T00:26:32Z",
+          "source_commit": "8399d3223ceb1f35aed9e2bc1c52e5d35f004109"
+        },
+        "epg-and-sports-editor-0.5.08": {
+          "download_count": 355,
+          "observed_at": "2026-11-05T13:08:13Z",
+          "source_commit": "3f49516591ec9d337f4b8b895936f361a8666a6c"
+        },
+        "epg-and-sports-editor-0.5.09": {
+          "download_count": 38,
+          "observed_at": "2026-11-05T13:42:16Z",
+          "source_commit": "ddc52ebbb584f5f604a944416757fadaeba71d28"
+        },
+        "epg-and-sports-editor-0.5.10": {
+          "download_count": 71,
+          "observed_at": "2026-11-06T17:15:35Z",
+          "source_commit": "5892d4a847cafb19b0ac81cfb3fdb2a4c568c255"
+        },
+        "epg-and-sports-editor-0.5.11": {
+          "download_count": 7,
+          "observed_at": "2026-11-07T01:24:49Z",
+          "source_commit": "9501f0f9a532cc16c7ac4e54120f0d5ffb0e0faf"
+        },
+        "epg-and-sports-editor-0.5.12": {
+          "download_count": 25,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.13": {
+          "download_count": 82,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.14": {
+          "download_count": 125,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.15": {
+          "download_count": 99,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.16": {
+          "download_count": 31,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.17": {
+          "download_count": 38,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.18": {
+          "download_count": 36,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.19": {
+          "download_count": 32,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.20": {
+          "download_count": 2,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-and-sports-editor-0.5.21": {
+          "download_count": 100,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499534": {
+          "assets": {
+            "866231320": 0
+          },
+          "tag": "epg-and-sports-editor-0.6.07"
+        }
+      }
+    },
+    "epg-janitor": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 5998
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 5998
+        }
+      },
+      "historical": {
+        "epg-janitor-1.26.1021352": {
+          "download_count": 4,
+          "observed_at": "2026-10-24T07:02:45Z",
+          "source_commit": "2794f45adfb2f3cf91ea587c1bcf5b4572767ef6"
+        },
+        "epg-janitor-1.26.1420824": {
+          "download_count": 314,
+          "observed_at": "2026-10-24T15:39:36Z",
+          "source_commit": "8f08cd329c7eb89c818b660b2a7bbbd3ace7aa0f"
+        },
+        "epg-janitor-1.26.1660712": {
+          "download_count": 580,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.1791309": {
+          "download_count": 1161,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.2241113": {
+          "download_count": 8,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.2241232": {
+          "download_count": 179,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.2281111": {
+          "download_count": 699,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.2481223": {
+          "download_count": 1293,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.2832018": {
+          "download_count": 546,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.2901817": {
+          "download_count": 444,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.2971048": {
+          "download_count": 40,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "epg-janitor-1.26.2971931": {
+          "download_count": 730,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499609": {
+          "assets": {
+            "866231587": 0
+          },
+          "tag": "epg-janitor-1.26.3322055"
+        }
+      }
+    },
+    "event-channel-managarr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 2167
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 2167
+        }
+      },
+      "historical": {
+        "event-channel-managarr-1.26.2490035": {
+          "download_count": 288,
+          "observed_at": "2026-10-25T14:09:58Z",
+          "source_commit": "0ec12888a5d3e3c4651180f62fbbc9fd8455823f"
+        },
+        "event-channel-managarr-1.26.2561458": {
+          "download_count": 6,
+          "observed_at": "2026-10-25T14:17:48Z",
+          "source_commit": "384b700dc1832c1c4d8f7276364ce0c9300aabae"
+        },
+        "event-channel-managarr-1.26.2561545": {
+          "download_count": 201,
+          "observed_at": "2026-11-07T01:24:49Z",
+          "source_commit": "9501f0f9a532cc16c7ac4e54120f0d5ffb0e0faf"
+        },
+        "event-channel-managarr-1.26.2621024": {
+          "download_count": 68,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.2631853": {
+          "download_count": 492,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.2821323": {
+          "download_count": 14,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.2821849": {
+          "download_count": 3,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.2821924": {
+          "download_count": 41,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.2831317": {
+          "download_count": 27,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.2832019": {
+          "download_count": 505,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.2981408": {
+          "download_count": 17,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.2981641": {
+          "download_count": 388,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "event-channel-managarr-1.26.3111512": {
+          "download_count": 117,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499690": {
+          "assets": {
+            "866231838": 0
+          },
+          "tag": "event-channel-managarr-1.26.3321948"
+        }
+      }
+    },
+    "gluetun-rotate": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 509
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 509
+        }
+      },
+      "historical": {
+        "gluetun-rotate-0.2.1": {
+          "download_count": 49,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "gluetun-rotate-0.3.0": {
+          "download_count": 136,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "gluetun-rotate-0.4.0": {
+          "download_count": 270,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "gluetun-rotate-0.5.0": {
+          "download_count": 46,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "gluetun-rotate-0.5.2": {
+          "download_count": 8,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499741": {
+          "assets": {
+            "866232057": 0
+          },
+          "tag": "gluetun-rotate-0.7.0"
+        }
+      }
+    },
+    "guide-watchdog": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478499825": {
+          "assets": {
+            "866232281": 0
+          },
+          "tag": "guide-watchdog-1.2.2"
+        }
+      }
+    },
+    "iptv-checker": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 6435
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 6435
+        }
+      },
+      "historical": {
+        "iptv-checker-1.26.1741204": {
+          "download_count": 1337,
+          "observed_at": "2026-11-01T21:51:23Z",
+          "source_commit": "ab502add8dd4417cf2cc322f08305701b5ceb756"
+        },
+        "iptv-checker-1.26.2181303": {
+          "download_count": 6,
+          "observed_at": "2026-11-08T03:09:43Z",
+          "source_commit": "a12fcb14ef3574acbee365c63fbfdd265b2bf08d"
+        },
+        "iptv-checker-1.26.2191151": {
+          "download_count": 12,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.2191412": {
+          "download_count": 55,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.2201040": {
+          "download_count": 822,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.2402308": {
+          "download_count": 442,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.2481600": {
+          "download_count": 719,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.2561754": {
+          "download_count": 995,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.2831712": {
+          "download_count": 539,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.2901902": {
+          "download_count": 875,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.3052213": {
+          "download_count": 475,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "iptv-checker-1.26.3121307": {
+          "download_count": 158,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499890": {
+          "assets": {
+            "866232484": 0
+          },
+          "tag": "iptv-checker-1.26.3401200"
+        }
+      }
+    },
+    "lineuparr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 4374
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 4374
+        }
+      },
+      "historical": {
+        "lineuparr-1.26.2271740": {
+          "download_count": 106,
+          "observed_at": "2026-11-01T21:38:10Z",
+          "source_commit": "f39a3703fb8369e8a83322d4986a83675419ce7f"
+        },
+        "lineuparr-1.26.2291211": {
+          "download_count": 500,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.2421451": {
+          "download_count": 284,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.2481702": {
+          "download_count": 428,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.2561550": {
+          "download_count": 891,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.2821835": {
+          "download_count": 52,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.2831530": {
+          "download_count": 580,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.2880000": {
+          "download_count": 48,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.2881058": {
+          "download_count": 241,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.2901915": {
+          "download_count": 803,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "lineuparr-1.26.3052143": {
+          "download_count": 441,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478499975": {
+          "assets": {
+            "866232776": 0
+          },
+          "tag": "lineuparr-1.26.3302148"
+        }
+      }
+    },
+    "logo-library": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478500039": {
+          "assets": {
+            "866233100": 0
+          },
+          "tag": "logo-library-0.2.1"
+        }
+      }
+    },
+    "m3u-expiration-notifier": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478500116": {
+          "assets": {
+            "866233355": 0
+          },
+          "tag": "m3u-expiration-notifier-1.0.0"
+        }
+      }
+    },
+    "multiview": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 1667
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 1667
+        }
+      },
+      "historical": {
+        "multiview-0.2.1": {
+          "download_count": 28,
+          "observed_at": "2026-11-06T02:37:43Z",
+          "source_commit": "9bcbf1caa6ae9768c86d0dcd2326144dadfe264d"
+        },
+        "multiview-0.2.2": {
+          "download_count": 23,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.2.3": {
+          "download_count": 107,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.3.0": {
+          "download_count": 98,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.3.1": {
+          "download_count": 140,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.4.0": {
+          "download_count": 4,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.4.1": {
+          "download_count": 62,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.4.2": {
+          "download_count": 356,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.4.3": {
+          "download_count": 479,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.5.0": {
+          "download_count": 297,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "multiview-0.5.0-dev-222a0fb2": {
+          "download_count": 2,
+          "observed_at": "2026-11-06T02:37:43Z",
+          "source_commit": "9bcbf1caa6ae9768c86d0dcd2326144dadfe264d"
+        },
+        "multiview-0.5.0-dev-4f9861bd": {
+          "download_count": 3,
+          "observed_at": "2026-11-03T19:46:18Z",
+          "source_commit": "b1ac26c070ccab737e447459cc2ddf831d6f04dd"
+        },
+        "multiview-0.5.0-dev-a15bfce3": {
+          "download_count": 1,
+          "observed_at": "2026-11-04T00:51:29Z",
+          "source_commit": "341c0fc6df1f6ba4f5d9c1e739ed16220f04652a"
+        },
+        "multiview-0.5.0-dev-cc2d9f1d": {
+          "download_count": 2,
+          "observed_at": "2026-11-04T18:20:00Z",
+          "source_commit": "b020250ecfcca039d370d3cea11c58131330ca87"
+        },
+        "multiview-0.6.0": {
+          "download_count": 65,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478500178": {
+          "assets": {
+            "866233552": 0
+          },
+          "tag": "multiview-0.7.0"
+        }
+      }
+    },
+    "newsflasharr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 329
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 329
+        }
+      },
+      "historical": {
+        "newsflasharr-1.26.2142011": {
+          "download_count": 20,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "newsflasharr-1.26.2171427": {
+          "download_count": 3,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "newsflasharr-1.26.2191208": {
+          "download_count": 28,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "newsflasharr-1.26.2241159": {
+          "download_count": 98,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "newsflasharr-1.26.2481646": {
+          "download_count": 164,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "newsflasharr-1.26.2821932": {
+          "download_count": 16,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478500261": {
+          "assets": {
+            "866233851": 0
+          },
+          "tag": "newsflasharr-1.26.2832058"
+        }
+      }
+    },
+    "nhl-tonight": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478500315": {
+          "assets": {
+            "866234059": 0
+          },
+          "tag": "nhl-tonight-1.0.3"
+        }
+      }
+    },
+    "packet-slapper": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 281
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 281
+        }
+      },
+      "historical": {
+        "packet-slapper-1.0.0": {
+          "download_count": 44,
+          "observed_at": "2026-11-09T13:06:54Z",
+          "source_commit": "ad70ab1c6323bb2b53889dbec35b4734fcbd667f"
+        },
+        "packet-slapper-1.0.1": {
+          "download_count": 13,
+          "observed_at": "2026-11-09T13:06:54Z",
+          "source_commit": "ad70ab1c6323bb2b53889dbec35b4734fcbd667f"
+        },
+        "packet-slapper-1.0.2": {
+          "download_count": 4,
+          "observed_at": "2026-11-09T13:06:54Z",
+          "source_commit": "ad70ab1c6323bb2b53889dbec35b4734fcbd667f"
+        },
+        "packet-slapper-1.0.3": {
+          "download_count": 53,
+          "observed_at": "2026-11-09T13:06:54Z",
+          "source_commit": "ad70ab1c6323bb2b53889dbec35b4734fcbd667f"
+        },
+        "packet-slapper-1.0.4": {
+          "download_count": 81,
+          "observed_at": "2026-11-09T13:06:54Z",
+          "source_commit": "ad70ab1c6323bb2b53889dbec35b4734fcbd667f"
+        },
+        "packet-slapper-1.1.0": {
+          "download_count": 86,
+          "observed_at": "2026-11-09T13:06:54Z",
+          "source_commit": "ad70ab1c6323bb2b53889dbec35b4734fcbd667f"
+        }
+      },
+      "releases": {
+        "478500392": {
+          "assets": {
+            "866234353": 0
+          },
+          "tag": "packet-slapper-2.4.0"
+        }
+      }
+    },
+    "pirate-weatharr-station": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 815
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 815
+        }
+      },
+      "historical": {
+        "pirate-weatharr-station-1.0.0": {
+          "download_count": 248,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "pirate-weatharr-station-1.3.2": {
+          "download_count": 450,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "pirate-weatharr-station-1.4.2": {
+          "download_count": 93,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "pirate-weatharr-station-1.5.1": {
+          "download_count": 24,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478500509": {
+          "assets": {
+            "866234719": 0
+          },
+          "tag": "pirate-weatharr-station-1.6.0"
+        }
+      }
+    },
+    "profilarr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 208
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 208
+        }
+      },
+      "historical": {
+        "profilarr-1.0.4": {
+          "download_count": 12,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        },
+        "profilarr-1.0.5": {
+          "download_count": 19,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        },
+        "profilarr-1.0.6": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        },
+        "profilarr-1.0.8": {
+          "download_count": 7,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        },
+        "profilarr-1.0.9": {
+          "download_count": 15,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        },
+        "profilarr-2.0.4": {
+          "download_count": 13,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        },
+        "profilarr-2.0.7": {
+          "download_count": 115,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        },
+        "profilarr-2.1.4": {
+          "download_count": 4,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        },
+        "profilarr-2.1.5": {
+          "download_count": 17,
+          "observed_at": "2026-11-09T18:50:27Z",
+          "source_commit": "ced70ba1e34cd734cd241431039cbf8d1680747a"
+        }
+      },
+      "releases": {
+        "478500586": {
+          "assets": {
+            "866235046": 0
+          },
+          "tag": "profilarr-2.1.6"
+        }
+      }
+    },
+    "reservoarr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 2148
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 2148
+        }
+      },
+      "historical": {
+        "reservoarr-6.3.10": {
+          "download_count": 116,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.3.11": {
+          "download_count": 10,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.3.12": {
+          "download_count": 16,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.3.4": {
+          "download_count": 69,
+          "observed_at": "2026-10-25T02:09:49Z",
+          "source_commit": "2ee31c32a5c07aaf1c1f72d3cde342621458c049"
+        },
+        "reservoarr-6.3.5": {
+          "download_count": 23,
+          "observed_at": "2026-10-28T23:15:25Z",
+          "source_commit": "a20b0eea2efb639ab93b3817e45a224c13ec9f79"
+        },
+        "reservoarr-6.3.6": {
+          "download_count": 193,
+          "observed_at": "2026-10-31T00:48:26Z",
+          "source_commit": "fe54c2446a594a2c26df8f7d84ab9b4da6b60ebe"
+        },
+        "reservoarr-6.3.7": {
+          "download_count": 464,
+          "observed_at": "2026-11-07T15:21:35Z",
+          "source_commit": "554c4dbf996ac9befdac058b3cb62d0f05fae6b9"
+        },
+        "reservoarr-6.3.8": {
+          "download_count": 196,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.3.9": {
+          "download_count": 15,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.4.0": {
+          "download_count": 358,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.5.0": {
+          "download_count": 175,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.6.0": {
+          "download_count": 110,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.7.0": {
+          "download_count": 284,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "reservoarr-6.8.0": {
+          "download_count": 119,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478500651": {
+          "assets": {
+            "866235301": 0
+          },
+          "tag": "reservoarr-6.12.2"
+        }
+      }
+    },
+    "sample-manifest-v1": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478500731": {
+          "assets": {
+            "866235538": 0
+          },
+          "tag": "sample-manifest-v1-1.0.0"
+        }
+      }
+    },
+    "sample-manifest-v2": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478500778": {
+          "assets": {
+            "866235637": 0
+          },
+          "tag": "sample-manifest-v2-1.0.0"
+        }
+      }
+    },
+    "segmentarr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 17
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 17
+        }
+      },
+      "historical": {
+        "segmentarr-1.5.3": {
+          "download_count": 10,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "segmentarr-1.5.6": {
+          "download_count": 7,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478500834": {
+          "assets": {
+            "866235774": 0
+          },
+          "tag": "segmentarr-1.5.7"
+        }
+      }
+    },
+    "stream-dripper": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 230
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 230
+        }
+      },
+      "historical": {
+        "stream-dripper-1.0.0": {
+          "download_count": 230,
+          "observed_at": "2026-11-09T02:43:45Z",
+          "source_commit": "8c4fc60c102c93bc30dde861295a31d0cf2e9af6"
+        }
+      },
+      "releases": {
+        "478500880": {
+          "assets": {
+            "866235905": 0
+          },
+          "tag": "stream-dripper-2.0.0"
+        }
+      }
+    },
+    "stream-guard": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478500929": {
+          "assets": {
+            "866236022": 0
+          },
+          "tag": "stream-guard-1.2.3"
+        }
+      }
+    },
+    "stream-mapparr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 3432
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 3432
+        }
+      },
+      "historical": {
+        "stream-mapparr-1.26.2681209": {
+          "download_count": 821,
+          "observed_at": "2026-10-25T10:14:23Z",
+          "source_commit": "833bc3b1949bbb4e1b2feda5cb669063e3e43d63"
+        },
+        "stream-mapparr-1.26.2821334": {
+          "download_count": 106,
+          "observed_at": "2026-10-28T23:56:54Z",
+          "source_commit": "f690808f16ea1ea914e3045006bf4015d18a3244"
+        },
+        "stream-mapparr-1.26.2831654": {
+          "download_count": 10,
+          "observed_at": "2026-11-01T16:21:26Z",
+          "source_commit": "3e74e75f85ad8bca7a53a826b07d6d7bc8d9d697"
+        },
+        "stream-mapparr-1.26.2831803": {
+          "download_count": 67,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.2841112": {
+          "download_count": 63,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.2841900": {
+          "download_count": 571,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.2901408": {
+          "download_count": 35,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.2901847": {
+          "download_count": 98,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.2911353": {
+          "download_count": 44,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.2911937": {
+          "download_count": 558,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.2981400": {
+          "download_count": 330,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.3021330": {
+          "download_count": 273,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "stream-mapparr-1.26.3052124": {
+          "download_count": 456,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478500989": {
+          "assets": {
+            "866236222": 0
+          },
+          "tag": "stream-mapparr-1.26.3331356"
+        }
+      }
+    },
+    "stream-probe": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478501073": {
+          "assets": {
+            "866236495": 0
+          },
+          "tag": "stream-probe-1.2.2"
+        }
+      }
+    },
+    "stream-usage": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478501170": {
+          "assets": {
+            "866236844": 0
+          },
+          "tag": "stream-usage-0.2.2"
+        }
+      }
+    },
+    "tablo-tuner": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 16
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 16
+        }
+      },
+      "historical": {
+        "tablo-tuner-0.1.0": {
+          "download_count": 16,
+          "observed_at": "2026-11-08T22:07:06Z",
+          "source_commit": "1a4e5796e4e39772d6bba35e1116190ca5cd849d"
+        }
+      },
+      "releases": {
+        "478501279": {
+          "assets": {
+            "866237206": 0
+          },
+          "tag": "tablo-tuner-0.1.2"
+        }
+      }
+    },
+    "telegram-alerts": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478501354": {
+          "assets": {
+            "866237470": 0
+          },
+          "tag": "telegram-alerts-0.4.5"
+        }
+      }
+    },
+    "ticker": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 447
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 447
+        }
+      },
+      "historical": {
+        "ticker-0.5.00": {
+          "download_count": 2,
+          "observed_at": "2026-11-08T22:07:06Z",
+          "source_commit": "1a4e5796e4e39772d6bba35e1116190ca5cd849d"
+        },
+        "ticker-0.5.01": {
+          "download_count": 33,
+          "observed_at": "2026-11-08T22:07:06Z",
+          "source_commit": "1a4e5796e4e39772d6bba35e1116190ca5cd849d"
+        },
+        "ticker-0.5.02": {
+          "download_count": 64,
+          "observed_at": "2026-11-08T22:07:06Z",
+          "source_commit": "1a4e5796e4e39772d6bba35e1116190ca5cd849d"
+        },
+        "ticker-0.5.03": {
+          "download_count": 167,
+          "observed_at": "2026-11-08T22:07:06Z",
+          "source_commit": "1a4e5796e4e39772d6bba35e1116190ca5cd849d"
+        },
+        "ticker-0.5.04": {
+          "download_count": 88,
+          "observed_at": "2026-11-08T22:07:06Z",
+          "source_commit": "1a4e5796e4e39772d6bba35e1116190ca5cd849d"
+        },
+        "ticker-0.5.05": {
+          "download_count": 93,
+          "observed_at": "2026-11-08T22:07:06Z",
+          "source_commit": "1a4e5796e4e39772d6bba35e1116190ca5cd849d"
+        }
+      },
+      "releases": {
+        "478501530": {
+          "assets": {
+            "866237863": 0
+          },
+          "tag": "ticker-0.6.01"
+        }
+      }
+    },
+    "twitcharr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 930
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 930
+        }
+      },
+      "historical": {
+        "twitcharr-1.2.25": {
+          "download_count": 82,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "twitcharr-1.3.0": {
+          "download_count": 69,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "twitcharr-1.3.1": {
+          "download_count": 149,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "twitcharr-1.3.2": {
+          "download_count": 549,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "twitcharr-1.3.3": {
+          "download_count": 81,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478501597": {
+          "assets": {
+            "866238108": 0
+          },
+          "tag": "twitcharr-1.4.4"
+        }
+      }
+    },
+    "uk-sport-on-tv": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478501658": {
+          "assets": {
+            "866238345": 0
+          },
+          "tag": "uk-sport-on-tv-0.3.0"
+        }
+      }
+    },
+    "underfed": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 713
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 713
+        }
+      },
+      "historical": {
+        "underfed-0.3.2": {
+          "download_count": 14,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "underfed-0.4.0": {
+          "download_count": 85,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "underfed-0.5.0": {
+          "download_count": 154,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "underfed-0.6.0": {
+          "download_count": 59,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "underfed-0.7.0": {
+          "download_count": 49,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "underfed-0.8.0": {
+          "download_count": 165,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "underfed-0.9.0": {
+          "download_count": 179,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "underfed-0.9.2": {
+          "download_count": 8,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478501746": {
+          "assets": {
+            "866238612": 0
+          },
+          "tag": "underfed-0.10.0"
+        }
+      }
+    },
+    "viewarr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478501830": {
+          "assets": {
+            "866238927": 0
+          },
+          "tag": "viewarr-0.6.14"
+        }
+      }
+    },
+    "vod-manager": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 347
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 347
+        }
+      },
+      "historical": {
+        "vod-manager-2.6.3": {
+          "download_count": 77,
+          "observed_at": "2026-11-09T19:05:47Z",
+          "source_commit": "91a82af9d83c452df5df9c968b6bccf065b458c6"
+        },
+        "vod-manager-2.6.4": {
+          "download_count": 270,
+          "observed_at": "2026-11-09T19:05:47Z",
+          "source_commit": "91a82af9d83c452df5df9c968b6bccf065b458c6"
+        }
+      },
+      "releases": {
+        "478501905": {
+          "assets": {
+            "866239208": 0
+          },
+          "tag": "vod-manager-2.6.5"
+        }
+      }
+    },
+    "vod-probe": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 166
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 166
+        }
+      },
+      "historical": {
+        "vod-probe-1.3.2": {
+          "download_count": 51,
+          "observed_at": "2026-11-09T19:05:47Z",
+          "source_commit": "91a82af9d83c452df5df9c968b6bccf065b458c6"
+        },
+        "vod-probe-1.3.3": {
+          "download_count": 115,
+          "observed_at": "2026-11-09T19:05:47Z",
+          "source_commit": "91a82af9d83c452df5df9c968b6bccf065b458c6"
+        }
+      },
+      "releases": {
+        "478501981": {
+          "assets": {
+            "866239417": 0
+          },
+          "tag": "vod-probe-1.3.4"
+        }
+      }
+    },
+    "vod2mlib": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 2681
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 2681
+        }
+      },
+      "historical": {
+        "vod2mlib-1.14.3": {
+          "download_count": 3,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "vod2mlib-1.15.0": {
+          "download_count": 4,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "vod2mlib-1.15.1": {
+          "download_count": 140,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "vod2mlib-1.15.2": {
+          "download_count": 467,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "vod2mlib-1.16.0": {
+          "download_count": 967,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "vod2mlib-1.16.1": {
+          "download_count": 1,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "vod2mlib-1.17.0": {
+          "download_count": 7,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "vod2mlib-1.18.0": {
+          "download_count": 1092,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478502052": {
+          "assets": {
+            "866239633": 0
+          },
+          "tag": "vod2mlib-1.18.1"
+        }
+      }
+    },
+    "waybill": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 0
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 0
+        }
+      },
+      "releases": {
+        "478502121": {
+          "assets": {
+            "866239898": 0
+          },
+          "tag": "waybill-1.3.0"
+        }
+      }
+    },
+    "youtubearr": {
+      "baseline": {
+        "observed_at": "2026-12-11T16:34:46.690777+00:00",
+        "total": 1347
+      },
+      "daily": {
+        "2026-12-11": {
+          "observed_at": "2026-12-11T16:34:46.690777+00:00",
+          "total": 1347
+        }
+      },
+      "historical": {
+        "youtubearr-1.17.7": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "youtubearr-1.18.0": {
+          "download_count": 7,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "youtubearr-1.19.0": {
+          "download_count": 6,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "youtubearr-1.20.0": {
+          "download_count": 331,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "youtubearr-1.30.0": {
+          "download_count": 387,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "youtubearr-1.30.1": {
+          "download_count": 355,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        },
+        "youtubearr-1.40.0": {
+          "download_count": 255,
+          "observed_at": "2026-11-09T21:15:54Z",
+          "source_commit": "0fff23cd2e51e80b0534c3d9d665c4b07416b8fd"
+        }
+      },
+      "releases": {
+        "478502203": {
+          "assets": {
+            "866240191": 0
+          },
+          "tag": "youtubearr-1.40.1"
+        }
+      }
+    }
+  },
+  "repository": "petebutty/Plugins",
+  "schema_version": 1
+}

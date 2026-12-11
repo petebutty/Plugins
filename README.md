@@ -11,49 +11,58 @@ This branch contains all published plugin releases.
 
 | Plugin | Version | Author | License | Description |
 |--------|---------|-------|---------|-------------|
-| [`AerioTV Presets`](#aeriotv-presets) | `0.0.7` | jonzey231 | AGPL-3.0-or-later | Preconfigure a user's AerioTV favorites, group order, hidden groups, and settings. Their AerioTV devices offer Dispatcharr Sync on first launch and start from this setup. Requires AerioTV 1.8.45 or newer on Apple devices and AerioTV for Android 0.5.14 or newer. |
-| [`Audio Buffer Tuner`](#audio-buffer-tuner) | `0.3.5` | CtznSniiips | MIT | Speeds up channel startup for low-bitrate (usually audio only) streams by lowering the TS-proxy prebuffer for chosen Channel Groups. |
+| [`AerioTV Presets`](#aeriotv-presets) | `0.0.8` | jonzey231 | AGPL-3.0-or-later | Preconfigure a user's AerioTV favorites, group order, hidden groups, and settings. Their AerioTV devices offer Dispatcharr Sync on first launch and start from this setup. Requires AerioTV 1.8.45 or newer on Apple devices and AerioTV for Android 0.5.14 or newer. |
+| [`Audio Buffer Tuner`](#audio-buffer-tuner) | `0.4.2` | CtznSniiips | MIT | Speeds up channel startup for low-bitrate (usually audio only) streams by lowering the TS-proxy prebuffer for chosen Channel Groups. |
 | [`Automap Channelarr`](#automap-channelarr) | `0.4.2` | Megamannen | Artistic-2.0 | Deterministic rule-based channel mapper: pools each M3U group's streams by normalized name and lays them out as channels from a configured start number. Event groups become schedule-ordered, self-cleaning channel blocks. Replaces the built-in automapper. |
-| [`Channel Mapparr`](#channel-mapparr) | `1.26.2971911` | PiratesIRC | MIT | Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries. |
+| [`Channel Mapparr`](#channel-mapparr) | `1.26.3302105` | PiratesIRC | MIT | Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries. |
 | [`Channel Name Cleaner`](#channel-name-cleaner) | `0.2.0` | noodlemctwoodle | MIT | Clean up messy IPTV channel names — strip pipe/bracket quality tags (| HD |, (1080p), [VIP]) and junk separators, with a dry-run preview, per-group scope, a protect-list, a collision strategy, stats, bulk apply, undo and an optional scheduler. |
 | [`Clapparr`](#clapparr) | `1.3.0` | v8eta | MIT | The metadata slate for your DVR: writes Kodi/Plex NFO sidecars, posters and episode thumbnails so recordings present with real titles, summaries and artwork instead of 'Episode 08-18'. |
-| [`Could Not Dispatch`](#could-not-dispatch) | `0.7.5` | PilaScat | MIT | Plays a looping image or video when every stream on a channel has failed, so viewers see a message instead of an error. It can show a second card when the provider is full, list the channels in use, and send channels back to their stream. |
+| [`Could Not Dispatch`](#could-not-dispatch) | `0.8.0` | PilaScat | MIT | Plays a looping image or video when every stream on a channel has failed, so viewers see a message instead of an error. It can show a second card when the provider is full, list the channels in use, and send channels back to their stream. |
 | [`Decypharr VOD`](#decypharr-vod) | `1.0.7` | Tw1zT3d2four7 | MIT | Native Dispatcharr VOD integration for Decypharr media, providing automatic scanning and organization of movies, series, seasons, and episodes. |
-| [`Dispatcharr Exporter`](#dispatcharr-exporter) | `3.2.0` | sethwv | MIT | Expose Dispatcharr metrics in Prometheus exporter-compatible format for monitoring |
-| [`Ranked Matchups (Top Games)`](#ranked-matchups-top-games-) | `1.36.2` | Jacob-Lasky | MIT | Never miss a good game. Scores every upcoming game across 39 leagues, tours and competitions (22 of them soccer, plus NFL, NBA, MLB, NHL, NCAA D1 football and basketball, UFC, boxing, tennis, golf and motorsport), then builds a Top Matchups group holding only the ones worth watching and shows why each game ranked where it did in its EPG description. Finished games can clear themselves out and be replaced from a bench of the next-best fixtures. |
+| [`Dispatcharr Exporter`](#dispatcharr-exporter) | `3.4.0` | sethwv | MIT | Expose Dispatcharr metrics in Prometheus exporter-compatible format for monitoring |
+| [`Ranked Matchups (Top Games)`](#ranked-matchups-top-games-) | `2.0.2` | Jacob-Lasky | MIT | Never miss a good game. Scores every upcoming game across 39 leagues, tours and competitions (22 of them soccer, plus NFL, NBA, MLB, NHL, NCAA D1 football and basketball, UFC, boxing, tennis, golf and motorsport), then builds a Top Matchups group holding only the ones worth watching and shows why each game ranked where it did in its EPG description. Finished games can clear themselves out and be replaced from a bench of the next-best fixtures. |
+| [`Dispatcharr2OTel`](#dispatcharr2otel) | `0.1.0` | rknightion | MIT | Exports Dispatcharr metrics, logs and traces over OTLP/HTTP to any OpenTelemetry backend, with no extra dependencies. |
 | [`Dispatchwrapparr`](#dispatchwrapparr) | `1.7.8` | jordandalley | MIT | An intelligent DRM/Clearkey capable stream profile for Dispatcharr |
-| [`Dustarr`](#dustarr) | `1.26.2901903` | PiratesIRC | MIT | Records which channels are actually watched and reports the ones that are not, so you can turn off the dead weight in your lineup. Read only: it never changes a channel and never contacts your provider. |
-| [`EPG & Sports Editor`](#epg-sports-editor) | `0.5.21` | jstevenscl | MIT | Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically. |
-| [`EPG Janitor`](#epg-janitor) | `1.26.2971931` | PiratesIRC | MIT | Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments. |
-| [`Event Channel Managarr`](#event-channel-managarr) | `1.26.3111512` | PiratesIRC | MIT | Automates channel visibility by hiding channels without events and showing those with events, based on EPG data and channel names. Optionally manages dummy EPG for channels without real EPG. |
-| [`Gluetun Rotate`](#gluetun-rotate) | `0.5.2` | PilaScat | MIT | Moves Gluetun to another VPN server when the IPTV provider refuses the current exit address. |
-| [`IPTV Checker`](#iptv-checker) | `1.26.3121307` | PiratesIRC | MIT | Check IPTV stream status and quality with ffprobe, then rename, move, restore or delete channels based on the result. Judges a channel by all of its streams, so a working backup never marks it dead. |
-| [`Lineuparr`](#lineuparr) | `1.26.3052143` | PiratesIRC | MIT | Mirror real-world provider channel lineups by creating channel groups, channels, and fuzzy-matching IPTV streams to them. |
+| [`Dustarr`](#dustarr) | `1.26.3302105` | PiratesIRC | MIT | Records which channels are actually watched and reports the ones that are not, so you can turn off the dead weight in your lineup. Read only: it never changes a channel and never contacts your provider. |
+| [`EPG & Sports Editor`](#epg-sports-editor) | `0.6.07` | jstevenscl | MIT | Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically. |
+| [`EPG Janitor`](#epg-janitor) | `1.26.3322055` | PiratesIRC | MIT | Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments. |
+| [`Event Channel Managarr`](#event-channel-managarr) | `1.26.3321948` | PiratesIRC | MIT | Automates channel visibility by hiding channels without events and showing those with events, based on EPG data and channel names. Optionally manages dummy EPG for channels without real EPG. |
+| [`Gluetun Rotate`](#gluetun-rotate) | `0.7.0` | PilaScat | MIT | Moves Gluetun to another VPN server when the IPTV provider refuses the current exit address. |
+| [`Guide Watchdog`](#guide-watchdog) | `1.2.2` | funkasaur | MIT | Alerts by Telegram/email when an EPG source errors, stops refreshing or is about to run out of listings, or guide coverage drops; one alert when it starts, one when it clears. |
+| [`IPTV Checker`](#iptv-checker) | `1.26.3401200` | PiratesIRC | MIT | A Dispatcharr Plugin that goes through a playlist to check IPTV channels |
+| [`Lineuparr`](#lineuparr) | `1.26.3302148` | PiratesIRC | MIT | Mirror real-world provider channel lineups by creating channel groups, channels, and fuzzy-matching IPTV streams to them. |
+| [`Logo Library`](#logo-library) | `0.2.1` | sethwv | MIT | Assign channel logos from a catalog (like the tv-logo/tv-logos repo) using manual mappings or group-based automatic matching. |
 | [`M3U Expiration Notifier`](#m3u-expiration-notifier) | `1.0.0` | barryanderson | MIT | Checks your M3U account expiration dates on a schedule and emails you before (and when) they expire. |
-| [`Multiview`](#multiview) | `0.6.0` | sethwv | MIT | Tile multiple Dispatcharr channel streams into multi-view outputs using FFmpeg |
+| [`Multiview`](#multiview) | `0.7.0` | sethwv | MIT | Tile multiple Dispatcharr channel streams into multi-view outputs using FFmpeg |
 | [`Newsflasharr`](#newsflasharr) | `1.26.2832058` | PiratesIRC | MIT | Central notification service: other plugins drop events, Newsflasharr routes them to Discord, a webhook, ntfy, Apprise, email, a Dispatcharr Connect Integration, or an on-screen banner over live TV, with deduplication, storm throttling, quiet hours and per-channel retry. |
-| [`Packet Slapper`](#packet-slapper) | `1.1.0` | write-erase | MIT | Runs scheduled or on-demand Ookla Speedtests through Dispatcharr to measure speed and latency. |
+| [`NHL Tonight`](#nhl-tonight) | `1.0.3` | mstanka11 | MIT | Companion for the NHL Tonight info channel: creates the channel, guide and stream, and keeps the container's settings and channel numbers in sync. |
+| [`Packet Slapper`](#packet-slapper) | `2.4.0` | write-erase | MIT | Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics. |
 | [`PWS - Pirate Weatharr Station`](#pws-pirate-weatharr-station) | `1.6.0` | dexdeadly | MIT | TV-style weather channels powered by the Pirate Weather API & NOAA. Runs up to three stations, each with its own location and Dispatcharr channel. |
 | [`Profilarr`](#profilarr) | `2.1.6` | Tw1zT3d2four7 | MIT | Hybrid ffmpeg + cvlc stream profiles. ffmpeg fetches the provider stream directly with a custom user-agent and reconnect handling, and regenerates timestamps (+genpts+igndts+discardcorrupt); cvlc then buffers and delivers the already-clean stream, so downstream players don't freeze on a CDN-hiccup discontinuity. |
-| [`reservoarr`](#reservoarr) | `6.8.0` | brko7 | MIT | Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying |
+| [`reservoarr`](#reservoarr) | `6.12.2` | brko7 | MIT | Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying |
 | [`Segmentarr`](#segmentarr) | `1.5.7` | Tw1zT3d2four7 | MIT | HLS-segmenting stream profile for Dispatcharr: splits XC/URL provider streams into segments, repairs timestamp breaks, and delivers clean MPEG-TS through cvlc to a matching Output Profile. |
 | [`Stream Dripper`](#stream-dripper) | `2.0.0` | Megamannen | Artistic-2.0 | Automatically drops all active streams once per day at a configured time, with a manual drop-now button. |
-| [`Stream-Mapparr`](#stream-mapparr) | `1.26.3052124` | PiratesIRC | MIT | Automatically add matching streams to channels based on name similarity and quality precedence. Supports unlimited stream matching, channel visibility management, and CSV export cleanup. |
-| [`Tablo Tuner`](#tablo-tuner) | `0.1.0` | jkoehler11 | MIT | Connects a legacy Tablo through tablo-bridge: creates the M3U account, XMLTV source, channels and EPG mapping, and keeps them in sync. |
+| [`Stream Guard`](#stream-guard) | `1.2.3` | funkasaur | MIT | Alerts when channels silently start playing a different stream (hash-key changes, provider renumbering) and can put the old streams back. |
+| [`Stream-Mapparr`](#stream-mapparr) | `1.26.3331356` | PiratesIRC | MIT | Automatically add matching streams to channels based on name similarity and quality precedence. Supports unlimited stream matching, channel visibility management, and CSV export cleanup. |
+| [`Stream Probe`](#stream-probe) | `1.2.2` | funkasaur | MIT | Plays each channel for a few seconds through Dispatcharr's own proxy, one at a time, and records resolution, codec, frame rate and bitrate on the stream that served it. Connection limits are respected, so a busy account is skipped, never kicked. Report-only. |
+| [`Stream Usage`](#stream-usage) | `0.2.2` | funkasaur | MIT | Track sampled streaming traffic by user and channel. |
+| [`Tablo Tuner`](#tablo-tuner) | `0.1.2` | jkoehler11 | MIT | Connects a legacy Tablo through tablo-bridge: creates the M3U account, XMLTV source, channels and EPG mapping, and keeps them in sync. |
 | [`Telegram Alerts`](#telegram-alerts) | `0.4.5` | R3XCHRIS | MIT | Push Dispatcharr channel/stream/VOD events to a Telegram chat via a bot. Includes a manual test action, per-event toggles, and an optional cron-driven daily report (public IP + geo + speedtest + activity + source health). |
-| [`Ticker`](#ticker) | `0.5.05` | jstevenscl | MIT | Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports Ticker, Custom Text, EAS/JAS Weather Alerts |
-| [`Twitcharr`](#twitcharr) | `1.3.3` | eliasbruno124-dev | MIT | Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback. |
-| [`Underfed`](#underfed) | `0.9.2` | PilaScat | MIT | Moves a channel off a source that is starving it, drifting its sound, missing whole stretches, looping on corrupt packets or refusing it: to the next source when the stream arrives at a fraction of its bitrate, with its timestamps apart, with holes in its picture or sound or forcing reconnect after reconnect, to the back of the chain when the provider answers 403 or closes the connection without sending a byte. |
-| [`VOD Manager`](#vod-manager) | `2.6.4` | oxios0x00 | MIT | Curates Dispatcharr's VOD catalogue from vod-probe's measurements: keeps the versions matching your quality/language settings and prunes the rest. Optional .strm generation for Emby/Jellyfin. Needs vod-probe. Dry-run by default. |
+| [`Ticker`](#ticker) | `0.6.01` | jstevenscl | MIT | Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports Ticker, Custom Text, EAS/JAS Weather Alerts |
+| [`Twitcharr`](#twitcharr) | `1.4.4` | eliasbruno124-dev | MIT | Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback. |
+| [`UK Sport on TV`](#uk-sport-on-tv) | `0.3.0` | petebutty | MIT | Which channel shows each UK football match, weeks ahead: UK TV (Sky Sports, TNT Sports, Premier Sports, BBC, ITV…, from live-footballontv.com), and club channels (Celtic TV, Hearts TV…) for the home club's games UK TV doesn't show. Added to those channels' guides at each match's time (gaps only) and kept for players such as Viewarr. Polite, cached fetching. |
+| [`Underfed`](#underfed) | `0.10.0` | PilaScat | MIT | Moves a channel off a source that is starving it, drifting its sound, missing whole stretches, looping on corrupt packets or refusing it: to the next source when the stream arrives at a fraction of its bitrate, with its timestamps apart, with holes in its picture or sound or forcing reconnect after reconnect, to the back of the chain when the provider answers 403 or closes the connection without sending a byte. |
+| [`Viewarr`](#viewarr) | `0.6.14` | petebutty | MIT | The server half of Viewarr: does the sports and guide work once for the whole house, puts each channel's best stream first, acts on reports from the TVs, so every TV is quicker and keeps working with the TVs off. |
+| [`VOD Manager`](#vod-manager) | `2.6.5` | oxios0x00 | MIT | Curates Dispatcharr's VOD catalogue from vod-probe's measurements: keeps the versions matching your quality/language settings and prunes the rest. Optional .strm generation for Emby/Jellyfin. Needs vod-probe. Dry-run by default. |
 | [`VOD Probe`](#vod-probe) | `1.3.4` | oxios0x00 | MIT | Probes the real quality of each VOD relation (movies and every episode of every series version) with ffprobe in a background task and writes it into the relation's custom_properties, so every tool reading Dispatcharr's API can use it. Can also backfill missing tmdb_id/imdb_id from the provider's per-title detail endpoint, merging safely into an existing catalogue entry when one already has the id. Dry run by default. |
 | [`VOD to Media Library`](#vod-to-media-library) | `1.18.1` | R3XCHRIS | MIT | Generate .strm files (with optional NFO metadata) from your Dispatcharr VOD catalogue so Jellyfin / Emby / Kodi / ChannelsDVR can index your movies and series. Adds a cron-driven auto-rescan that picks up newly-added episodes nightly. Optional category-nested folder layout for genre-organised libraries. |
 | [`YouTubearr`](#youtubearr) | `1.40.1` | jeff-gooch | Unlicense | Zero-dependency YouTube livestream plugin with automatic monitoring and configurable numbering |
 
 ---
 
-### [AerioTV Presets](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/aeriotv-presets/README.md)
+### [AerioTV Presets](https://github.com/petebutty/Plugins/blob/releases/metadata/aeriotv-presets/README.md)
 
-**Version:** `0.0.7` | **Author:** jonzey231 | **Last Updated:** Nov 09 2026, 21:15 UTC
+**Version:** `0.0.8` | **Author:** jonzey231 | **Last Updated:** Nov 13 2026, 20:03 UTC
 
 Preconfigure a user's AerioTV favorites, group order, hidden groups, and settings. Their AerioTV devices offer Dispatcharr Sync on first launch and start from this setup. Requires AerioTV 1.8.45 or newer on Apple devices and AerioTV for Android 0.5.14 or newer.
 
@@ -62,17 +71,17 @@ Preconfigure a user's AerioTV favorites, group order, hidden groups, and setting
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.33.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.0.7`)](https://github.com/Dispatcharr/Plugins/releases/download/aeriotv-presets-0.0.7/aeriotv-presets-0.0.7.zip)
-- [All Versions (6 available)](./metadata/aeriotv-presets)
+- [Latest Release (`0.0.8`)](https://github.com/petebutty/Plugins/releases/download/aeriotv-presets-0.0.8/aeriotv-presets-0.0.8.zip)
+- [All Versions (1 available)](./metadata/aeriotv-presets)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/aeriotv-presets) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/aeriotv-presets/README.md) | **Last Change:** [`87c45ef`](https://github.com/Dispatcharr/Plugins/commit/87c45efdc70a7dad3de92882de8afaf876b4cf5b)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/aeriotv-presets) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/aeriotv-presets/README.md) | **Last Change:** [`221dcd5`](https://github.com/petebutty/Plugins/commit/221dcd559adc08adc8019630368a45cbcbfdf7e4)
 
 ---
 
 
-### [Audio Buffer Tuner](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/audio-buffer-tuner/README.md)
+### [Audio Buffer Tuner](https://github.com/petebutty/Plugins/blob/releases/metadata/audio-buffer-tuner/README.md)
 
-**Version:** `0.3.5` | **Author:** CtznSniiips | **Last Updated:** Sep 16 2026, 17:11 UTC
+**Version:** `0.4.2` | **Author:** CtznSniiips | **Last Updated:** Nov 17 2026, 17:06 UTC
 
 Speeds up channel startup for low-bitrate (usually audio only) streams by lowering the TS-proxy prebuffer for chosen Channel Groups.
 
@@ -81,15 +90,15 @@ Speeds up channel startup for low-bitrate (usually audio only) streams by loweri
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.31.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.3.5`)](https://github.com/Dispatcharr/Plugins/releases/download/audio-buffer-tuner-0.3.5/audio-buffer-tuner-0.3.5.zip)
-- [All Versions (2 available)](./metadata/audio-buffer-tuner)
+- [Latest Release (`0.4.2`)](https://github.com/petebutty/Plugins/releases/download/audio-buffer-tuner-0.4.2/audio-buffer-tuner-0.4.2.zip)
+- [All Versions (1 available)](./metadata/audio-buffer-tuner)
 
-**Maintainers:** CtznSniiips | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/audio-buffer-tuner) | **Last Change:** [`1e2c810`](https://github.com/Dispatcharr/Plugins/commit/1e2c810e9854c54ef3ceb455ca47b40b7088ed99)
+**Maintainers:** CtznSniiips | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/audio-buffer-tuner) | **Last Change:** [`ad0311f`](https://github.com/petebutty/Plugins/commit/ad0311fab4809bffbecf73e442fe4ab800442691)
 
 ---
 
 
-### [Automap Channelarr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/automap-channelarr/README.md)
+### [Automap Channelarr](https://github.com/petebutty/Plugins/blob/releases/metadata/automap-channelarr/README.md)
 
 **Version:** `0.4.2` | **Author:** Megamannen | **Last Updated:** Nov 01 2026, 16:20 UTC
 
@@ -100,34 +109,34 @@ Deterministic rule-based channel mapper: pools each M3U group's streams by norma
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.4.2`)](https://github.com/Dispatcharr/Plugins/releases/download/automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip)
-- [All Versions (2 available)](./metadata/automap-channelarr)
+- [Latest Release (`0.4.2`)](https://github.com/petebutty/Plugins/releases/download/automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip)
+- [All Versions (1 available)](./metadata/automap-channelarr)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/automap-channelarr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/automap-channelarr/README.md) | **Last Change:** [`6ff3546`](https://github.com/Dispatcharr/Plugins/commit/6ff35461444b88cf3890c91197b15b06ed449b8b)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/automap-channelarr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/automap-channelarr/README.md) | **Last Change:** [`6ff3546`](https://github.com/petebutty/Plugins/commit/6ff35461444b88cf3890c91197b15b06ed449b8b)
 
 ---
 
 
-### [Channel Mapparr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/channel-mapparr/README.md)
+### [Channel Mapparr](https://github.com/petebutty/Plugins/blob/releases/metadata/channel-mapparr/README.md)
 
-**Version:** `1.26.2971911` | **Author:** PiratesIRC | **Last Updated:** Oct 24 2026, 15:39 UTC
+**Version:** `1.26.3302105` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:26 UTC
 
 Standardizes broadcast (OTA) and premium/cable channel names using network data and channel lists. Supports M3U stream import, category organization, and fuzzy matching across about 42,600 channels in 13 countries.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1422963882548265110) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.2971911`)](https://github.com/Dispatcharr/Plugins/releases/download/channel-mapparr-1.26.2971911/channel-mapparr-1.26.2971911.zip)
-- [All Versions (10 available)](./metadata/channel-mapparr)
+- [Latest Release (`1.26.3302105`)](https://github.com/petebutty/Plugins/releases/download/channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip)
+- [All Versions (1 available)](./metadata/channel-mapparr)
 
-**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/channel-mapparr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/channel-mapparr/README.md) | **Last Change:** [`b786c14`](https://github.com/Dispatcharr/Plugins/commit/b786c1415f1c629c25bb5c2356ad9d7c2e7e8377)
+**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/channel-mapparr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/channel-mapparr/README.md) | **Last Change:** [`9a6f5c1`](https://github.com/petebutty/Plugins/commit/9a6f5c134baffd015391ecbd9efd7306c68150ef)
 
 ---
 
 
-### [Channel Name Cleaner](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/channel-name-cleaner/README.md)
+### [Channel Name Cleaner](https://github.com/petebutty/Plugins/blob/releases/metadata/channel-name-cleaner/README.md)
 
 **Version:** `0.2.0` | **Author:** noodlemctwoodle | **Last Updated:** Oct 25 2026, 23:26 UTC
 
@@ -138,15 +147,15 @@ Clean up messy IPTV channel names — strip pipe/bracket quality tags (| HD |, (
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.2.0`)](https://github.com/Dispatcharr/Plugins/releases/download/channel-name-cleaner-0.2.0/channel-name-cleaner-0.2.0.zip)
+- [Latest Release (`0.2.0`)](https://github.com/petebutty/Plugins/releases/download/channel-name-cleaner-0.2.0/channel-name-cleaner-0.2.0.zip)
 - [All Versions (1 available)](./metadata/channel-name-cleaner)
 
-**Maintainers:** noodlemctwoodle | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/channel-name-cleaner) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/channel-name-cleaner/README.md) | **Last Change:** [`e59d4dc`](https://github.com/Dispatcharr/Plugins/commit/e59d4dc67585aa93c278f17bb7307f8cdd539dc8)
+**Maintainers:** noodlemctwoodle | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/channel-name-cleaner) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/channel-name-cleaner/README.md) | **Last Change:** [`e59d4dc`](https://github.com/petebutty/Plugins/commit/e59d4dc67585aa93c278f17bb7307f8cdd539dc8)
 
 ---
 
 
-### [Clapparr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/clapparr/README.md)
+### [Clapparr](https://github.com/petebutty/Plugins/blob/releases/metadata/clapparr/README.md)
 
 **Version:** `1.3.0` | **Author:** v8eta | **Last Updated:** Aug 22 2026, 22:50 UTC
 
@@ -157,32 +166,32 @@ The metadata slate for your DVR: writes Kodi/Plex NFO sidecars, posters and epis
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.3.0`)](https://github.com/Dispatcharr/Plugins/releases/download/clapparr-1.3.0/clapparr-1.3.0.zip)
+- [Latest Release (`1.3.0`)](https://github.com/petebutty/Plugins/releases/download/clapparr-1.3.0/clapparr-1.3.0.zip)
 - [All Versions (1 available)](./metadata/clapparr)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/clapparr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/clapparr/README.md) | **Last Change:** [`41752af`](https://github.com/Dispatcharr/Plugins/commit/41752afd9a5678d2f7a9a49f2209331a620e119f)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/clapparr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/clapparr/README.md) | **Last Change:** [`41752af`](https://github.com/petebutty/Plugins/commit/41752afd9a5678d2f7a9a49f2209331a620e119f)
 
 ---
 
 
-### [Could Not Dispatch](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/could-not-dispatch/README.md)
+### [Could Not Dispatch](https://github.com/petebutty/Plugins/blob/releases/metadata/could-not-dispatch/README.md)
 
-**Version:** `0.7.5` | **Author:** PilaScat | **Last Updated:** Nov 09 2026, 13:27 UTC
+**Version:** `0.8.0` | **Author:** PilaScat | **Last Updated:** Nov 17 2026, 19:41 UTC
 
 Plays a looping image or video when every stream on a channel has failed, so viewers see a message instead of an error. It can show a second card when the provider is full, list the channels in use, and send channels back to their stream.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PilaScat/could-not-dispatch)
 
 **Downloads:**
-- [Latest Release (`0.7.5`)](https://github.com/Dispatcharr/Plugins/releases/download/could-not-dispatch-0.7.5/could-not-dispatch-0.7.5.zip)
-- [All Versions (10 available)](./metadata/could-not-dispatch)
+- [Latest Release (`0.8.0`)](https://github.com/petebutty/Plugins/releases/download/could-not-dispatch-0.8.0/could-not-dispatch-0.8.0.zip)
+- [All Versions (1 available)](./metadata/could-not-dispatch)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/could-not-dispatch) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/could-not-dispatch/README.md) | **Last Change:** [`ae0d954`](https://github.com/Dispatcharr/Plugins/commit/ae0d9547db04897d15f60bb617932f892d02b718)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/could-not-dispatch) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/could-not-dispatch/README.md) | **Last Change:** [`ef58756`](https://github.com/petebutty/Plugins/commit/ef58756d8de3605ffaeb134d0e1af0e3c75eb9a6)
 
 ---
 
 
-### [Decypharr VOD](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/decypharr-vod/README.md)
+### [Decypharr VOD](https://github.com/petebutty/Plugins/blob/releases/metadata/decypharr-vod/README.md)
 
 **Version:** `1.0.7` | **Author:** Tw1zT3d2four7 | **Last Updated:** Oct 02 2026, 18:22 UTC
 
@@ -191,51 +200,72 @@ Native Dispatcharr VOD integration for Decypharr media, providing automatic scan
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tw1zT3d2four7/Decypharr_vod)
 
 **Downloads:**
-- [Latest Release (`1.0.7`)](https://github.com/Dispatcharr/Plugins/releases/download/decypharr-vod-1.0.7/decypharr-vod-1.0.7.zip)
-- [All Versions (9 available)](./metadata/decypharr-vod)
+- [Latest Release (`1.0.7`)](https://github.com/petebutty/Plugins/releases/download/decypharr-vod-1.0.7/decypharr-vod-1.0.7.zip)
+- [All Versions (1 available)](./metadata/decypharr-vod)
 
-**Maintainers:** Tw1zT3d2four7 | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/decypharr-vod) | **Last Change:** [`2055cc8`](https://github.com/Dispatcharr/Plugins/commit/2055cc80f96ee26d0ebf3d5adfa2dd73c6bdf0d7)
+**Maintainers:** Tw1zT3d2four7 | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/decypharr-vod) | **Last Change:** [`2055cc8`](https://github.com/petebutty/Plugins/commit/2055cc80f96ee26d0ebf3d5adfa2dd73c6bdf0d7)
 
 ---
 
 
-### [Dispatcharr Exporter](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/dispatcharr-exporter/README.md)
+### [Dispatcharr Exporter](https://github.com/petebutty/Plugins/blob/releases/metadata/dispatcharr-exporter/README.md)
 
-**Version:** `3.2.0` | **Author:** sethwv | **Last Updated:** Nov 04 2026, 18:19 UTC
+**Version:** `3.4.0` | **Author:** sethwv | **Last Updated:** Nov 18 2026, 20:00 UTC
 
 Expose Dispatcharr metrics in Prometheus exporter-compatible format for monitoring
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1451260201775923421) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/swvn-dispatch/dispatcharr-exporter)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.22.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`3.2.0`)](https://github.com/Dispatcharr/Plugins/releases/download/dispatcharr-exporter-3.2.0/dispatcharr-exporter-3.2.0.zip)
-- [All Versions (5 available)](./metadata/dispatcharr-exporter)
+- [Latest Release (`3.4.0`)](https://github.com/petebutty/Plugins/releases/download/dispatcharr-exporter-3.4.0/dispatcharr-exporter-3.4.0.zip)
+- [All Versions (1 available)](./metadata/dispatcharr-exporter)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/dispatcharr-exporter) | **Last Change:** [`19d0128`](https://github.com/Dispatcharr/Plugins/commit/19d012811abedc11d1b81fadf135432de7dfa943)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/dispatcharr-exporter) | **Last Change:** [`c3d4ed9`](https://github.com/petebutty/Plugins/commit/c3d4ed9e9bf785af4032a09c00768b23061c4d43)
 
 ---
 
 
-### [Ranked Matchups (Top Games)](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/dispatcharr-ranked-matchups/README.md)
+### [Ranked Matchups (Top Games)](https://github.com/petebutty/Plugins/blob/releases/metadata/dispatcharr-ranked-matchups/README.md)
 
-**Version:** `1.36.2` | **Author:** Jacob-Lasky | **Last Updated:** Nov 09 2026, 02:43 UTC
+**Version:** `2.0.2` | **Author:** Jacob-Lasky | **Last Updated:** Nov 26 2026, 15:15 UTC
 
 Never miss a good game. Scores every upcoming game across 39 leagues, tours and competitions (22 of them soccer, plus NFL, NBA, MLB, NHL, NCAA D1 football and basketball, UFC, boxing, tennis, golf and motorsport), then builds a Top Matchups group holding only the ones worth watching and shows why each game ranked where it did in its EPG description. Finished games can clear themselves out and be replaced from a bench of the next-best fixtures.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1508938899865604167) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jacob-Lasky/dispatcharr_ranked_matchups)
 
-**Downloads:**
-- [Latest Release (`1.36.2`)](https://github.com/Dispatcharr/Plugins/releases/download/dispatcharr-ranked-matchups-1.36.2/dispatcharr-ranked-matchups-1.36.2.zip)
-- [All Versions (10 available)](./metadata/dispatcharr-ranked-matchups)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/dispatcharr-ranked-matchups) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/dispatcharr-ranked-matchups/README.md) | **Last Change:** [`870368f`](https://github.com/Dispatcharr/Plugins/commit/870368f0fa566fb3fe87a2ee96903ad379e6b3b1)
+**Downloads:**
+- [Latest Release (`2.0.2`)](https://github.com/petebutty/Plugins/releases/download/dispatcharr-ranked-matchups-2.0.2/dispatcharr-ranked-matchups-2.0.2.zip)
+- [All Versions (1 available)](./metadata/dispatcharr-ranked-matchups)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/dispatcharr-ranked-matchups) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/dispatcharr-ranked-matchups/README.md) | **Last Change:** [`56f9fa5`](https://github.com/petebutty/Plugins/commit/56f9fa53c013cb8b121114aac980da83bbf92c69)
 
 ---
 
 
-### [Dispatchwrapparr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/dispatchwrapparr/README.md)
+### [Dispatcharr2OTel](https://github.com/petebutty/Plugins/blob/releases/metadata/dispatcharr2otel/README.md)
+
+**Version:** `0.1.0` | **Author:** rknightion | **Last Updated:** Dec 09 2026, 18:31 UTC
+
+Exports Dispatcharr metrics, logs and traces over OTLP/HTTP to any OpenTelemetry backend, with no extra dependencies.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rknightion/dispatcharr2otel)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`0.1.0`)](https://github.com/petebutty/Plugins/releases/download/dispatcharr2otel-0.1.0/dispatcharr2otel-0.1.0.zip)
+- [All Versions (1 available)](./metadata/dispatcharr2otel)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/dispatcharr2otel) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/dispatcharr2otel/README.md) | **Last Change:** [`9959bdd`](https://github.com/petebutty/Plugins/commit/9959bdd5b30387463525b30606846e9419541abd)
+
+---
+
+
+### [Dispatchwrapparr](https://github.com/petebutty/Plugins/blob/releases/metadata/dispatchwrapparr/README.md)
 
 **Version:** `1.7.8` | **Author:** jordandalley | **Last Updated:** Sep 16 2026, 09:25 UTC
 
@@ -246,53 +276,55 @@ An intelligent DRM/Clearkey capable stream profile for Dispatcharr
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.31.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.7.8`)](https://github.com/Dispatcharr/Plugins/releases/download/dispatchwrapparr-1.7.8/dispatchwrapparr-1.7.8.zip)
-- [All Versions (10 available)](./metadata/dispatchwrapparr)
+- [Latest Release (`1.7.8`)](https://github.com/petebutty/Plugins/releases/download/dispatchwrapparr-1.7.8/dispatchwrapparr-1.7.8.zip)
+- [All Versions (1 available)](./metadata/dispatchwrapparr)
 
-**Maintainers:** michaelmurfy | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/dispatchwrapparr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/dispatchwrapparr/README.md) | **Last Change:** [`0543ea1`](https://github.com/Dispatcharr/Plugins/commit/0543ea1f4086b0da4e80e400422b2d0b72c70da9)
+**Maintainers:** michaelmurfy | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/dispatchwrapparr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/dispatchwrapparr/README.md) | **Last Change:** [`0543ea1`](https://github.com/petebutty/Plugins/commit/0543ea1f4086b0da4e80e400422b2d0b72c70da9)
 
 ---
 
 
-### [Dustarr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/dustarr/README.md)
+### [Dustarr](https://github.com/petebutty/Plugins/blob/releases/metadata/dustarr/README.md)
 
-**Version:** `1.26.2901903` | **Author:** PiratesIRC | **Last Updated:** Oct 17 2026, 21:57 UTC
+**Version:** `1.26.3302105` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:25 UTC
 
 Records which channels are actually watched and reports the ones that are not, so you can turn off the dead weight in your lineup. Read only: it never changes a channel and never contacts your provider.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1542141054080524310) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-Dustarr-Plugin)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.2901903`)](https://github.com/Dispatcharr/Plugins/releases/download/dustarr-1.26.2901903/dustarr-1.26.2901903.zip)
-- [All Versions (5 available)](./metadata/dustarr)
+- [Latest Release (`1.26.3302105`)](https://github.com/petebutty/Plugins/releases/download/dustarr-1.26.3302105/dustarr-1.26.3302105.zip)
+- [All Versions (1 available)](./metadata/dustarr)
 
-**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/dustarr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/dustarr/README.md) | **Last Change:** [`1b882f2`](https://github.com/Dispatcharr/Plugins/commit/1b882f233078ff663758cc1ecdf82ff16afea84a)
+**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/dustarr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/dustarr/README.md) | **Last Change:** [`bf84f62`](https://github.com/petebutty/Plugins/commit/bf84f6245a02b58af5d4c2f458a95c8cad147304)
 
 ---
 
 
-### [EPG & Sports Editor](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/epg-and-sports-editor/README.md)
+### [EPG & Sports Editor](https://github.com/petebutty/Plugins/blob/releases/metadata/epg-and-sports-editor/README.md)
 
-**Version:** `0.5.21` | **Author:** jstevenscl | **Last Updated:** Nov 07 2026, 01:30 UTC
+**Version:** `0.6.07` | **Author:** jstevenscl | **Last Updated:** Dec 03 2026, 17:19 UTC
 
 Transform and clean your EPG data using regex and find/replace rules. Creates virtual copies of your sources — originals are never touched. Fills placeholder schedules for channels with no EPG, and includes a Sports Editor: automatically renames Auto Channel Sync-created sports channels, assigns matchup logos, and generates real Pregame/Live/Postgame EPG data by matching against a live public schedule (93 leagues — every major US team sport, 30+ soccer competitions, tennis, golf, NASCAR, F1, UFC/MMA/boxing/darts, and more). Renamed from EPGeditARR; existing installs carry their settings forward automatically.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jstevenscl/epg-and-sports-editor)
 
-**Downloads:**
-- [Latest Release (`0.5.21`)](https://github.com/Dispatcharr/Plugins/releases/download/epg-and-sports-editor-0.5.21/epg-and-sports-editor-0.5.21.zip)
-- [All Versions (10 available)](./metadata/epg-and-sports-editor)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/epg-and-sports-editor) | **Last Change:** [`012d797`](https://github.com/Dispatcharr/Plugins/commit/012d7970a89a8e3db1fcf15b1e5bdd4afb60ea96)
+**Downloads:**
+- [Latest Release (`0.6.07`)](https://github.com/petebutty/Plugins/releases/download/epg-and-sports-editor-0.6.07/epg-and-sports-editor-0.6.07.zip)
+- [All Versions (1 available)](./metadata/epg-and-sports-editor)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/epg-and-sports-editor) | **Last Change:** [`bf97a4d`](https://github.com/petebutty/Plugins/commit/bf97a4da31bfed0dee469ce8c77b64a9d02da7a9)
 
 ---
 
 
-### [EPG Janitor](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/epg-janitor/README.md)
+### [EPG Janitor](https://github.com/petebutty/Plugins/blob/releases/metadata/epg-janitor/README.md)
 
-**Version:** `1.26.2971931` | **Author:** PiratesIRC | **Last Updated:** Oct 24 2026, 16:03 UTC
+**Version:** `1.26.3322055` | **Author:** PiratesIRC | **Last Updated:** Nov 28 2026, 21:25 UTC
 
 Scans for channels with EPG assignments but no program data. Auto-matches EPG to channels using intelligent fuzzy matching with aliases, removes EPG from hidden channels, and manages EPG assignments.
 
@@ -301,17 +333,17 @@ Scans for channels with EPG assignments but no program data. Auto-matches EPG to
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.2971931`)](https://github.com/Dispatcharr/Plugins/releases/download/epg-janitor-1.26.2971931/epg-janitor-1.26.2971931.zip)
-- [All Versions (10 available)](./metadata/epg-janitor)
+- [Latest Release (`1.26.3322055`)](https://github.com/petebutty/Plugins/releases/download/epg-janitor-1.26.3322055/epg-janitor-1.26.3322055.zip)
+- [All Versions (1 available)](./metadata/epg-janitor)
 
-**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/epg-janitor) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/epg-janitor/README.md) | **Last Change:** [`a936019`](https://github.com/Dispatcharr/Plugins/commit/a936019d4a6d242aa44ea677a0f9591c776b738f)
+**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/epg-janitor) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/epg-janitor/README.md) | **Last Change:** [`31dc56e`](https://github.com/petebutty/Plugins/commit/31dc56e4b7ca5ac14c65b068571ea23f6a466811)
 
 ---
 
 
-### [Event Channel Managarr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/event-channel-managarr/README.md)
+### [Event Channel Managarr](https://github.com/petebutty/Plugins/blob/releases/metadata/event-channel-managarr/README.md)
 
-**Version:** `1.26.3111512` | **Author:** PiratesIRC | **Last Updated:** Nov 07 2026, 15:21 UTC
+**Version:** `1.26.3321948` | **Author:** PiratesIRC | **Last Updated:** Nov 28 2026, 20:18 UTC
 
 Automates channel visibility by hiding channels without events and showing those with events, based on EPG data and channel names. Optionally manages dummy EPG for channels without real EPG.
 
@@ -320,70 +352,108 @@ Automates channel visibility by hiding channels without events and showing those
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3111512`)](https://github.com/Dispatcharr/Plugins/releases/download/event-channel-managarr-1.26.3111512/event-channel-managarr-1.26.3111512.zip)
-- [All Versions (10 available)](./metadata/event-channel-managarr)
+- [Latest Release (`1.26.3321948`)](https://github.com/petebutty/Plugins/releases/download/event-channel-managarr-1.26.3321948/event-channel-managarr-1.26.3321948.zip)
+- [All Versions (1 available)](./metadata/event-channel-managarr)
 
-**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/event-channel-managarr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/event-channel-managarr/README.md) | **Last Change:** [`d30b729`](https://github.com/Dispatcharr/Plugins/commit/d30b729cf1384a97d9ab49af175bd8dbf5cc6cd6)
+**Maintainers:** PiratesIRC | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/event-channel-managarr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/event-channel-managarr/README.md) | **Last Change:** [`d7a97e0`](https://github.com/petebutty/Plugins/commit/d7a97e044a7fd11d7203c69e2888358244282c32)
 
 ---
 
 
-### [Gluetun Rotate](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/gluetun-rotate/README.md)
+### [Gluetun Rotate](https://github.com/petebutty/Plugins/blob/releases/metadata/gluetun-rotate/README.md)
 
-**Version:** `0.5.2` | **Author:** PilaScat | **Last Updated:** Nov 09 2026, 13:06 UTC
+**Version:** `0.7.0` | **Author:** PilaScat | **Last Updated:** Dec 10 2026, 19:06 UTC
 
 Moves Gluetun to another VPN server when the IPTV provider refuses the current exit address.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PilaScat/gluetun-rotate)
 
 **Downloads:**
-- [Latest Release (`0.5.2`)](https://github.com/Dispatcharr/Plugins/releases/download/gluetun-rotate-0.5.2/gluetun-rotate-0.5.2.zip)
-- [All Versions (5 available)](./metadata/gluetun-rotate)
+- [Latest Release (`0.7.0`)](https://github.com/petebutty/Plugins/releases/download/gluetun-rotate-0.7.0/gluetun-rotate-0.7.0.zip)
+- [All Versions (1 available)](./metadata/gluetun-rotate)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/gluetun-rotate) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/gluetun-rotate/README.md) | **Last Change:** [`8b44e7e`](https://github.com/Dispatcharr/Plugins/commit/8b44e7ecbb56d5d0a5385079b3f709574dddbca2)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/gluetun-rotate) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/gluetun-rotate/README.md) | **Last Change:** [`41a2b81`](https://github.com/petebutty/Plugins/commit/41a2b81de0faa2118f21a67e7222c843e91647ec)
 
 ---
 
 
-### [IPTV Checker](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/iptv-checker/README.md)
+### [Guide Watchdog](https://github.com/petebutty/Plugins/blob/releases/metadata/guide-watchdog/README.md)
 
-**Version:** `1.26.3121307` | **Author:** PiratesIRC | **Last Updated:** Nov 08 2026, 13:17 UTC
+**Version:** `1.2.2` | **Author:** funkasaur | **Last Updated:** Nov 21 2026, 17:40 UTC
 
-Check IPTV stream status and quality with ffprobe, then rename, move, restore or delete channels based on the result. Judges a channel by all of its streams, so a working backup never marks it dead.
+Alerts by Telegram/email when an EPG source errors, stops refreshing or is about to run out of listings, or guide coverage drops; one alert when it starts, one when it clears.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/funkasaur/dispatcharr-guide-watchdog)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`1.2.2`)](https://github.com/petebutty/Plugins/releases/download/guide-watchdog-1.2.2/guide-watchdog-1.2.2.zip)
+- [All Versions (1 available)](./metadata/guide-watchdog)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/guide-watchdog) | **Last Change:** [`45be606`](https://github.com/petebutty/Plugins/commit/45be606898d3bff538b4efbf1efe660446f7d6a6)
+
+---
+
+
+### [IPTV Checker](https://github.com/petebutty/Plugins/blob/releases/metadata/iptv-checker/README.md)
+
+**Version:** `1.26.3401200` | **Author:** PiratesIRC | **Last Updated:** Dec 06 2026, 12:33 UTC
+
+A Dispatcharr Plugin that goes through a playlist to check IPTV channels
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-IPTV-Checker-Plugin)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3121307`)](https://github.com/Dispatcharr/Plugins/releases/download/iptv-checker-1.26.3121307/iptv-checker-1.26.3121307.zip)
-- [All Versions (10 available)](./metadata/iptv-checker)
+- [Latest Release (`1.26.3401200`)](https://github.com/petebutty/Plugins/releases/download/iptv-checker-1.26.3401200/iptv-checker-1.26.3401200.zip)
+- [All Versions (1 available)](./metadata/iptv-checker)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/iptv-checker) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/iptv-checker/README.md) | **Last Change:** [`d28367c`](https://github.com/Dispatcharr/Plugins/commit/d28367c11c81c1972e20db28f0aa9ec371f00945)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/iptv-checker) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/iptv-checker/README.md) | **Last Change:** [`dc92307`](https://github.com/petebutty/Plugins/commit/dc9230749c6a699aaf1b78608aa81adfcac8fd08)
 
 ---
 
 
-### [Lineuparr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/lineuparr/README.md)
+### [Lineuparr](https://github.com/petebutty/Plugins/blob/releases/metadata/lineuparr/README.md)
 
-**Version:** `1.26.3052143` | **Author:** PiratesIRC | **Last Updated:** Nov 01 2026, 21:50 UTC
+**Version:** `1.26.3302148` | **Author:** PiratesIRC | **Last Updated:** Nov 26 2026, 23:25 UTC
 
 Mirror real-world provider channel lineups by creating channel groups, channels, and fuzzy-matching IPTV streams to them.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Dispatcharr-Lineuparr-Plugin)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3052143`)](https://github.com/Dispatcharr/Plugins/releases/download/lineuparr-1.26.3052143/lineuparr-1.26.3052143.zip)
-- [All Versions (10 available)](./metadata/lineuparr)
+- [Latest Release (`1.26.3302148`)](https://github.com/petebutty/Plugins/releases/download/lineuparr-1.26.3302148/lineuparr-1.26.3302148.zip)
+- [All Versions (1 available)](./metadata/lineuparr)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/lineuparr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/lineuparr/README.md) | **Last Change:** [`19d1bec`](https://github.com/Dispatcharr/Plugins/commit/19d1bece405d1567063fd0f3e69f393609b8bf5d)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/lineuparr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/lineuparr/README.md) | **Last Change:** [`462c5c7`](https://github.com/petebutty/Plugins/commit/462c5c71fffe53b36b5f6260586eaea46d2d3ce6)
 
 ---
 
 
-### [M3U Expiration Notifier](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/m3u-expiration-notifier/README.md)
+### [Logo Library](https://github.com/petebutty/Plugins/blob/releases/metadata/logo-library/README.md)
+
+**Version:** `0.2.1` | **Author:** sethwv | **Last Updated:** Dec 11 2026, 15:40 UTC
+
+Assign channel logos from a catalog (like the tv-logo/tv-logos repo) using manual mappings or group-based automatic matching.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1570480168391282718) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/swvn-dispatch/logo-library)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`0.2.1`)](https://github.com/petebutty/Plugins/releases/download/logo-library-0.2.1/logo-library-0.2.1.zip)
+- [All Versions (1 available)](./metadata/logo-library)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/logo-library) | **Last Change:** [`8f51712`](https://github.com/petebutty/Plugins/commit/8f51712efe3cfefa4db993f24ec925e6902bfceb)
+
+---
+
+
+### [M3U Expiration Notifier](https://github.com/petebutty/Plugins/blob/releases/metadata/m3u-expiration-notifier/README.md)
 
 **Version:** `1.0.0` | **Author:** barryanderson | **Last Updated:** Jul 17 2026, 00:26 UTC
 
@@ -392,34 +462,34 @@ Checks your M3U account expiration dates on a schedule and emails you before (an
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/barryanderson/dispatcharr-m3u-expiration-notifier)
 
 **Downloads:**
-- [Latest Release (`1.0.0`)](https://github.com/Dispatcharr/Plugins/releases/download/m3u-expiration-notifier-1.0.0/m3u-expiration-notifier-1.0.0.zip)
+- [Latest Release (`1.0.0`)](https://github.com/petebutty/Plugins/releases/download/m3u-expiration-notifier-1.0.0/m3u-expiration-notifier-1.0.0.zip)
 - [All Versions (1 available)](./metadata/m3u-expiration-notifier)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/m3u-expiration-notifier) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/m3u-expiration-notifier/README.md) | **Last Change:** [`af83e50`](https://github.com/Dispatcharr/Plugins/commit/af83e5054bf456bbe78b841eabc3a3373abbbae1)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/m3u-expiration-notifier) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/m3u-expiration-notifier/README.md) | **Last Change:** [`af83e50`](https://github.com/petebutty/Plugins/commit/af83e5054bf456bbe78b841eabc3a3373abbbae1)
 
 ---
 
 
-### [Multiview](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/multiview/README.md)
+### [Multiview](https://github.com/petebutty/Plugins/blob/releases/metadata/multiview/README.md)
 
-**Version:** `0.6.0` | **Author:** sethwv | **Last Updated:** Nov 06 2026, 16:17 UTC
+**Version:** `0.7.0` | **Author:** sethwv | **Last Updated:** Nov 18 2026, 18:51 UTC
 
 Tile multiple Dispatcharr channel streams into multi-view outputs using FFmpeg
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Discord](https://img.shields.io/badge/Discord-Discussion-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/channels/1340492560220684331/1509200002407465001) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/swvn-dispatch/dispatcharr-multiview)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.27.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.6.0`)](https://github.com/Dispatcharr/Plugins/releases/download/multiview-0.6.0/multiview-0.6.0.zip)
-- [All Versions (10 available)](./metadata/multiview)
+- [Latest Release (`0.7.0`)](https://github.com/petebutty/Plugins/releases/download/multiview-0.7.0/multiview-0.7.0.zip)
+- [All Versions (1 available)](./metadata/multiview)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/multiview) | **Last Change:** [`2e6aa54`](https://github.com/Dispatcharr/Plugins/commit/2e6aa54628f6581c86791d1b7dc0bacbad59e7b3)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/multiview) | **Last Change:** [`eab5162`](https://github.com/petebutty/Plugins/commit/eab5162c0f4ef513dcc73b1cd6d5932504274722)
 
 ---
 
 
-### [Newsflasharr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/newsflasharr/README.md)
+### [Newsflasharr](https://github.com/petebutty/Plugins/blob/releases/metadata/newsflasharr/README.md)
 
 **Version:** `1.26.2832058` | **Author:** PiratesIRC | **Last Updated:** Oct 10 2026, 21:19 UTC
 
@@ -430,32 +500,53 @@ Central notification service: other plugins drop events, Newsflasharr routes the
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.2832058`)](https://github.com/Dispatcharr/Plugins/releases/download/newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip)
-- [All Versions (7 available)](./metadata/newsflasharr)
+- [Latest Release (`1.26.2832058`)](https://github.com/petebutty/Plugins/releases/download/newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip)
+- [All Versions (1 available)](./metadata/newsflasharr)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/newsflasharr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/newsflasharr/README.md) | **Last Change:** [`1382282`](https://github.com/Dispatcharr/Plugins/commit/13822829cdf4fed14bf51148eceb56804a0c57b8)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/newsflasharr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/newsflasharr/README.md) | **Last Change:** [`1382282`](https://github.com/petebutty/Plugins/commit/13822829cdf4fed14bf51148eceb56804a0c57b8)
 
 ---
 
 
-### [Packet Slapper](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/packet-slapper/README.md)
+### [NHL Tonight](https://github.com/petebutty/Plugins/blob/releases/metadata/nhl-tonight/README.md)
 
-**Version:** `1.1.0` | **Author:** write-erase | **Last Updated:** Oct 28 2026, 01:36 UTC
+**Version:** `1.0.3` | **Author:** mstanka11 | **Last Updated:** Dec 10 2026, 13:22 UTC
 
-Runs scheduled or on-demand Ookla Speedtests through Dispatcharr to measure speed and latency.
+Companion for the NHL Tonight info channel: creates the channel, guide and stream, and keeps the container's settings and channel numbers in sync.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mstanka11/nhl-tonight)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`1.0.3`)](https://github.com/petebutty/Plugins/releases/download/nhl-tonight-1.0.3/nhl-tonight-1.0.3.zip)
+- [All Versions (1 available)](./metadata/nhl-tonight)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/nhl-tonight) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/nhl-tonight/README.md) | **Last Change:** [`70bcaa4`](https://github.com/petebutty/Plugins/commit/70bcaa4eb3ad1e668db3f6cf288519dc36db84f9)
+
+---
+
+
+### [Packet Slapper](https://github.com/petebutty/Plugins/blob/releases/metadata/packet-slapper/README.md)
+
+**Version:** `2.4.0` | **Author:** write-erase | **Last Updated:** Dec 01 2026, 21:03 UTC
+
+Runs scheduled or on-demand Ookla speedtests through Dispatcharr's own network connection, with alerts and optional Discord posts and Prometheus metrics.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/write-erase/packet-slapper)
 
-**Downloads:**
-- [Latest Release (`1.1.0`)](https://github.com/Dispatcharr/Plugins/releases/download/packet-slapper-1.1.0/packet-slapper-1.1.0.zip)
-- [All Versions (6 available)](./metadata/packet-slapper)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/packet-slapper) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/packet-slapper/README.md) | **Last Change:** [`74d1275`](https://github.com/Dispatcharr/Plugins/commit/74d1275ed7cc80b37e8cbf6152d4563789007108)
+**Downloads:**
+- [Latest Release (`2.4.0`)](https://github.com/petebutty/Plugins/releases/download/packet-slapper-2.4.0/packet-slapper-2.4.0.zip)
+- [All Versions (1 available)](./metadata/packet-slapper)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/packet-slapper) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/packet-slapper/README.md) | **Last Change:** [`3eedb1a`](https://github.com/petebutty/Plugins/commit/3eedb1ad54a487ab7dc8e422791354d5135800c0)
 
 ---
 
 
-### [PWS - Pirate Weatharr Station](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/pirate-weatharr-station/README.md)
+### [PWS - Pirate Weatharr Station](https://github.com/petebutty/Plugins/blob/releases/metadata/pirate-weatharr-station/README.md)
 
 **Version:** `1.6.0` | **Author:** dexdeadly | **Last Updated:** Oct 06 2026, 08:09 UTC
 
@@ -464,15 +555,15 @@ TV-style weather channels powered by the Pirate Weather API & NOAA. Runs up to t
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dexdeadly/pirate-weatharr-station/)
 
 **Downloads:**
-- [Latest Release (`1.6.0`)](https://github.com/Dispatcharr/Plugins/releases/download/pirate-weatharr-station-1.6.0/pirate-weatharr-station-1.6.0.zip)
-- [All Versions (5 available)](./metadata/pirate-weatharr-station)
+- [Latest Release (`1.6.0`)](https://github.com/petebutty/Plugins/releases/download/pirate-weatharr-station-1.6.0/pirate-weatharr-station-1.6.0.zip)
+- [All Versions (1 available)](./metadata/pirate-weatharr-station)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/pirate-weatharr-station) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/pirate-weatharr-station/README.md) | **Last Change:** [`c2e3d69`](https://github.com/Dispatcharr/Plugins/commit/c2e3d69ab46b4bfc91ed80ae219cb234a7c7c60c)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/pirate-weatharr-station) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/pirate-weatharr-station/README.md) | **Last Change:** [`c2e3d69`](https://github.com/petebutty/Plugins/commit/c2e3d69ab46b4bfc91ed80ae219cb234a7c7c60c)
 
 ---
 
 
-### [Profilarr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/profilarr/README.md)
+### [Profilarr](https://github.com/petebutty/Plugins/blob/releases/metadata/profilarr/README.md)
 
 **Version:** `2.1.6` | **Author:** Tw1zT3d2four7 | **Last Updated:** Sep 24 2026, 04:31 UTC
 
@@ -481,17 +572,17 @@ Hybrid ffmpeg + cvlc stream profiles. ffmpeg fetches the provider stream directl
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tw1zT3d2four7/Profilarr)
 
 **Downloads:**
-- [Latest Release (`2.1.6`)](https://github.com/Dispatcharr/Plugins/releases/download/profilarr-2.1.6/profilarr-2.1.6.zip)
-- [All Versions (10 available)](./metadata/profilarr)
+- [Latest Release (`2.1.6`)](https://github.com/petebutty/Plugins/releases/download/profilarr-2.1.6/profilarr-2.1.6.zip)
+- [All Versions (1 available)](./metadata/profilarr)
 
-**Maintainers:** Tw1zT3d2four7 | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/profilarr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/profilarr/README.md) | **Last Change:** [`f5a6a0b`](https://github.com/Dispatcharr/Plugins/commit/f5a6a0bd3da24796156d458289cd813bf713e9d6)
+**Maintainers:** Tw1zT3d2four7 | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/profilarr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/profilarr/README.md) | **Last Change:** [`f5a6a0b`](https://github.com/petebutty/Plugins/commit/f5a6a0bd3da24796156d458289cd813bf713e9d6)
 
 ---
 
 
-### [reservoarr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/reservoarr/README.md)
+### [reservoarr](https://github.com/petebutty/Plugins/blob/releases/metadata/reservoarr/README.md)
 
-**Version:** `6.8.0` | **Author:** brko7 | **Last Updated:** Nov 08 2026, 02:28 UTC
+**Version:** `6.12.2` | **Author:** brko7 | **Last Updated:** Dec 09 2026, 20:35 UTC
 
 Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dying
 
@@ -500,15 +591,15 @@ Delay-buffer stream profile that absorbs IPTV CDN gaps so Plex Live TV stops dyi
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.25.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`6.8.0`)](https://github.com/Dispatcharr/Plugins/releases/download/reservoarr-6.8.0/reservoarr-6.8.0.zip)
-- [All Versions (10 available)](./metadata/reservoarr)
+- [Latest Release (`6.12.2`)](https://github.com/petebutty/Plugins/releases/download/reservoarr-6.12.2/reservoarr-6.12.2.zip)
+- [All Versions (1 available)](./metadata/reservoarr)
 
-**Maintainers:** brko7 | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/reservoarr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/reservoarr/README.md) | **Last Change:** [`523fbc9`](https://github.com/Dispatcharr/Plugins/commit/523fbc98ab92211c19c35f0f20b16f53ece9d6bc)
+**Maintainers:** brko7 | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/reservoarr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/reservoarr/README.md) | **Last Change:** [`307b4ae`](https://github.com/petebutty/Plugins/commit/307b4ae8e9cca940540fce33198259fbbd3db2d2)
 
 ---
 
 
-### [Segmentarr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/segmentarr/README.md)
+### [Segmentarr](https://github.com/petebutty/Plugins/blob/releases/metadata/segmentarr/README.md)
 
 **Version:** `1.5.7` | **Author:** Tw1zT3d2four7 | **Last Updated:** Oct 09 2026, 14:25 UTC
 
@@ -517,17 +608,17 @@ HLS-segmenting stream profile for Dispatcharr: splits XC/URL provider streams in
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Tw1zT3d2four7/Segmentarr)
 
 **Downloads:**
-- [Latest Release (`1.5.7`)](https://github.com/Dispatcharr/Plugins/releases/download/segmentarr-1.5.7/segmentarr-1.5.7.zip)
-- [All Versions (3 available)](./metadata/segmentarr)
+- [Latest Release (`1.5.7`)](https://github.com/petebutty/Plugins/releases/download/segmentarr-1.5.7/segmentarr-1.5.7.zip)
+- [All Versions (1 available)](./metadata/segmentarr)
 
-**Maintainers:** Tw1zT3d2four7 | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/segmentarr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/segmentarr/README.md) | **Last Change:** [`56c2220`](https://github.com/Dispatcharr/Plugins/commit/56c222040c2a2357c79de3d96d4142cbeeed01b6)
+**Maintainers:** Tw1zT3d2four7 | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/segmentarr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/segmentarr/README.md) | **Last Change:** [`56c2220`](https://github.com/petebutty/Plugins/commit/56c222040c2a2357c79de3d96d4142cbeeed01b6)
 
 ---
 
 
-### [Stream Dripper](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/stream-dripper/README.md)
+### [Stream Dripper](https://github.com/petebutty/Plugins/blob/releases/metadata/stream-dripper/README.md)
 
-**Version:** `2.0.0` | **Author:** Megamannen | **Last Updated:** Sep 15 2026, 20:02 UTC
+**Version:** `2.0.0` | **Author:** Megamannen | **Last Updated:** Oct 28 2026, 00:30 UTC
 
 Automatically drops all active streams once per day at a configured time, with a manual drop-now button.
 
@@ -536,51 +627,108 @@ Automatically drops all active streams once per day at a configured time, with a
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.25.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`2.0.0`)](https://github.com/Dispatcharr/Plugins/releases/download/stream-dripper-2.0.0/stream-dripper-2.0.0.zip)
-- [All Versions (2 available)](./metadata/stream-dripper)
+- [Latest Release (`2.0.0`)](https://github.com/petebutty/Plugins/releases/download/stream-dripper-2.0.0/stream-dripper-2.0.0.zip)
+- [All Versions (1 available)](./metadata/stream-dripper)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/stream-dripper) | **Last Change:** [`11962f9`](https://github.com/Dispatcharr/Plugins/commit/11962f98d23be75084ab4c565f834e547c2ad0a3)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/stream-dripper) | **Last Change:** [`11962f9`](https://github.com/petebutty/Plugins/commit/11962f98d23be75084ab4c565f834e547c2ad0a3)
 
 ---
 
 
-### [Stream-Mapparr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/stream-mapparr/README.md)
+### [Stream Guard](https://github.com/petebutty/Plugins/blob/releases/metadata/stream-guard/README.md)
 
-**Version:** `1.26.3052124` | **Author:** PiratesIRC | **Last Updated:** Nov 01 2026, 21:37 UTC
+**Version:** `1.2.3` | **Author:** funkasaur | **Last Updated:** Nov 21 2026, 17:40 UTC
+
+Alerts when channels silently start playing a different stream (hash-key changes, provider renumbering) and can put the old streams back.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/funkasaur/dispatcharr-stream-guard)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`1.2.3`)](https://github.com/petebutty/Plugins/releases/download/stream-guard-1.2.3/stream-guard-1.2.3.zip)
+- [All Versions (1 available)](./metadata/stream-guard)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/stream-guard) | **Last Change:** [`270e74c`](https://github.com/petebutty/Plugins/commit/270e74cc3e8ac5d0ed26f25ee882b3e0a00735e3)
+
+---
+
+
+### [Stream-Mapparr](https://github.com/petebutty/Plugins/blob/releases/metadata/stream-mapparr/README.md)
+
+**Version:** `1.26.3331356` | **Author:** PiratesIRC | **Last Updated:** Nov 29 2026, 14:45 UTC
 
 Automatically add matching streams to channels based on name similarity and quality precedence. Supports unlimited stream matching, channel visibility management, and CSV export cleanup.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Stream-Mapparr)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.26.3052124`)](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.3052124/stream-mapparr-1.26.3052124.zip)
-- [All Versions (10 available)](./metadata/stream-mapparr)
+- [Latest Release (`1.26.3331356`)](https://github.com/petebutty/Plugins/releases/download/stream-mapparr-1.26.3331356/stream-mapparr-1.26.3331356.zip)
+- [All Versions (1 available)](./metadata/stream-mapparr)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/stream-mapparr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/stream-mapparr/README.md) | **Last Change:** [`2bfc663`](https://github.com/Dispatcharr/Plugins/commit/2bfc66325972f34a8194440859fb3bcb28bbe634)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/stream-mapparr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/stream-mapparr/README.md) | **Last Change:** [`d545b86`](https://github.com/petebutty/Plugins/commit/d545b8618cf5cfe5d7ff48425de6663f87b9f4d7)
 
 ---
 
 
-### [Tablo Tuner](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/tablo-tuner/README.md)
+### [Stream Probe](https://github.com/petebutty/Plugins/blob/releases/metadata/stream-probe/README.md)
 
-**Version:** `0.1.0` | **Author:** jkoehler11 | **Last Updated:** Nov 01 2026, 16:21 UTC
+**Version:** `1.2.2` | **Author:** funkasaur | **Last Updated:** Nov 21 2026, 17:40 UTC
+
+Plays each channel for a few seconds through Dispatcharr's own proxy, one at a time, and records resolution, codec, frame rate and bitrate on the stream that served it. Connection limits are respected, so a busy account is skipped, never kicked. Report-only.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/funkasaur/dispatcharr-stream-probe)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`1.2.2`)](https://github.com/petebutty/Plugins/releases/download/stream-probe-1.2.2/stream-probe-1.2.2.zip)
+- [All Versions (1 available)](./metadata/stream-probe)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/stream-probe) | **Last Change:** [`24ddc0e`](https://github.com/petebutty/Plugins/commit/24ddc0e14ab2f36b26a7577252a4488a7ff92adf)
+
+---
+
+
+### [Stream Usage](https://github.com/petebutty/Plugins/blob/releases/metadata/stream-usage/README.md)
+
+**Version:** `0.2.2` | **Author:** funkasaur | **Last Updated:** Nov 18 2026, 23:20 UTC
+
+Track sampled streaming traffic by user and channel.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/funkasaur/dispatcharr-stream-usage)
+
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
+
+**Downloads:**
+- [Latest Release (`0.2.2`)](https://github.com/petebutty/Plugins/releases/download/stream-usage-0.2.2/stream-usage-0.2.2.zip)
+- [All Versions (1 available)](./metadata/stream-usage)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/stream-usage) | **Last Change:** [`9875ca9`](https://github.com/petebutty/Plugins/commit/9875ca9b3c0d3e81885d74361ca84c913bc1de29)
+
+---
+
+
+### [Tablo Tuner](https://github.com/petebutty/Plugins/blob/releases/metadata/tablo-tuner/README.md)
+
+**Version:** `0.1.2` | **Author:** jkoehler11 | **Last Updated:** Nov 29 2026, 23:08 UTC
 
 Connects a legacy Tablo through tablo-bridge: creates the M3U account, XMLTV source, channels and EPG mapping, and keeps them in sync.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jkoehler11/tablo-dispatcharr-plugin)
 
 **Downloads:**
-- [Latest Release (`0.1.0`)](https://github.com/Dispatcharr/Plugins/releases/download/tablo-tuner-0.1.0/tablo-tuner-0.1.0.zip)
+- [Latest Release (`0.1.2`)](https://github.com/petebutty/Plugins/releases/download/tablo-tuner-0.1.2/tablo-tuner-0.1.2.zip)
 - [All Versions (1 available)](./metadata/tablo-tuner)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/tablo-tuner) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/tablo-tuner/README.md) | **Last Change:** [`7c61de3`](https://github.com/Dispatcharr/Plugins/commit/7c61de324ad4d0db9ce863ebc2818277083277b3)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/tablo-tuner) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/tablo-tuner/README.md) | **Last Change:** [`990ba90`](https://github.com/petebutty/Plugins/commit/990ba906d6ecde4b82df62022c1b4dc35a9c9f94)
 
 ---
 
 
-### [Telegram Alerts](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/telegram-alerts/README.md)
+### [Telegram Alerts](https://github.com/petebutty/Plugins/blob/releases/metadata/telegram-alerts/README.md)
 
 **Version:** `0.4.5` | **Author:** R3XCHRIS | **Last Updated:** Jun 01 2026, 20:07 UTC
 
@@ -591,83 +739,119 @@ Push Dispatcharr channel/stream/VOD events to a Telegram chat via a bot. Include
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`0.4.5`)](https://github.com/Dispatcharr/Plugins/releases/download/telegram-alerts-0.4.5/telegram-alerts-0.4.5.zip)
+- [Latest Release (`0.4.5`)](https://github.com/petebutty/Plugins/releases/download/telegram-alerts-0.4.5/telegram-alerts-0.4.5.zip)
 - [All Versions (1 available)](./metadata/telegram-alerts)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/telegram-alerts) | **Last Change:** [`04aa4f4`](https://github.com/Dispatcharr/Plugins/commit/04aa4f43926c2ca7cefc5c802166a02fe43b3500)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/telegram-alerts) | **Last Change:** [`04aa4f4`](https://github.com/petebutty/Plugins/commit/04aa4f43926c2ca7cefc5c802166a02fe43b3500)
 
 ---
 
 
-### [Ticker](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/ticker/README.md)
+### [Ticker](https://github.com/petebutty/Plugins/blob/releases/metadata/ticker/README.md)
 
-**Version:** `0.5.05` | **Author:** jstevenscl | **Last Updated:** Oct 22 2026, 23:29 UTC
+**Version:** `0.6.01` | **Author:** jstevenscl | **Last Updated:** Nov 22 2026, 07:26 UTC
 
 Dynamic text overlays for IPTV channels — Satellite Radio Now Playing, Sports Ticker, Custom Text, EAS/JAS Weather Alerts
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jstevenscl/ticker)
 
-**Downloads:**
-- [Latest Release (`0.5.05`)](https://github.com/Dispatcharr/Plugins/releases/download/ticker-0.5.05/ticker-0.5.05.zip)
-- [All Versions (6 available)](./metadata/ticker)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-0.34.0-brightgreen?style=flat-square)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/ticker) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/ticker/README.md) | **Last Change:** [`7685d8a`](https://github.com/Dispatcharr/Plugins/commit/7685d8a0bc36087296f3ceff2e766e83fea5f6e6)
+**Downloads:**
+- [Latest Release (`0.6.01`)](https://github.com/petebutty/Plugins/releases/download/ticker-0.6.01/ticker-0.6.01.zip)
+- [All Versions (1 available)](./metadata/ticker)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/ticker) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/ticker/README.md) | **Last Change:** [`a34a834`](https://github.com/petebutty/Plugins/commit/a34a834d297e319d33109032c5966013b5347601)
 
 ---
 
 
-### [Twitcharr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/twitcharr/README.md)
+### [Twitcharr](https://github.com/petebutty/Plugins/blob/releases/metadata/twitcharr/README.md)
 
-**Version:** `1.3.3` | **Author:** eliasbruno124-dev | **Last Updated:** Nov 03 2026, 19:44 UTC
+**Version:** `1.4.4` | **Author:** eliasbruno124-dev | **Last Updated:** Dec 09 2026, 18:31 UTC
 
 Twitch live-TV plugin for Dispatcharr with automatic channels, streams, XMLTV guide data and Streamlink playback.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/eliasbruno124-dev/Twitcharr)
 
 **Downloads:**
-- [Latest Release (`1.3.3`)](https://github.com/Dispatcharr/Plugins/releases/download/twitcharr-1.3.3/twitcharr-1.3.3.zip)
-- [All Versions (5 available)](./metadata/twitcharr)
+- [Latest Release (`1.4.4`)](https://github.com/petebutty/Plugins/releases/download/twitcharr-1.4.4/twitcharr-1.4.4.zip)
+- [All Versions (1 available)](./metadata/twitcharr)
 
-**Maintainers:** eliasbruno124-dev | **Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/twitcharr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/twitcharr/README.md) | **Last Change:** [`dd6e1fa`](https://github.com/Dispatcharr/Plugins/commit/dd6e1fa8b36604c630c2b6afdd6cd349283002ec)
+**Maintainers:** eliasbruno124-dev | **Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/twitcharr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/twitcharr/README.md) | **Last Change:** [`beeda22`](https://github.com/petebutty/Plugins/commit/beeda220d17773ed305efd686faba2356b612be4)
 
 ---
 
 
-### [Underfed](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/underfed/README.md)
+### [UK Sport on TV](https://github.com/petebutty/Plugins/blob/releases/metadata/uk-sport-on-tv/README.md)
 
-**Version:** `0.9.2` | **Author:** PilaScat | **Last Updated:** Nov 09 2026, 13:16 UTC
+**Version:** `0.3.0` | **Author:** petebutty | **Last Updated:** Nov 12 2026, 17:07 UTC
+
+Which channel shows each UK football match, weeks ahead: UK TV (Sky Sports, TNT Sports, Premier Sports, BBC, ITV…, from live-footballontv.com), and club channels (Celtic TV, Hearts TV…) for the home club's games UK TV doesn't show. Added to those channels' guides at each match's time (gaps only) and kept for players such as Viewarr. Polite, cached fetching.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/petebutty/uk-sport-on-tv)
+
+**Downloads:**
+- [Latest Release (`0.3.0`)](https://github.com/petebutty/Plugins/releases/download/uk-sport-on-tv-0.3.0/uk-sport-on-tv-0.3.0.zip)
+- [All Versions (1 available)](./metadata/uk-sport-on-tv)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/uk-sport-on-tv) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/uk-sport-on-tv/README.md) | **Last Change:** [`b7fef30`](https://github.com/petebutty/Plugins/commit/b7fef30cae184337cd5ac0ea7337ed101c1c63e6)
+
+---
+
+
+### [Underfed](https://github.com/petebutty/Plugins/blob/releases/metadata/underfed/README.md)
+
+**Version:** `0.10.0` | **Author:** PilaScat | **Last Updated:** Nov 17 2026, 19:51 UTC
 
 Moves a channel off a source that is starving it, drifting its sound, missing whole stretches, looping on corrupt packets or refusing it: to the next source when the stream arrives at a fraction of its bitrate, with its timestamps apart, with holes in its picture or sound or forcing reconnect after reconnect, to the back of the chain when the provider answers 403 or closes the connection without sending a byte.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PilaScat/underfed)
 
 **Downloads:**
-- [Latest Release (`0.9.2`)](https://github.com/Dispatcharr/Plugins/releases/download/underfed-0.9.2/underfed-0.9.2.zip)
-- [All Versions (8 available)](./metadata/underfed)
+- [Latest Release (`0.10.0`)](https://github.com/petebutty/Plugins/releases/download/underfed-0.10.0/underfed-0.10.0.zip)
+- [All Versions (1 available)](./metadata/underfed)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/underfed) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/underfed/README.md) | **Last Change:** [`bc2f7ed`](https://github.com/Dispatcharr/Plugins/commit/bc2f7edaa36a01fee9a2d9c6ebdb5d77db5e4ded)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/underfed) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/underfed/README.md) | **Last Change:** [`79d5fe6`](https://github.com/petebutty/Plugins/commit/79d5fe6ebf7513d439210eba40de51767d9ed52d)
 
 ---
 
 
-### [VOD Manager](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/vod-manager/README.md)
+### [Viewarr](https://github.com/petebutty/Plugins/blob/releases/metadata/viewarr/README.md)
 
-**Version:** `2.6.4` | **Author:** oxios0x00 | **Last Updated:** Oct 10 2026, 10:00 UTC
+**Version:** `0.6.14` | **Author:** petebutty | **Last Updated:** Nov 29 2026, 23:28 UTC
+
+The server half of Viewarr: does the sports and guide work once for the whole house, puts each channel's best stream first, acts on reports from the TVs, so every TV is quicker and keeps working with the TVs off.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/petebutty/viewarr-plugin)
+
+**Downloads:**
+- [Latest Release (`0.6.14`)](https://github.com/petebutty/Plugins/releases/download/viewarr-0.6.14/viewarr-0.6.14.zip)
+- [All Versions (1 available)](./metadata/viewarr)
+
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/viewarr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/viewarr/README.md) | **Last Change:** [`ee3d28a`](https://github.com/petebutty/Plugins/commit/ee3d28a439a323e9afc6feaf2697351cf2d5a9ed)
+
+---
+
+
+### [VOD Manager](https://github.com/petebutty/Plugins/blob/releases/metadata/vod-manager/README.md)
+
+**Version:** `2.6.5` | **Author:** oxios0x00 | **Last Updated:** Nov 20 2026, 14:17 UTC
 
 Curates Dispatcharr's VOD catalogue from vod-probe's measurements: keeps the versions matching your quality/language settings and prunes the rest. Optional .strm generation for Emby/Jellyfin. Needs vod-probe. Dry-run by default.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/oxios0x00/dispatcharr-vod-manager)
 
 **Downloads:**
-- [Latest Release (`2.6.4`)](https://github.com/Dispatcharr/Plugins/releases/download/vod-manager-2.6.4/vod-manager-2.6.4.zip)
-- [All Versions (2 available)](./metadata/vod-manager)
+- [Latest Release (`2.6.5`)](https://github.com/petebutty/Plugins/releases/download/vod-manager-2.6.5/vod-manager-2.6.5.zip)
+- [All Versions (1 available)](./metadata/vod-manager)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/vod-manager) | **Last Change:** [`767c134`](https://github.com/Dispatcharr/Plugins/commit/767c1346ef1c84136d45f08db69349b480fa8163)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/vod-manager) | **Last Change:** [`4a21509`](https://github.com/petebutty/Plugins/commit/4a21509c78d3d7b11c33487c8c8a73e7ff8e5b81)
 
 ---
 
 
-### [VOD Probe](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/vod-probe/README.md)
+### [VOD Probe](https://github.com/petebutty/Plugins/blob/releases/metadata/vod-probe/README.md)
 
 **Version:** `1.3.4` | **Author:** oxios0x00 | **Last Updated:** Oct 24 2026, 07:02 UTC
 
@@ -676,15 +860,15 @@ Probes the real quality of each VOD relation (movies and every episode of every 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/oxios0x00/dispatcharr-vod-probe)
 
 **Downloads:**
-- [Latest Release (`1.3.4`)](https://github.com/Dispatcharr/Plugins/releases/download/vod-probe-1.3.4/vod-probe-1.3.4.zip)
-- [All Versions (3 available)](./metadata/vod-probe)
+- [Latest Release (`1.3.4`)](https://github.com/petebutty/Plugins/releases/download/vod-probe-1.3.4/vod-probe-1.3.4.zip)
+- [All Versions (1 available)](./metadata/vod-probe)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/vod-probe) | **Last Change:** [`6aed020`](https://github.com/Dispatcharr/Plugins/commit/6aed02022cc080d7109f9519db52b6982313c0af)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/vod-probe) | **Last Change:** [`6aed020`](https://github.com/petebutty/Plugins/commit/6aed02022cc080d7109f9519db52b6982313c0af)
 
 ---
 
 
-### [VOD to Media Library](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/vod2mlib/README.md)
+### [VOD to Media Library](https://github.com/petebutty/Plugins/blob/releases/metadata/vod2mlib/README.md)
 
 **Version:** `1.18.1` | **Author:** R3XCHRIS | **Last Updated:** Oct 05 2026, 21:29 UTC
 
@@ -695,15 +879,15 @@ Generate .strm files (with optional NFO metadata) from your Dispatcharr VOD cata
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.24.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.18.1`)](https://github.com/Dispatcharr/Plugins/releases/download/vod2mlib-1.18.1/vod2mlib-1.18.1.zip)
-- [All Versions (9 available)](./metadata/vod2mlib)
+- [Latest Release (`1.18.1`)](https://github.com/petebutty/Plugins/releases/download/vod2mlib-1.18.1/vod2mlib-1.18.1.zip)
+- [All Versions (1 available)](./metadata/vod2mlib)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/vod2mlib) | **Last Change:** [`5a85167`](https://github.com/Dispatcharr/Plugins/commit/5a85167a421f22ad9e0ec161b31662374deadc07)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/vod2mlib) | **Last Change:** [`5a85167`](https://github.com/petebutty/Plugins/commit/5a85167a421f22ad9e0ec161b31662374deadc07)
 
 ---
 
 
-### [YouTubearr](https://github.com/Dispatcharr/Plugins/blob/releases/metadata/youtubearr/README.md)
+### [YouTubearr](https://github.com/petebutty/Plugins/blob/releases/metadata/youtubearr/README.md)
 
 **Version:** `1.40.1` | **Author:** jeff-gooch | **Last Updated:** Sep 16 2026, 12:55 UTC
 
@@ -714,10 +898,10 @@ Zero-dependency YouTube livestream plugin with automatic monitoring and configur
 ![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
 
 **Downloads:**
-- [Latest Release (`1.40.1`)](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.40.1/youtubearr-1.40.1.zip)
-- [All Versions (8 available)](./metadata/youtubearr)
+- [Latest Release (`1.40.1`)](https://github.com/petebutty/Plugins/releases/download/youtubearr-1.40.1/youtubearr-1.40.1.zip)
+- [All Versions (1 available)](./metadata/youtubearr)
 
-**Source:** [Browse](https://github.com/Dispatcharr/Plugins/tree/main/plugins/youtubearr) | [README](https://github.com/Dispatcharr/Plugins/blob/main/plugins/youtubearr/README.md) | **Last Change:** [`e14ea92`](https://github.com/Dispatcharr/Plugins/commit/e14ea92d80763c52784047f843aa76069b45c7c1)
+**Source:** [Browse](https://github.com/petebutty/Plugins/tree/main/plugins/youtubearr) | [README](https://github.com/petebutty/Plugins/blob/main/plugins/youtubearr/README.md) | **Last Change:** [`e14ea92`](https://github.com/petebutty/Plugins/commit/e14ea92d80763c52784047f843aa76069b45c7c1)
 
 ---
 
@@ -732,9 +916,9 @@ These plugins are deprecated and may be removed in the future.
 Fetch `manifest.json` to programmatically access plugin metadata and download URLs:
 
 ```bash
-curl https://raw.githubusercontent.com/Dispatcharr/Plugins/releases/manifest.json
+curl https://raw.githubusercontent.com/petebutty/Plugins/releases/manifest.json
 ```
 
 ---
 
-*Last updated: Nov 09 2026, 21:16 UTC*
+*Last updated: Dec 11 2026, 16:34 UTC*

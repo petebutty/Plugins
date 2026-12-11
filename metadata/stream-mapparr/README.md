@@ -2,46 +2,37 @@
 
 # Stream-Mapparr
 
-**Version:** `1.26.3052124` | **Author:** PiratesIRC | **Last Updated:** Nov 01 2026, 21:37 UTC
+**Version:** `1.26.3331356` | **Author:** PiratesIRC | **Last Updated:** Nov 29 2026, 14:45 UTC
 
 Automatically add matching streams to channels based on name similarity and quality precedence. Supports unlimited stream matching, channel visibility management, and CSV export cleanup.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](https://spdx.org/licenses/MIT.html) [![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PiratesIRC/Stream-Mapparr)
 
-![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.20.0-brightgreen?style=flat-square)
+![Dispatcharr min](https://img.shields.io/badge/Dispatcharr_min-v0.34.0-brightgreen?style=flat-square)
 
 ## Downloads
 
 ### Latest Release
 
-- **Download:** [`stream-mapparr-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.3052124/stream-mapparr-1.26.3052124.zip)
-- **Built:** Nov 01 2026, 21:37 UTC
-- **Source Commit:** [`2bfc663`](https://github.com/Dispatcharr/Plugins/commit/2bfc66325972f34a8194440859fb3bcb28bbe634)
+- **Download:** [`stream-mapparr-latest.zip`](https://github.com/petebutty/Plugins/releases/download/stream-mapparr-1.26.3331356/stream-mapparr-1.26.3331356.zip)
+- **Built:** Dec 11 2026, 16:33 UTC
+- **Source Commit:** [`d545b86`](https://github.com/petebutty/Plugins/commit/d545b8618cf5cfe5d7ff48425de6663f87b9f4d7)
 
 **Checksums:**
 ```
-MD5:    ac97f20d0188c39426f1ad346af738c4
-SHA256: f1b01dd40b5e3726cd8e142ba1f617c799efbb26859d7aa1777e1981db8d7414
+MD5:    1a7fdbb49161592082ee7a598c36dd3e
+SHA256: 94111d6ad5d558f2f5035df128a6621080215c57e6635b8447b558beafad55a1
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `1.26.3052124` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.3052124/stream-mapparr-1.26.3052124.zip) | Nov 01 2026, 21:37 UTC | [`2bfc663`](https://github.com/Dispatcharr/Plugins/commit/2bfc66325972f34a8194440859fb3bcb28bbe634) | ac97f20d0188c39426f1ad346af738c4 | f1b01dd40b5e3726cd8e142ba1f617c799efbb26859d7aa1777e1981db8d7414 |
-| `1.26.3021330` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.3021330/stream-mapparr-1.26.3021330.zip) | Oct 29 2026, 13:40 UTC | [`f501499`](https://github.com/Dispatcharr/Plugins/commit/f501499754f0e8819f2c17d33f5f09e12076ba33) | 70386a6879155e1d928f3e9e1f518823 | 79698da9f9a6ad0d902212625918035927e9a9ec0d0df1fded3a154ee60e3643 |
-| `1.26.2981400` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.2981400/stream-mapparr-1.26.2981400.zip) | Oct 25 2026, 14:09 UTC | [`878c8e0`](https://github.com/Dispatcharr/Plugins/commit/878c8e0ff3413d753294702c23d245e6e106b83d) | 9a6bee09934b90dc16f00442121dea57 | 0f39d7c1fc820c6a16e34e59091f092a4d8032eed0fcb1ffe07aa4ae5834cd7e |
-| `1.26.2911937` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.2911937/stream-mapparr-1.26.2911937.zip) | Oct 18 2026, 19:54 UTC | [`79767cd`](https://github.com/Dispatcharr/Plugins/commit/79767cd3ca436d0a626727af77fa4fe3ce3829b5) | b424c81027fd9bb5052c788b8c8c14df | 7cbe5837dbf7b300b86bae06871d8cb4cc2fd31aa9de2708351d4800b4022cc6 |
-| `1.26.2911353` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.2911353/stream-mapparr-1.26.2911353.zip) | Oct 18 2026, 14:29 UTC | [`9343daf`](https://github.com/Dispatcharr/Plugins/commit/9343daf999925681ae2bc4161d09df20c3c5a0b4) | 521bde132f09bfe6af5dd164fdb88278 | 33370bba6b6a8c0ef2de1e251d2d3023d69ac942755eee894a766bd9c821f3e2 |
-| `1.26.2901847` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.2901847/stream-mapparr-1.26.2901847.zip) | Oct 17 2026, 18:59 UTC | [`3dd79d4`](https://github.com/Dispatcharr/Plugins/commit/3dd79d43677aff880e91bbb33883cb614b0dec01) | 90fddf324b89eb3dfa95e75b1d493751 | fe8c68a3581bbdd78ad6cff8f0fe431a642586b1a21d0e32832447f64b72514a |
-| `1.26.2901408` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.2901408/stream-mapparr-1.26.2901408.zip) | Oct 17 2026, 14:32 UTC | [`7479ce2`](https://github.com/Dispatcharr/Plugins/commit/7479ce291e2c491b8fe597a448fbcbe6b1ea37a6) | 5f9974c0a7c28477441fc4d9065fd0ee | 79d689a7562f9abc93ba9791c75e1452d59c57ee3f92b25fd79f0100fb7cff95 |
-| `1.26.2841900` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.2841900/stream-mapparr-1.26.2841900.zip) | Oct 11 2026, 19:06 UTC | [`0bccc7e`](https://github.com/Dispatcharr/Plugins/commit/0bccc7eebc3dc3a39baf16702b5d59abf8a86db9) | 4fe6ec6c7461b599338a5bf4f46d3e17 | 8ad89a5a0b56ece1625966256a66ee7f3e9b9fd2f34233e39fbe7973cba8a450 |
-| `1.26.2841112` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.2841112/stream-mapparr-1.26.2841112.zip) | Oct 11 2026, 11:19 UTC | [`6f08b41`](https://github.com/Dispatcharr/Plugins/commit/6f08b412e10347610e943f3b38ca12d64805aa0c) | ed72bc3989c89dab96253c8715a210a5 | fb5e9c578c7ace1f4b2371413288b06f86484b8bc2e33250cac85570d3959448 |
-| `1.26.2831803` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/stream-mapparr-1.26.2831803/stream-mapparr-1.26.2831803.zip) | Oct 10 2026, 18:09 UTC | [`3c5624e`](https://github.com/Dispatcharr/Plugins/commit/3c5624e7243c5b5bd548b12022ef9fc499ea53c7) | d6ca7f148ea90ec881221b4a26ea29db | 1b2ec53ddd91cf96f2530669144e1910401bcc0b548f2600a761324ae7f28ee2 |
+| `1.26.3331356` | [Download](https://github.com/petebutty/Plugins/releases/download/stream-mapparr-1.26.3331356/stream-mapparr-1.26.3331356.zip) | Dec 11 2026, 16:33 UTC | [`d545b86`](https://github.com/petebutty/Plugins/commit/d545b8618cf5cfe5d7ff48425de6663f87b9f4d7) | 1a7fdbb49161592082ee7a598c36dd3e | 94111d6ad5d558f2f5035df128a6621080215c57e6635b8447b558beafad55a1 |
 
 ---
 
-**Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/stream-mapparr)
+**Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/stream-mapparr)
 
 **Metadata:** [View full manifest](./manifest.json)
 
@@ -165,7 +156,9 @@ database. This plugin modifies channel and stream assignments.
   layout ranked before codec
 - **Bitrate tie-breaker**: when two streams match on resolution, frame rate and
   audio, the one with the higher measured video bitrate goes first, rounded to
-  the Bitrate Sort Step so small swings do not reorder them
+  the Bitrate Sort Step, and two streams change places only when their bitrates
+  differ by more than the Bitrate Sort Tolerance, so small swings do not
+  reorder them
 - **M3U source prioritization**: prefer streams from specific providers
 - **Dead stream filtering**: skip streams with 0x0 resolution
 - **Auto-deduplication**: collapse duplicate stream names during assignment
@@ -185,9 +178,11 @@ database. This plugin modifies channel and stream assignments.
 - **Dry run mode**: preview results with a CSV export and no changes
 - **Emailed reports**: an HTML report and a CSV through Newsflasharr. See
   [Notifications](https://github.com/PiratesIRC/Stream-Mapparr/blob/main/docs/notifications.md)
-- **Live progress**: **View Check Progress** and **View Last Results** report
-  the running operation and the last completed one, backed by on-disk state so
-  they survive a UI reload
+- **Live progress**: on Dispatcharr 0.34 a long action shows a task banner that
+  turns green or red with the real result, and its progress appears in the
+  plugin's Tasks list. **View Status** shows the running operation, or the last
+  completed one, backed by on-disk state so it survives a UI reload; scheduled
+  runs appear there and not in the Tasks list
 
 ## How a run reports back
 
@@ -231,7 +226,7 @@ the operation lock prevents concurrent runs and auto-expires after 10 minutes.
 | **Enable CSV Export** | boolean | True | Write a CSV on a scheduled Match and Assign run. A dry run always writes one |
 | **Delete CSV Exports Older Than (Days)** | number | 0 | Remove this plugin's older reports after each new one is written. 0, the default, keeps everything. Only files this plugin wrote are ever considered, because that directory is shared with other plugins. The newest report and the one just written always survive |
 | **Tag Handling** | select | Strip All | Strip All, Keep Regional, or Keep All |
-| **Channel Database** | select | US | Which channel database to use. You choose this, never your provider's country prefix, so one database per country serves every provider and none needs duplicating |
+| **Channel Database** | select (a pick list on Dispatcharr 0.34, where you can pick several, or leave it empty for every database) | US | Which channel database to use. You choose this, never your provider's country prefix, so one database per country serves every provider and none needs duplicating |
 | **Visible Channel Limit** | number | 1 | Channels per group to enable and assign streams to |
 | **Rate Limiting** | select | None | None, Low, Medium or High |
 | **Filter Dead Streams** | boolean | False | Skip 0x0 resolution streams. Requires IPTV Checker |
@@ -260,6 +255,7 @@ the operation lock prevents concurrent runs and auto-expires after 10 minutes.
 | **Audio Channels Priority** | string | "" | Audio layouts, most preferred first, for example `7.1, 5.1, stereo`. Ranked before codec. Blank disables it |
 | **Audio Codec Priority** | string | "" | Audio codecs, most preferred first, for example `eac3, ac3, aac`. Ranked after layout. Blank disables it |
 | **Bitrate Sort Step (kbps)** | number | 500 | When streams match on resolution, frame rate and audio, the higher measured video bitrate is placed first. Bitrates are rounded down to this step before comparing, so streams within one step keep their order. A stream with no measured bitrate goes after one that has one. 0 turns it off |
+| **Bitrate Sort Tolerance (%)** | number | 20 | Two streams in different bitrate steps change places only when the higher bitrate is more than this percentage above the lower one; otherwise they keep their current order. Stops a small change between IPTV Checker scans from reordering a channel. 0 compares the steps only |
 | **Share anonymous usage counts** | boolean | True | Sends this plugin's Streams Matched total and a random id to the plugin author's counter. See [Anonymous usage counts](#anonymous-usage-counts). |
 
 ## Actions
@@ -276,10 +272,9 @@ the operation lock prevents concurrent runs and auto-expires after 10 minutes.
 | **Match US OTA Only** | Match US broadcast channels by callsign |
 | **Sort Alternate Streams** | Re-sort existing streams by quality, and by throughput tier where probe data exists |
 | **Probe Stream Throughput** | Measure sustained throughput for assigned streams. Run this before Sort Alternate Streams |
-| **Fill Mirror Backups** | For M3U accounts placed in one Dispatcharr server group that carry the same streams from different provider hosts, add to each channel the matching stream, found by provider stream id, from every other active account whose host the channel has no stream from yet. Two accounts on the same host count as one, and inactive accounts are skipped. New streams go after the existing provider streams and before any custom stream. Adds only and never removes. In live mode it first saves each changed channel's previous stream order to `/data/stream_mapparr_snapshots/`, and changes nothing if that save fails. Writes every addition to `/config/stream-mapparr/fill-mirror-backups.txt` |
+| **Fill Mirror Backups** | For M3U accounts placed in one Dispatcharr server group that carry the same streams from different provider hosts, add to each channel the matching stream, found by provider stream id, from every other active account whose host the channel has no stream from yet. Two accounts on the same host count as one, and inactive accounts are skipped. New streams go after the existing provider streams and before any custom stream. Adds only and never removes. In live mode it first saves each changed channel's previous stream order to `snapshots/` in the plugin's data directory (see [Where Stream-Mapparr keeps its files](#where-stream-mapparr-keeps-its-files)), and changes nothing if that save fails. Writes every addition to `/config/stream-mapparr/fill-mirror-backups.txt` |
 | **Manage Channel Visibility** | Enable or disable channels based on stream count |
-| **View Check Progress** | Show the running operation's percentage and estimated time |
-| **View Last Results** | Show a summary of the last completed operation |
+| **View Status** | Show the running operation's percentage and estimated time, or a summary of the last completed operation when nothing is running |
 | **Clear CSV Exports** | Delete plugin CSV files, skipping any written in the last 40 minutes |
 | **Cleanup Orphaned Tasks** | Remove scheduled task entries left by an older version |
 | **Report a Bug or Request a Feature** | Write a ready-to-paste report with your settings, secrets masked |
@@ -377,11 +372,45 @@ asks the server to delete this install's figures. Once the server confirms the
 delete, the plugin forgets its id, and ticking the setting again later starts a
 new one; if the delete could not reach the server, the plugin keeps the id and
 retries. The plugin keeps that id and the timing of its reports in
-/data/plugin_stats/stream-mapparr/ (install_id, sent, backoff, disabled,
-delete_backoff, lock). To start a new id, untick the setting and let a run
+`usage/stream-mapparr/` inside the plugin's data directory (install_id, sent,
+backoff, disabled, delete_backoff, lock). To start a new id, untick the setting and let a run
 finish so the delete succeeds; deleting that folder while the setting is ticked
 leaves the old figures on the server, and the new id then sends the full total
 again, so the badge counts those matches twice.
+
+## Where Stream-Mapparr keeps its files
+
+Dispatcharr 0.34 gives each plugin a private data directory. On that version Stream-Mapparr
+keeps its state there, in `/data/plugins/_data/<plugin id>/` (for this plugin,
+`/data/plugins/_data/stream-mapparr/`). It holds the saved settings cache (`settings.json`),
+the processed results (`processed.json`), the last run's results (`last_results.json`), the
+live operation progress (`progress.json`), the pick list names (`pick_list_names.json`), the
+run timing (`run_timing.json`), the throughput cache (`throughput_cache.json`), the scheduled
+run stamp (`scheduled_run.json`), the match tally behind the Streams Matched badge
+(`match_counts.jsonl`), the channel snapshots, the readouts written when `/config` cannot be
+written, and the usage counts folder. On Dispatcharr 0.33 nothing moves.
+
+Four other places hold files:
+
+- `/data/plugins/_shared/newsflasharr/stream-mapparr/` holds the run reports that
+  Newsflasharr attaches to its notifications. The folder is shared with Newsflasharr.
+- `/data/exports/` holds the CSV exports, as before.
+- `/data/stream_mapparr_*` holds the files from earlier versions. The first run on this
+  version copies them across and leaves them where they are, and records what it copied in
+  `migrated.json` inside the data directory. Delete them by hand only when both of these are
+  true: the `failed` list in `migrated.json` is empty, and none of the old files has changed
+  since the time `migrated.json` records. A Dispatcharr process that still runs the earlier
+  version, such as a Celery worker that has not run a plugin action since the upgrade, keeps
+  writing the old files until it reloads the plugin, and a restart of Dispatcharr ends that.
+- `/data/plugins/_data/` holds seven small files beside the data directory:
+  `<plugin id>.scheduler.lock`, `<plugin id>.scheduler_last_run.json`, `<plugin id>.active`,
+  `<plugin id>.migrated`, `<plugin id>.operation.lock`, `<plugin id>.m3u_refresh.lock` and
+  `<plugin id>.m3u_refresh_pending` (the last exists only while a rerun is queued).
+
+Uninstalling the plugin and choosing "delete data" removes the data directory. That takes
+the match tally behind the Streams Matched badge and this install's anonymous usage id, so
+a reinstall starts a new id. The seven small files and the shared reports folder are not
+removed by that choice.
 
 ## Changelog
 

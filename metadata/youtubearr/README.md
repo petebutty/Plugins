@@ -14,32 +14,25 @@ Zero-dependency YouTube livestream plugin with automatic monitoring and configur
 
 ### Latest Release
 
-- **Download:** [`youtubearr-latest.zip`](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.40.1/youtubearr-1.40.1.zip)
-- **Built:** Sep 16 2026, 12:56 UTC
-- **Source Commit:** [`e14ea92`](https://github.com/Dispatcharr/Plugins/commit/e14ea92d80763c52784047f843aa76069b45c7c1)
+- **Download:** [`youtubearr-latest.zip`](https://github.com/petebutty/Plugins/releases/download/youtubearr-1.40.1/youtubearr-1.40.1.zip)
+- **Built:** Dec 11 2026, 16:34 UTC
+- **Source Commit:** [`e14ea92`](https://github.com/petebutty/Plugins/commit/e14ea92d80763c52784047f843aa76069b45c7c1)
 
 **Checksums:**
 ```
-MD5:    b55e865bef8184938cad616281e1895c
-SHA256: 599662f81b0a4df8f85dfc5beccd84e991c0d789d2f602b4f8ef6eb0c92dddee
+MD5:    62e6b48ffd9aa610750db6a9a6a188e8
+SHA256: b638812313ddf7f222149af217be9ebd9ad7aa54f866811cc7da7fda04d09a2b
 ```
 
 ### All Versions
 
 | Version | Download | Built | Commit | MD5 | SHA256 |
 |---------|----------|-------|--------|-----|--------|
-| `1.40.1` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.40.1/youtubearr-1.40.1.zip) | Sep 16 2026, 12:56 UTC | [`e14ea92`](https://github.com/Dispatcharr/Plugins/commit/e14ea92d80763c52784047f843aa76069b45c7c1) | b55e865bef8184938cad616281e1895c | 599662f81b0a4df8f85dfc5beccd84e991c0d789d2f602b4f8ef6eb0c92dddee |
-| `1.40.0` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.40.0/youtubearr-1.40.0.zip) | Aug 30 2026, 20:48 UTC | [`e072e4d`](https://github.com/Dispatcharr/Plugins/commit/e072e4d9c92cb6b1f8e69550ee2661c76fa30dec) | 5fcf8e39242719fbfdf543154bec71bd | f727da48396a8db7b693ed2b62fff37c1a29501159ecbd0f18eeb47568bebe7d |
-| `1.30.1` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.30.1/youtubearr-1.30.1.zip) | Jul 31 2026, 23:08 UTC | [`1e79c55`](https://github.com/Dispatcharr/Plugins/commit/1e79c55fd33ce921c6c938990945e0ab23a7ef07) | f8b8235a327688034c30348c5752182f | 406d9039876f1bc8e466181c536076f45c4502df122b0b3ebd0c521894174876 |
-| `1.30.0` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.30.0/youtubearr-1.30.0.zip) | Jun 28 2026, 00:18 UTC | [`5f3a8d5`](https://github.com/Dispatcharr/Plugins/commit/5f3a8d5c3febd0f564298152b52a42fbf6ea3df5) | f3cbf196554e659b560f13bd73da4724 | 9b4008bd911f2d1adcb59a7247593c12d153b39af98dd8cd8739dbb57032b910 |
-| `1.20.0` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.20.0/youtubearr-1.20.0.zip) | Jun 06 2026, 20:09 UTC | [`0900a37`](https://github.com/Dispatcharr/Plugins/commit/0900a376c840979b09ee5d3834e468d7c117094b) | c4276714614be08d1e0788c242f4790e | e1426aaea4268aa5d80c29a5e0b002b323d30da4a08f28df6d8a445fc239e614 |
-| `1.19.0` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.19.0/youtubearr-1.19.0.zip) | May 17 2026, 16:52 UTC | [`d468305`](https://github.com/Dispatcharr/Plugins/commit/d4683054a70509329279d4ce5e20779591bd297a) | 4ba22e811ea172d005e3d6636705498e | 6f39f837cab14821d131ea9990b3e7898dffa022634c727e0df86d08f085dfc0 |
-| `1.18.0` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.18.0/youtubearr-1.18.0.zip) | May 16 2026, 17:33 UTC | [`debb66d`](https://github.com/Dispatcharr/Plugins/commit/debb66d9d3205e01fd4b2d808931e5f5564793a5) | 87b63e8220947c4cb40890d2aebdc62e | b90df4a54d499f35a32db6b45bc1ed01040fe4da47d7763225142658ac01e81c |
-| `1.17.7` | [Download](https://github.com/Dispatcharr/Plugins/releases/download/youtubearr-1.17.7/youtubearr-1.17.7.zip) | May 02 2026, 22:55 UTC | [`de0e8ba`](https://github.com/Dispatcharr/Plugins/commit/de0e8ba2d627eb6227392a7dc590571ef869ca85) | b6880b3c69679cd108eadab0189bd884 | 47e205d2b88a6b4609493328eea4a7e517a55c6ab02788b31aac1c86640eaab8 |
+| `1.40.1` | [Download](https://github.com/petebutty/Plugins/releases/download/youtubearr-1.40.1/youtubearr-1.40.1.zip) | Dec 11 2026, 16:34 UTC | [`e14ea92`](https://github.com/petebutty/Plugins/commit/e14ea92d80763c52784047f843aa76069b45c7c1) | 62e6b48ffd9aa610750db6a9a6a188e8 | b638812313ddf7f222149af217be9ebd9ad7aa54f866811cc7da7fda04d09a2b |
 
 ---
 
-**Source:** [Browse Plugin](https://github.com/Dispatcharr/Plugins/tree/main/plugins/youtubearr)
+**Source:** [Browse Plugin](https://github.com/petebutty/Plugins/tree/main/plugins/youtubearr)
 
 **Metadata:** [View full manifest](./manifest.json)
 
