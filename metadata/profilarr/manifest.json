@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:34:47Z",
+  "generated_at": "2026-12-12T13:50:25Z",
   "manifest": {
     "slug": "profilarr",
     "name": "Profilarr",
@@ -15,12 +15,12 @@
     "registry_url": "https://github.com/petebutty/Plugins",
     "registry_name": "petebutty/Plugins",
     "last_updated": "2026-09-24T04:31:02Z",
-    "download_count": 208,
+    "download_count": 210,
     "download_stats": {
-      "7d": 0,
-      "30d": 0,
-      "90d": 0,
-      "1y": 0
+      "7d": 2,
+      "30d": 2,
+      "90d": 2,
+      "1y": 2
     },
     "latest": {
       "version": "2.1.6",
@@ -37,7 +37,7 @@
       "latest_url": "profilarr-2.1.6/profilarr-2.1.6.zip",
       "url": "profilarr-2.1.6/profilarr-2.1.6.zip",
       "size": 471,
-      "download_count": 0
+      "download_count": 2
     },
     "versions": [
       {
@@ -52,7 +52,7 @@
         "source_url": "https://github.com/Tw1zT3d2four7/Profilarr/releases/download/v2.1.6/Profilarr.zip",
         "url": "profilarr-2.1.6/profilarr-2.1.6.zip",
         "size": 471,
-        "download_count": 0
+        "download_count": 2
       }
     ]
   }

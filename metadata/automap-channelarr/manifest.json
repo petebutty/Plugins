@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:34:47Z",
+  "generated_at": "2026-12-12T13:50:25Z",
   "manifest": {
     "slug": "automap-channelarr",
     "name": "Automap Channelarr",
@@ -10,12 +10,12 @@
     "registry_url": "https://github.com/petebutty/Plugins",
     "registry_name": "petebutty/Plugins",
     "last_updated": "2026-11-01T16:20:51Z",
-    "download_count": 107,
+    "download_count": 111,
     "download_stats": {
-      "7d": 0,
-      "30d": 0,
-      "90d": 0,
-      "1y": 0
+      "7d": 4,
+      "30d": 4,
+      "90d": 4,
+      "1y": 4
     },
     "latest": {
       "version": "0.4.2",
@@ -31,7 +31,7 @@
       "latest_url": "automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip",
       "url": "automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip",
       "size": 328,
-      "download_count": 0
+      "download_count": 4
     },
     "versions": [
       {
@@ -46,7 +46,7 @@
         "min_dispatcharr_version": "0.20.0",
         "url": "automap-channelarr-0.4.2/automap-channelarr-0.4.2.zip",
         "size": 328,
-        "download_count": 0
+        "download_count": 4
       }
     ]
   }

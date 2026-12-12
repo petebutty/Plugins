@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:34:47Z",
+  "generated_at": "2026-12-12T13:50:25Z",
   "manifest": {
     "slug": "newsflasharr",
     "name": "Newsflasharr",
@@ -13,12 +13,12 @@
     "registry_url": "https://github.com/petebutty/Plugins",
     "registry_name": "petebutty/Plugins",
     "last_updated": "2026-10-10T21:19:00Z",
-    "download_count": 329,
+    "download_count": 331,
     "download_stats": {
-      "7d": 0,
-      "30d": 0,
-      "90d": 0,
-      "1y": 0
+      "7d": 2,
+      "30d": 2,
+      "90d": 2,
+      "1y": 2
     },
     "latest": {
       "version": "1.26.2832058",
@@ -35,7 +35,7 @@
       "latest_url": "newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip",
       "url": "newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip",
       "size": 215,
-      "download_count": 0
+      "download_count": 2
     },
     "versions": [
       {
@@ -51,7 +51,7 @@
         "source_url": "https://github.com/PiratesIRC/Dispatcharr-Newsflasharr-Plugin/releases/download/1.26.2832058/Newsflasharr.zip",
         "url": "newsflasharr-1.26.2832058/newsflasharr-1.26.2832058.zip",
         "size": 215,
-        "download_count": 0
+        "download_count": 2
       }
     ]
   }

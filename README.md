@@ -921,4 +921,4 @@ curl https://raw.githubusercontent.com/petebutty/Plugins/releases/manifest.json
 
 ---
 
-*Last updated: Dec 11 2026, 16:34 UTC*
+*Last updated: Dec 12 2026, 13:50 UTC*

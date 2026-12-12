@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:34:47Z",
+  "generated_at": "2026-12-12T13:50:25Z",
   "manifest": {
     "slug": "channel-mapparr",
     "name": "Channel Mapparr",
@@ -16,12 +16,12 @@
     "registry_url": "https://github.com/petebutty/Plugins",
     "registry_name": "petebutty/Plugins",
     "last_updated": "2026-11-26T18:26:09-05:00",
-    "download_count": 4234,
+    "download_count": 4236,
     "download_stats": {
-      "7d": 0,
-      "30d": 0,
-      "90d": 0,
-      "1y": 0
+      "7d": 2,
+      "30d": 2,
+      "90d": 2,
+      "1y": 2
     },
     "latest": {
       "version": "1.26.3302105",
@@ -38,7 +38,7 @@
       "latest_url": "channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip",
       "url": "channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip",
       "size": 788,
-      "download_count": 0
+      "download_count": 2
     },
     "versions": [
       {
@@ -54,7 +54,7 @@
         "source_url": "https://github.com/PiratesIRC/Dispatcharr-Channel-Maparr-Plugin/releases/download/1.26.3302105/Channel-Maparr.zip",
         "url": "channel-mapparr-1.26.3302105/channel-mapparr-1.26.3302105.zip",
         "size": 788,
-        "download_count": 0
+        "download_count": 2
       }
     ]
   }

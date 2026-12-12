@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:34:47Z",
+  "generated_at": "2026-12-12T13:50:25Z",
   "manifest": {
     "slug": "ticker",
     "name": "Ticker",
@@ -12,12 +12,12 @@
     "registry_url": "https://github.com/petebutty/Plugins",
     "registry_name": "petebutty/Plugins",
     "last_updated": "2026-11-22T07:26:47Z",
-    "download_count": 447,
+    "download_count": 449,
     "download_stats": {
-      "7d": 0,
-      "30d": 0,
-      "90d": 0,
-      "1y": 0
+      "7d": 2,
+      "30d": 2,
+      "90d": 2,
+      "1y": 2
     },
     "latest": {
       "version": "0.6.01",
@@ -34,7 +34,7 @@
       "latest_url": "ticker-0.6.01/ticker-0.6.01.zip",
       "url": "ticker-0.6.01/ticker-0.6.01.zip",
       "size": 2149,
-      "download_count": 0
+      "download_count": 2
     },
     "versions": [
       {
@@ -50,7 +50,7 @@
         "source_url": "https://github.com/jstevenscl/ticker/releases/download/v0.6.01/ticker-0.6.01.zip",
         "url": "ticker-0.6.01/ticker-0.6.01.zip",
         "size": 2149,
-        "download_count": 0
+        "download_count": 2
       }
     ]
   }
