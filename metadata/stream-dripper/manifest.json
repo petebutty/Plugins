@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:00:15Z",
+  "generated_at": "2026-12-30T19:06:03Z",
   "manifest": {
     "slug": "stream-dripper",
     "name": "Stream Dripper",
@@ -10,12 +10,12 @@
     "registry_url": "https://github.com/petebutty/Plugins",
     "registry_name": "petebutty/Plugins",
     "last_updated": "2026-10-27T20:30:32-04:00",
-    "download_count": 234,
+    "download_count": 235,
     "download_stats": {
-      "7d": 0,
-      "30d": 4,
-      "90d": 4,
-      "1y": 4
+      "7d": 1,
+      "30d": 5,
+      "90d": 5,
+      "1y": 5
     },
     "latest": {
       "version": "2.0.0",
@@ -31,7 +31,7 @@
       "latest_url": "stream-dripper-2.0.0/stream-dripper-2.0.0.zip",
       "url": "stream-dripper-2.0.0/stream-dripper-2.0.0.zip",
       "size": 31,
-      "download_count": 4
+      "download_count": 5
     },
     "versions": [
       {
@@ -46,7 +46,7 @@
         "min_dispatcharr_version": "0.25.0",
         "url": "stream-dripper-2.0.0/stream-dripper-2.0.0.zip",
         "size": 31,
-        "download_count": 4
+        "download_count": 5
       }
     ]
   }

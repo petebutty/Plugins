@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:07:49Z",
+  "generated_at": "2026-12-30T19:06:03Z",
   "manifest": {
     "registry_url": "https://github.com/petebutty/Plugins",
     "registry_name": "petebutty/Plugins",
@@ -60,12 +60,12 @@
         "author": "Megamannen",
         "license": "Artistic-2.0",
         "last_updated": "2026-11-01T16:20:51Z",
-        "download_count": 111,
+        "download_count": 112,
         "download_stats": {
-          "7d": 0,
-          "30d": 4,
-          "90d": 4,
-          "1y": 4
+          "7d": 1,
+          "30d": 5,
+          "90d": 5,
+          "1y": 5
         },
         "latest_version": "0.4.2",
         "latest_changelog": "510",
@@ -517,12 +517,12 @@
         "author": "sethwv",
         "license": "MIT",
         "last_updated": "2026-11-18T18:51:56Z",
-        "download_count": 1672,
+        "download_count": 1673,
         "download_stats": {
-          "7d": 0,
-          "30d": 5,
-          "90d": 5,
-          "1y": 5
+          "7d": 1,
+          "30d": 6,
+          "90d": 6,
+          "1y": 6
         },
         "latest_version": "0.7.0",
         "latest_changelog": "578",
@@ -698,12 +698,12 @@
         "author": "Megamannen",
         "license": "Artistic-2.0",
         "last_updated": "2026-10-27T20:30:32-04:00",
-        "download_count": 234,
+        "download_count": 235,
         "download_stats": {
-          "7d": 0,
-          "30d": 4,
-          "90d": 4,
-          "1y": 4
+          "7d": 1,
+          "30d": 5,
+          "90d": 5,
+          "1y": 5
         },
         "latest_version": "2.0.0",
         "latest_changelog": "491",
